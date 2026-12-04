@@ -12,8 +12,7 @@ RGB565 with byte swapping off.
    save the project.
 2. Choose **Export → Export UI Files** and point it at the repo's
    [`ui/` folder](../ui/). SquareLine remembers that folder on your machine.
-   The Makefile builds from `ui/`. The `final_ui*` folders hold earlier versions
-   and alternate exports.
+   The Makefile builds from `ui/`.
 3. Take a quick look at `git diff` before you commit. Keep widget names like
    `GEAR`, `RPMVAL`, and `SPEEDMPH` as they are unless you're also updating
    [the C++ code that fills them in](../src/dashboard_values.cpp).
