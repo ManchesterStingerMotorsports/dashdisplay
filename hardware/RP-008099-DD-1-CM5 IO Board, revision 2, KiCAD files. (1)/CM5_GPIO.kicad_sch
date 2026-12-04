@@ -6368,6 +6368,10 @@
 		(uuid "c4850f67-47cd-4164-8635-9196c9c68428")
 	)
 	(no_connect
+		(at 39.37 44.45)
+		(uuid "c526b0f4-9164-430c-8572-7f0e0a7f6e83")
+	)
+	(no_connect
 		(at 100.33 69.85)
 		(uuid "cf978493-a958-4589-a63b-d13fe73fb98f")
 	)
@@ -6404,6 +6408,10 @@
 		(uuid "e3bf6d5e-6087-4cd6-b9fd-99f215bf72d0")
 	)
 	(no_connect
+		(at 39.37 41.91)
+		(uuid "eac797f9-d7de-4923-8ef4-8b1bc2317f65")
+	)
+	(no_connect
 		(at 100.33 85.09)
 		(uuid "f800353c-63c2-4166-a5a6-31bd88aa9a2a")
 	)
@@ -6436,16 +6444,6 @@
 			(type solid)
 		)
 		(uuid "0b9e7ca0-9d50-423a-94c8-1dda9a2eaa73")
-	)
-	(wire
-		(pts
-			(xy 24.13 44.45) (xy 39.37 44.45)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "0cc87e31-a196-4965-ac0f-ac41abe2a337")
 	)
 	(wire
 		(pts
@@ -7549,16 +7547,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 41.91) (xy 39.37 41.91)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "db58a393-95ba-45ff-8e31-509a8acf9ad4")
-	)
-	(wire
-		(pts
 			(xy 246.38 156.21) (xy 250.19 156.21)
 		)
 		(stroke
@@ -7887,16 +7875,6 @@
 		)
 		(uuid "4362d6f1-39b0-4140-a0c9-e1c7e29f1387")
 	)
-	(label "EEPROM_nWP"
-		(at 24.13 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "439a0826-2a4b-4f2a-9a85-b9cbf2766a09")
-	)
 	(label "GPIO_VREF"
 		(at 25.4 118.11 0)
 		(effects
@@ -7976,16 +7954,6 @@
 			(justify left bottom)
 		)
 		(uuid "81c8ed7b-6f74-439b-b839-9329368f223c")
-	)
-	(label "SYNC_OUT"
-		(at 24.13 41.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8a2747cd-9545-4996-b99f-a27623db4e36")
 	)
 	(label "nPWR_LED"
 		(at 148.59 129.54 0)
