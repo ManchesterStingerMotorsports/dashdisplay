@@ -1,7 +1,7 @@
 # Working on the DashDisplay UI
 
 Clone DashDisplay (or download and unzip the whole repo) and open
-`squareline/dash-ui.spj` in SquareLine Studio 1.6.1. Keep the
+`squareline/SquareLine_Project.spj` in SquareLine Studio 1.6.3. Keep the
 `squareline/` folder together so the images and fonts load. The project is
 already set up for the Pi's 800 × 480 display, with LVGL 8.3.11 and 16-bit
 RGB565 with byte swapping off.

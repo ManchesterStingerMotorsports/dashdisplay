@@ -1,0 +1,16 @@
+{
+  "codename": "speedvalue",
+  "ttf_path": "/assets/RobotoCondensed-SemiBold.ttf",
+  "bin_path": "/assets\\ui_font_speedvalue.bin",
+  "c_path": "/assets\\ui_font_speedvalue.c",
+  "cfg_path": "/assets\\ui_font_speedvalue.fcfg",
+  "size": 65,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

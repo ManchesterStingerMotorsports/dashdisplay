@@ -1,0 +1,16 @@
+{
+  "codename": "powerbatteryval",
+  "ttf_path": "/assets/BarlowCondensed-SemiBold.ttf",
+  "bin_path": "/assets\\ui_font_powerbatteryval.bin",
+  "c_path": "/assets\\ui_font_powerbatteryval.c",
+  "cfg_path": "/assets\\ui_font_powerbatteryval.fcfg",
+  "size": 110,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

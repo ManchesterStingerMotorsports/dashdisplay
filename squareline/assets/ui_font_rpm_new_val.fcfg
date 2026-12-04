@@ -1,0 +1,16 @@
+{
+  "codename": "rpm_new_val",
+  "ttf_path": "/assets/BarlowCondensed-Bold.ttf",
+  "bin_path": "/assets\\ui_font_rpm_new_val.bin",
+  "c_path": "/assets\\ui_font_rpm_new_val.c",
+  "cfg_path": "/assets\\ui_font_rpm_new_val.fcfg",
+  "size": 130,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

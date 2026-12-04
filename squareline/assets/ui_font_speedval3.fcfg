@@ -1,0 +1,16 @@
+{
+  "codename": "speedval3",
+  "ttf_path": "/assets/BarlowCondensed-SemiBold.ttf",
+  "bin_path": "/assets\\ui_font_speedval3.bin",
+  "c_path": "/assets\\ui_font_speedval3.c",
+  "cfg_path": "/assets\\ui_font_speedval3.fcfg",
+  "size": 240,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

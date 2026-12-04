@@ -1,0 +1,16 @@
+{
+  "codename": "speedunititalic",
+  "ttf_path": "/assets/Saira-Italic-VariableFont_wdth,wght.ttf",
+  "bin_path": "/assets\\ui_font_speedunititalic.bin",
+  "c_path": "/assets\\ui_font_speedunititalic.c",
+  "cfg_path": "/assets\\ui_font_speedunititalic.fcfg",
+  "size": 28,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

@@ -1,0 +1,16 @@
+{
+  "codename": "degrees",
+  "ttf_path": "/assets/RobotoCondensed-Medium.ttf",
+  "bin_path": "/assets\\ui_font_degrees.bin",
+  "c_path": "/assets\\ui_font_degrees.c",
+  "cfg_path": "/assets\\ui_font_degrees.fcfg",
+  "size": 30,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

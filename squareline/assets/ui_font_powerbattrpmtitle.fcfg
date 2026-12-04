@@ -1,0 +1,16 @@
+{
+  "codename": "powerbattrpmtitle",
+  "ttf_path": "/assets/Kanit-Regular.ttf",
+  "bin_path": "/assets\\ui_font_powerbattrpmtitle.bin",
+  "c_path": "/assets\\ui_font_powerbattrpmtitle.c",
+  "cfg_path": "/assets\\ui_font_powerbattrpmtitle.fcfg",
+  "size": 25,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

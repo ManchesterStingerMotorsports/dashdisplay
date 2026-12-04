@@ -1,0 +1,16 @@
+{
+  "codename": "speedunititalic2",
+  "ttf_path": "/assets/Saira_Condensed-BoldItalic.ttf",
+  "bin_path": "/assets\\ui_font_speedunititalic2.bin",
+  "c_path": "/assets\\ui_font_speedunititalic2.c",
+  "cfg_path": "/assets\\ui_font_speedunititalic2.fcfg",
+  "size": 28,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

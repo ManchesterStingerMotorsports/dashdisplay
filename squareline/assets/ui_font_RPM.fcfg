@@ -1,0 +1,16 @@
+{
+  "codename": "RPM",
+  "ttf_path": "/assets/BarlowCondensed-SemiBold.ttf",
+  "bin_path": "/assets\\ui_font_RPM.bin",
+  "c_path": "/assets\\ui_font_RPM.c",
+  "cfg_path": "/assets\\ui_font_RPM.fcfg",
+  "size": 65,
+  "bpp": 8,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}
