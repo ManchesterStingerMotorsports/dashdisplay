@@ -151,7 +151,7 @@
 	(footprint "Custom_MSM:Board_Medium_Outer-Mounting"
 		(layer "F.Cu")
 		(uuid "5adcebcf-87b5-4e44-bda3-8c5c87686aa5")
-		(at 115 95 90)
+		(at 143.5 95 90)
 		(descr "MSM standard medium board outline and mounting")
 		(tags "Outline Board PCB Mounting Mount M3 Size Medium Outer")
 		(property "Reference" "REF**"
@@ -429,7 +429,7 @@
 	(footprint "CM5IO:Raspberry-Pi-5-Compute-Module"
 		(layer "F.Cu")
 		(uuid "da7354e6-b8a5-44f7-9093-ef24f7b11b44")
-		(at 96.5 71 180)
+		(at 125 71 180)
 		(descr "Raspberry Pi 5 Compute Module")
 		(tags "Raspberry Pi 5 Compute Module")
 		(property "Reference" "Module1"
