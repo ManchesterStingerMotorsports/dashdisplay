@@ -1342,23 +1342,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 130.81) (xy 195.58 130.81)
+			(xy 186.69 116.84) (xy 219.456 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0960173d-4d3a-4077-97d1-109a5780d489")
-	)
-	(wire
-		(pts
-			(xy 180.34 96.52) (xy 180.34 111.76)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "0b18ae4b-e508-4f6f-a23a-00f2ca64dfe7")
 	)
 	(wire
 		(pts
@@ -1520,6 +1510,16 @@
 		)
 		(uuid "59d43607-0f19-4477-88e6-8d4e79b5589b")
 	)
+	(bus
+		(pts
+			(xy 186.69 125.73) (xy 219.456 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ce11e55-e8c0-4c00-b3fe-f3e34bfa2f72")
+	)
 	(wire
 		(pts
 			(xy 162.56 96.52) (xy 162.56 111.76)
@@ -1562,6 +1562,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.558 116.84) (xy 281.178 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d4f9f2b-f3dd-4262-9222-b5cdf162c095")
+	)
+	(wire
+		(pts
 			(xy 186.69 64.77) (xy 214.63 64.77)
 		)
 		(stroke
@@ -1569,6 +1579,16 @@
 			(type solid)
 		)
 		(uuid "7f3eb118-a20c-4239-b800-c9211c66847d")
+	)
+	(bus
+		(pts
+			(xy 186.69 138.43) (xy 219.456 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87844586-2df7-496e-a563-25f6da0c7a90")
 	)
 	(wire
 		(pts
@@ -1672,7 +1692,27 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 125.73) (xy 195.58 125.73)
+			(xy 172.72 96.52) (xy 172.72 111.76)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "bd7230c7-d2d0-4b07-bba6-0b6916051e59")
+	)
+	(bus
+		(pts
+			(xy 186.69 132.08) (xy 219.456 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd7515da-90f7-407f-a2ec-c6cabe6663d7")
+	)
+	(wire
+		(pts
+			(xy 186.69 114.3) (xy 219.456 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1791,7 +1831,7 @@
 		(uuid "4e66a44f-7fa6-4e16-bf9b-62ec864301a5")
 	)
 	(label "+5v"
-		(at 189.23 125.73 0)
+		(at 187.96 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1840,8 +1880,18 @@
 		)
 		(uuid "8fb87edd-d458-4791-a78f-346acfa66542")
 	)
+	(label "GND"
+		(at 281.178 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ccb16b1-b553-47a9-9061-dd97a9c0d45e")
+	)
 	(label "+3.3v"
-		(at 189.23 130.81 0)
+		(at 187.96 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3763,7 +3813,7 @@
 	)
 	(sheet
 		(at 129.54 111.76)
-		(size 57.15 38.735)
+		(size 57.15 48.768)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3840,7 +3890,7 @@
 			)
 		)
 		(pin "+5v" input
-			(at 186.69 125.73 0)
+			(at 186.69 114.3 0)
 			(uuid "efeac2a2-7682-4dc7-83ee-f6f1b23da506")
 			(effects
 				(font
@@ -3850,7 +3900,7 @@
 			)
 		)
 		(pin "+3.3v" output
-			(at 186.69 130.81 0)
+			(at 186.69 116.84 0)
 			(uuid "5fc27c35-3e1c-4f96-817c-93b5570858a6")
 			(effects
 				(font
@@ -3860,7 +3910,7 @@
 			)
 		)
 		(pin "GPIO_VREF" output
-			(at 180.34 111.76 90)
+			(at 172.72 111.76 90)
 			(uuid "b1086f75-01ba-4188-8d36-75a9e2828ca9")
 			(effects
 				(font
@@ -3917,6 +3967,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "{SPI0}" bidirectional
+			(at 186.69 125.73 0)
+			(uuid "ac03a830-5f9b-42dc-bd64-b183b828f64d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SPI1}" bidirectional
+			(at 186.69 132.08 0)
+			(uuid "a5cab83c-16a5-4a4a-847e-b823cc12e8fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SPI3}" bidirectional
+			(at 186.69 138.43 0)
+			(uuid "46756edc-f0a5-4495-92ff-0feb63cf7a65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -4136,7 +4216,7 @@
 			)
 		)
 		(pin "GPIO_VREF" input
-			(at 180.34 96.52 270)
+			(at 172.72 96.52 270)
 			(uuid "9bb20359-0f8b-45bc-9d38-6626ed3a939d")
 			(effects
 				(font
@@ -4346,6 +4426,122 @@
 			(project "CM5IO"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 219.456 110.998)
+		(size 54.102 50.292)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "31760570-69d9-4240-8942-14ff09e8f2d9")
+		(property "Sheetname" "CAN"
+			(at 219.456 110.2864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN.kicad_sch"
+			(at 219.456 161.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3.3v" input
+			(at 219.456 116.84 180)
+			(uuid "f44453e5-fdfb-4536-9d0c-f3c110ce88c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+5v" input
+			(at 219.456 114.3 180)
+			(uuid "68efa5b1-6237-43b2-a6bd-b215d84826ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 273.558 116.84 0)
+			(uuid "4fbc374f-31d3-4c49-9d05-053f02a1b64c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SPI0}" bidirectional
+			(at 219.456 125.73 180)
+			(uuid "5d48cbd1-285b-4682-bbde-4f3bec88b987")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{SPI1}" bidirectional
+			(at 219.456 132.08 180)
+			(uuid "70e7f07e-5166-4422-9b84-6105da9ff74f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{SPI3}" bidirectional
+			(at 219.456 138.43 180)
+			(uuid "d92d5577-a934-47ba-8912-3fb929f90e77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+24v" input
+			(at 219.456 119.38 180)
+			(uuid "d8e2e386-e944-428e-ba7b-810a5a714b84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "CM5IO"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(page "5")
 				)
 			)
 		)
