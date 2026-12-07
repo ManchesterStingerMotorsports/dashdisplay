@@ -1234,7 +1234,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Connectors\n-------\nEthernet\nSDCARD\n40way RPI\nJumpers\nFan\nBattery"
+	(text "Connectors\n-------\nSDCARD\nBattery\nData USB (todo)\n"
 		(exclude_from_sim no)
 		(at 150.876 147.066 0)
 		(effects
