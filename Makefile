@@ -11,8 +11,7 @@ endif
 
 CPP_SRC = src/datafield.cpp src/shareddata.cpp src/dashboard_values.cpp src/dashboard_ui.cpp src/main.cpp
 ifeq ($(OS),Windows_NT)
-CPP_SRC += src/preview_input.cpp
-PLATFORM_LIBS = -lws2_32
+CPP_SRC += src/preview_demo.cpp
 else
 CPP_SRC += src/canpacket.cpp src/canbus.cpp
 endif
@@ -54,6 +53,7 @@ SDL_CFLAGS ?= $(filter-out -Dmain=SDL_main,$(shell $(PKG_CONFIG) --cflags sdl2 2
 SDL_LIBS ?= $(filter-out -lmingw32 -mwindows -lSDL2main,$(shell $(PKG_CONFIG) --libs sdl2 2>/dev/null || echo -lSDL2))
 
 OBJ = $(CPP_SRC:.cpp=.o) $(UI_SRC:.c=.o) $(LVGL_SRC:.c=.o) $(LV_DRIVERS_SRC:.c=.o)
+DEP = $(OBJ:.o=.d)
 
 ifeq ($(UI_BACKEND),fbdev)
 BACKEND_FLAGS = -DUI_BACKEND_FBDEV
@@ -66,18 +66,24 @@ endif
 INCLUDE = -Iinclude -I. -Iui $(LVGL_CFLAGS) $(LV_DRIVERS_CFLAGS) $(SDL_CFLAGS)
 CFLAGS = -std=c11 -Wall $(INCLUDE) $(BACKEND_FLAGS) -DLV_CONF_INCLUDE_SIMPLE -DLV_DRV_CONF_INCLUDE_SIMPLE
 CXXFLAGS = -std=c++20 -Wall $(INCLUDE) $(BACKEND_FLAGS) -DLV_CONF_INCLUDE_SIMPLE -DLV_DRV_CONF_INCLUDE_SIMPLE
-LIBS = $(LVGL_LIBS) $(LV_DRIVERS_LIBS) $(BACKEND_LIBS) $(PLATFORM_LIBS) -pthread
+LIBS = $(LVGL_LIBS) $(LV_DRIVERS_LIBS) $(BACKEND_LIBS) -pthread
+
+.PHONY: all clean
 
 all: $(TARGET)
 
 $(TARGET): $(OBJ)
 	$(CXX) $(CXXFLAGS) $(OBJ) -g -o $(TARGET) $(LIBS)
 
+$(OBJ): lv_conf.h lv_drv_conf.h
+
 %.o: %.cpp
-	$(CXX) $(CXXFLAGS) $(INCLUDE) -g -c $< -o $@
+	$(CXX) $(CXXFLAGS) -MMD -MP -g -c $< -o $@
 
 %.o: %.c
-	$(CC) $(CFLAGS) -g -c $< -o $@
+	$(CC) $(CFLAGS) -MMD -MP -g -c $< -o $@
 	
 clean:
-	rm -f src/*.o ui/*.o ui/screens/*.o ui/components/*.o ui/images/*.o ui/fonts/*.o $(LVGL_SRC:.c=.o) $(LV_DRIVERS_SRC:.c=.o) $(TARGET)
+	rm -f $(OBJ) $(DEP) $(TARGET)
+
+-include $(DEP)

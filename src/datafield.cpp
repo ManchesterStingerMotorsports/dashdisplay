@@ -23,6 +23,7 @@ DataField::DataField(std::string n_title, double n_gain, double n_offset, int n_
 		
 void DataField::update_raw(int raw_val){
 	value = raw_val * gain + offset;
+	has_value = true;
 }
 
 

@@ -2,7 +2,7 @@
 setlocal
 
 if not "%~2"=="" goto usage
-if not "%~1"=="" if /i not "%~1"=="build" if /i not "%~1"=="preview" goto usage
+if not "%~1"=="" if /i not "%~1"=="build" if /i not "%~1"=="preview" if /i not "%~1"=="once" goto usage
 
 if not defined FSDASH_MSYS2_ROOT (
     set "FSDASH_MSYS2_ROOT=C:\msys64"
@@ -24,7 +24,9 @@ if not "%result%"=="0" goto done
 if /i "%~1"=="build" goto done
 
 set "PATH=%FSDASH_MSYS2_ROOT%\ucrt64\bin;%PATH%"
-python -B test_src\preview_dashboard.py --launch
+set "preview_arg=--preview"
+if /i "%~1"=="once" set "preview_arg=--preview-once"
+"%~dp0fsdash.exe" %preview_arg%
 set "result=%errorlevel%"
 
 :done
@@ -41,5 +43,5 @@ echo Place LVGL 8.3.11 in deps\lvgl and lv_drivers in deps\lv_drivers. 1>&2
 exit /b 1
 
 :usage
-echo Usage: dash.cmd [build ^| preview] 1>&2
+echo Usage: dash.cmd [build ^| preview ^| once] 1>&2
 exit /b 1

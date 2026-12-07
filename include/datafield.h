@@ -8,6 +8,7 @@ class DataField{
 	public:
 		std::string title;
 		double value;
+		bool has_value = false;
 		double gain;
 		double offset;
 		double low_lim;

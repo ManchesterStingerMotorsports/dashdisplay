@@ -1256,16 +1256,6 @@
 		)
 		(uuid "4d609e7c-74c9-4ae9-a26d-946ff00c167d")
 	)
-	(text "Todo: "
-		(exclude_from_sim no)
-		(at 72.39 102.616 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "61e967d8-a640-4d19-84f3-f99ad8cd57ad")
-	)
 	(text "Discharge Resistor\nNeeded by some\nType C PSUs"
 		(exclude_from_sim no)
 		(at 99.314 48.514 0)

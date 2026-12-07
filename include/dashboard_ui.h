@@ -2,15 +2,14 @@
 #define DASHBOARD_UI_H
 
 #include "shareddata.h"
+#include "dashboard_values.h"
+
+#include <chrono>
+#include <functional>
 #include <memory>
 
-#ifdef _WIN32
-#include <functional>
-
-using PreviewInputPoll = std::function<void(SharedData&)>;
-int run_dashboard_ui(std::shared_ptr<SharedData> shared_data, const PreviewInputPoll& poll_preview_input = {});
-#else
-int run_dashboard_ui(std::shared_ptr<SharedData> shared_data);
-#endif
+// The source receives elapsed real time and can end playback with std::nullopt.
+using DashboardSource = std::function<std::optional<DashboardFrame>(std::chrono::milliseconds)>;
+int run_dashboard_ui(const std::shared_ptr<SharedData>& shared_data, const DashboardSource& source = {});
 
 #endif

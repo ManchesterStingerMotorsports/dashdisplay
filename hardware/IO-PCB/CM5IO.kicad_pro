@@ -896,7 +896,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "TP2,TP4,U1-6,J1-3,Y1-3,#PWR1,#PWR3,C1-3",
+    "used_designators": "#PWR35-49,C12-13,C20-23,R6-8,J6,J8-9,U12-17,U19-21,Y4-6",
     "variants": []
   },
   "sheets": [

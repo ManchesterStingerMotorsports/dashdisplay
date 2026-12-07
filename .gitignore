@@ -1,6 +1,7 @@
 fsdash
 fsdash.exe
 *.o
+*.d
 /deps/
 
 

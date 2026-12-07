@@ -1,11 +1,8 @@
 #include "dashboard_ui.h"
 
-#include "dashboard_values.h"
 #include "ui.h"
 
 #include <chrono>
-#include <cstdint>
-#include <memory>
 #include <thread>
 
 #ifdef UI_BACKEND_SDL
@@ -22,8 +19,10 @@ namespace {
 	constexpr int SCREEN_HEIGHT = 480;
 	constexpr int BUFFER_LINES = 80;
 	constexpr int TICK_MS = 5;
-	constexpr int UI_REFRESH_MS = 35;
-	constexpr int STARTUP_FULL_REDRAW_MS = 30000;
+	constexpr auto UI_REFRESH = std::chrono::milliseconds(30);
+#ifdef UI_BACKEND_FBDEV
+	constexpr auto STARTUP_FULL_REDRAW = std::chrono::seconds(30);
+#endif
 
 	lv_disp_draw_buf_t draw_buffer;
 	lv_color_t buffer_1[SCREEN_WIDTH * BUFFER_LINES];
@@ -52,41 +51,44 @@ namespace {
 	}
 }
 
-#ifdef _WIN32
-int run_dashboard_ui(std::shared_ptr<SharedData> shared_data, const PreviewInputPoll& poll_preview_input){
-#else
-int run_dashboard_ui(std::shared_ptr<SharedData> shared_data){
-#endif
+int run_dashboard_ui(const std::shared_ptr<SharedData>& shared_data, const DashboardSource& source){
 	lv_init();
 	init_display_driver();
 	ui_init();
-	init_dashboard_values();
 
-	auto startup_time = std::chrono::steady_clock::now();
-	auto last_refresh = std::chrono::steady_clock::now();
+	using namespace std::chrono;
+	const auto start = steady_clock::now();
+	auto last_tick = start;
+	auto last_refresh = start - UI_REFRESH;
 	while(shared_data->ui_run){
-		lv_tick_inc(TICK_MS);
+		const auto now = steady_clock::now();
+		const auto tick = duration_cast<milliseconds>(now - last_tick);
+		lv_tick_inc(tick.count());
+		last_tick += tick;
 
-		auto now = std::chrono::steady_clock::now();
-		auto elapsed = std::chrono::duration_cast<std::chrono::milliseconds>(now - last_refresh);
-		if(elapsed.count() >= UI_REFRESH_MS){
-#ifdef _WIN32
-			if(poll_preview_input){
-				poll_preview_input(*shared_data);
+		if(now - last_refresh >= UI_REFRESH){
+			const auto elapsed = duration_cast<milliseconds>(now - start);
+			const auto frame = source ? source(elapsed) : std::optional{DashboardFrame{}};
+			if(!frame){
+				break;
 			}
-#endif
-			update_dashboard_values(shared_data);
-			auto startup_elapsed = std::chrono::duration_cast<std::chrono::milliseconds>(now - startup_time);
-			if(startup_elapsed.count() < STARTUP_FULL_REDRAW_MS){
+			render_dashboard(*frame);
+#ifdef UI_BACKEND_FBDEV
+			if(elapsed < STARTUP_FULL_REDRAW){
 				lv_obj_invalidate(lv_scr_act());
 			}
+#endif
 			last_refresh = now;
 		}
 
 		lv_timer_handler();
-		std::this_thread::sleep_for(std::chrono::milliseconds(TICK_MS));
+		std::this_thread::sleep_for(milliseconds(TICK_MS));
 	}
 
 	ui_destroy();
+	lv_disp_remove(lv_disp_get_default());
+#ifdef UI_BACKEND_SDL
+	SDL_Quit();
+#endif
 	return 0;
 }

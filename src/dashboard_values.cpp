@@ -1,218 +1,109 @@
 #include "dashboard_values.h"
 
-#include "datafield.h"
 #include "ui.h"
 
 #include <algorithm>
-#include <cstdio>
-#include <memory>
+#include <cmath>
+#include <cstring>
 #include <string>
-#include <unordered_map>
-#include <vector>
 
 namespace {
-	constexpr const char* RPM_FIELD = "RPM";
-	constexpr const char* FUEL_PRES_FIELD = "Fuel Pres.";
-	constexpr const char* OIL_PRES_FIELD = "Oil Pres.";
-	constexpr const char* SPEED_FIELD = "Speed";
-	constexpr const char* BATTERY_FIELD = "Battery Volts";
-	constexpr const char* COOLANT_TEMP_FIELD = "Coolant Temp.";
-	constexpr const char* OIL_TEMP_FIELD = "Oil Temp.";
-	constexpr const char* GEAR_FIELD = "Gear";
-	constexpr const char* LAUNCH_CONTROL_FIELD = "Launch Control Active";
-	constexpr double OIL_TEMP_AMBER_MIN = 105.0;
-	constexpr double OIL_TEMP_RED_MIN = 115.0;
-	constexpr double COOLANT_TEMP_AMBER_MIN = 85.0;
-	constexpr double COOLANT_TEMP_RED_MIN = 90.0;
-	constexpr double RPM_BAR_MAX = 12500.0;
+	constexpr int RPM_FULL_SCALE = 12500;
 
-	using FieldMap = std::unordered_map<std::string, std::shared_ptr<DataField>>;
-
-	const char* gear_text(double value){
-		static const char* gears[] = {"N", "1", "2", "3", "4", "5"};
-		int idx = static_cast<int>(value);
-		const int gear_count = static_cast<int>(sizeof(gears) / sizeof(gears[0]));
-		if(idx < 0 || idx >= gear_count){
-			return "?";
+	void set_text(lv_obj_t* label, const char* text){
+		if(std::strcmp(lv_label_get_text(label), text) != 0){
+			lv_label_set_text(label, text);
 		}
-		return gears[idx];
 	}
 
-	void set_label_value(lv_obj_t* label, double value, int decimals){
-		if(label == nullptr){
+	void set_number(lv_obj_t* label, std::optional<double> value, bool thousands_separator = false){
+		if(!value){
+			set_text(label, "-");
 			return;
 		}
 
-		char buffer[32];
-		if(decimals <= 0){
-			std::snprintf(buffer, sizeof(buffer), "%.0f", value);
+		auto text = std::to_string(std::lround(*value));
+		if(thousands_separator && text.size() > 3){
+			text.insert(text.size() - 3, 1, ',');
 		}
-		else{
-			std::snprintf(buffer, sizeof(buffer), "%.*f", decimals, value);
-		}
-		lv_label_set_text(label, buffer);
+		set_text(label, text.c_str());
 	}
 
-	void set_temperature_style(lv_obj_t* label, double value, double amber_min, double red_min){
-		if(label == nullptr){
-			return;
-		}
-
-		lv_obj_clear_state(label, LV_STATE_USER_1 | LV_STATE_USER_2);
-		if(value > red_min){
-			lv_obj_add_state(label, LV_STATE_USER_2);
-			lv_obj_set_style_text_color(label, lv_color_hex(0xFA051A), LV_PART_MAIN | LV_STATE_DEFAULT);
-		}
-		else if(value >= amber_min){
-			lv_obj_add_state(label, LV_STATE_USER_1);
-			lv_obj_set_style_text_color(label, lv_color_hex(0xFB9B02), LV_PART_MAIN | LV_STATE_DEFAULT);
-		}
-		else{
-			lv_obj_set_style_text_color(label, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
+	void set_warning(lv_obj_t* label, DashboardWarning warning){
+		const auto mask = LV_STATE_USER_1 | LV_STATE_USER_2;
+		const lv_state_t state = warning == DashboardWarning::red ? LV_STATE_USER_2 :
+			warning == DashboardWarning::amber ? LV_STATE_USER_1 : LV_STATE_DEFAULT;
+		if((lv_obj_get_state(label) & mask) != state){
+			lv_obj_clear_state(label, mask);
+			lv_obj_add_state(label, state);
 		}
 	}
 
-	FieldMap map_fields(const std::vector<std::shared_ptr<DataField>>& points){
-		FieldMap fields;
-		for(const auto& point : points){
-			if(point != nullptr){
-				fields[point->title] = point;
-			}
+	void set_visible(lv_obj_t* object, bool visible){
+		const bool hidden = lv_obj_has_flag(object, LV_OBJ_FLAG_HIDDEN);
+		if(visible && hidden){
+			lv_obj_clear_flag(object, LV_OBJ_FLAG_HIDDEN);
 		}
-		return fields;
-	}
-
-	std::shared_ptr<DataField> find_field(const FieldMap& fields, const char* title){
-		auto it = fields.find(title);
-		if(it == fields.end()){
-			return nullptr;
-		}
-		return it->second;
-	}
-
-	void update_field(const FieldMap& fields, const char* title, lv_obj_t* label, int decimals){
-		std::shared_ptr<DataField> field = find_field(fields, title);
-		if(field == nullptr){
-			return;
-		}
-
-		set_label_value(label, field->value, decimals);
-		if(label != nullptr){
-			lv_obj_clear_state(label, LV_STATE_USER_1 | LV_STATE_USER_2);
-			lv_obj_set_style_text_color(label, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
+		else if(!visible && !hidden){
+			lv_obj_add_flag(object, LV_OBJ_FLAG_HIDDEN);
 		}
 	}
 
-	void update_temperature_field(const FieldMap& fields, const char* title, lv_obj_t* label, double amber_min, double red_min){
-		std::shared_ptr<DataField> field = find_field(fields, title);
-		if(field == nullptr){
-			return;
-		}
-
-		set_label_value(label, field->value, 0);
-		set_temperature_style(label, field->value, amber_min, red_min);
+	void set_status(lv_obj_t* label, std::optional<bool> state, const char* on = "CLOSED", const char* off = "OPEN"){
+		set_text(label, state ? (*state ? on : off) : "-");
 	}
 
-	bool is_temperature_red(const FieldMap& fields, const char* title, double red_min){
-		std::shared_ptr<DataField> field = find_field(fields, title);
-		return field != nullptr && field->value > red_min;
+	void render_driver(const DashboardValues& values){
+		set_number(ui_rpmval, values.rpm, true);
+		set_number(ui_speedval, values.speed_mph);
+		set_number(ui_powerval, values.power_limit_pct);
+		set_number(ui_battvalue, values.battery_soc_pct);
+		set_number(ui_batttempval, values.hottest_cell_c);
+		set_number(ui_batttempval1, values.coolant_c);
+		set_number(ui_batttempval2, values.battery_volts);
+
+		const auto rpm = std::clamp(values.rpm.value_or(0), 0.0, static_cast<double>(RPM_FULL_SCALE));
+		lv_bar_set_value(ui_rpmbar, std::lround(rpm * 100 / RPM_FULL_SCALE), LV_ANIM_OFF);
+
+		set_warning(ui_batttempval, values.battery_temperature_warning);
+		set_warning(ui_batttempval1, values.coolant_temperature_warning);
+		set_visible(ui_hotbox, values.hot);
+		set_visible(ui_rpmval, !values.hot);
+
+		set_status(ui_SDC_4, values.sdc_closed);
+		set_status(ui_SDC_5, values.traction_active, "ACTIVE", "OFF");
+		set_status(ui_SDC_6, values.ready_to_drive, "READY", "OFF");
 	}
 
-	bool is_active(const FieldMap& fields, const char* title){
-		std::shared_ptr<DataField> field = find_field(fields, title);
-		return field != nullptr && field->value > 0.5;
-	}
+	void render_high_voltage(const DashboardValues& values){
+		set_number(ui_meancelltemp1, values.mean_cell_c);
+		set_number(ui_meancelltemp2, values.hottest_cell_c);
+		set_number(ui_meancelltemp3, values.battery_volts);
+		set_number(ui_meancelltemp4, values.vehicle_volts);
+		set_number(ui_meancelltemp5, values.battery_soc_pct);
+		set_number(ui_meancelltemp6, values.power_kw);
 
-	void clear_message_state(){
-		if(ui_MESSAGEPANEL != nullptr){
-			lv_obj_clear_state(ui_MESSAGEPANEL, LV_STATE_USER_1 | LV_STATE_USER_2);
-		}
-		if(ui_gearpanel != nullptr){
-			lv_obj_clear_state(ui_gearpanel, LV_STATE_USER_1 | LV_STATE_USER_2);
-		}
-		if(ui_HOTMESSAGE != nullptr){
-			lv_obj_clear_state(ui_HOTMESSAGE, LV_STATE_USER_1);
-		}
-		if(ui_LCMESSAGE != nullptr){
-			lv_obj_clear_state(ui_LCMESSAGE, LV_STATE_USER_1);
-		}
+		set_status(ui_ams1, values.ams_closed);
+		set_status(ui_ams2, values.tsms_closed);
+		set_status(ui_ams3, values.imd_closed);
+		set_status(ui_ams4, values.hvd_closed);
+		set_status(ui_ams5, values.tsac_interlocks_closed);
+		set_status(ui_ams6, values.precharge_closed);
+		set_status(ui_ams7, values.air_positive_closed);
+		set_status(ui_ams8, values.air_negative_closed);
 	}
 }
 
-void init_dashboard_values(){
-	if(ui_rpmbar != nullptr){
-		lv_bar_set_range(ui_rpmbar, 0, static_cast<int>(RPM_BAR_MAX));
+void render_dashboard(const DashboardFrame& frame){
+	lv_obj_t* screen = ui_driver_dash;
+	if(frame.page == DashboardPage::high_voltage){
+		screen = ui_HVbattscreen;
+		render_high_voltage(frame.values);
 	}
-	clear_message_state();
-}
-
-void update_dashboard_values(std::shared_ptr<SharedData> shared_data){
-	if(shared_data == nullptr){
-		return;
+	else{
+		render_driver(frame.values);
 	}
-
-	std::vector<std::shared_ptr<DataField>> points = shared_data->get_points();
-	if(points.empty()){
-		return;
-	}
-
-	FieldMap fields = map_fields(points);
-
-	update_field(fields, RPM_FIELD, ui_RPMVAL, 0);
-	update_field(fields, SPEED_FIELD, ui_SPEEDMPH, 1);
-	update_field(fields, BATTERY_FIELD, ui_BATTVOLTAGE, 1);
-	update_temperature_field(fields, OIL_TEMP_FIELD, ui_OILTEMP, OIL_TEMP_AMBER_MIN, OIL_TEMP_RED_MIN);
-	update_temperature_field(fields, COOLANT_TEMP_FIELD, ui_COOLANTTEMP, COOLANT_TEMP_AMBER_MIN, COOLANT_TEMP_RED_MIN);
-	update_field(fields, FUEL_PRES_FIELD, ui_FUELPRESSURE, 0);
-	update_field(fields, OIL_PRES_FIELD, ui_OILPRESSURE, 0);
-
-	std::shared_ptr<DataField> gear = find_field(fields, GEAR_FIELD);
-	if(gear != nullptr && ui_GEAR != nullptr){
-		lv_label_set_text(ui_GEAR, gear_text(gear->value));
-	}
-
-	std::shared_ptr<DataField> rpm_field = find_field(fields, RPM_FIELD);
-	if(rpm_field != nullptr && ui_rpmbar != nullptr){
-		int rpm = static_cast<int>(std::clamp(rpm_field->value, 0.0, RPM_BAR_MAX));
-		lv_bar_set_value(ui_rpmbar, rpm, LV_ANIM_OFF);
-	}
-
-	bool temp_red = is_temperature_red(fields, COOLANT_TEMP_FIELD, COOLANT_TEMP_RED_MIN)
-		|| is_temperature_red(fields, OIL_TEMP_FIELD, OIL_TEMP_RED_MIN);
-	bool launch_control = is_active(fields, LAUNCH_CONTROL_FIELD);
-
-	if(ui_MESSAGEPANEL != nullptr){
-		lv_obj_clear_state(ui_MESSAGEPANEL, LV_STATE_USER_1 | LV_STATE_USER_2);
-		if(temp_red){
-			lv_obj_add_state(ui_MESSAGEPANEL, LV_STATE_USER_1);
-		}
-		else if(launch_control){
-			lv_obj_add_state(ui_MESSAGEPANEL, LV_STATE_USER_2);
-		}
-	}
-	if(ui_gearpanel != nullptr){
-		lv_obj_clear_state(ui_gearpanel, LV_STATE_USER_1 | LV_STATE_USER_2);
-		if(temp_red){
-			lv_obj_add_state(ui_gearpanel, LV_STATE_USER_1);
-		}
-		else if(launch_control){
-			lv_obj_add_state(ui_gearpanel, LV_STATE_USER_2);
-		}
-	}
-	if(ui_HOTMESSAGE != nullptr){
-		if(temp_red){
-			lv_obj_add_state(ui_HOTMESSAGE, LV_STATE_USER_1);
-		}
-		else{
-			lv_obj_clear_state(ui_HOTMESSAGE, LV_STATE_USER_1);
-		}
-	}
-	if(ui_LCMESSAGE != nullptr){
-		if(launch_control && !temp_red){
-			lv_obj_add_state(ui_LCMESSAGE, LV_STATE_USER_1);
-		}
-		else{
-			lv_obj_clear_state(ui_LCMESSAGE, LV_STATE_USER_1);
-		}
+	if(lv_scr_act() != screen){
+		lv_scr_load(screen);
 	}
 }

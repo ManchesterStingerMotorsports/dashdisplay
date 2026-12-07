@@ -6,7 +6,7 @@
 #include <memory>
 
 #ifdef _WIN32
-#include "preview_input.h"
+#include "preview_demo.h"
 
 #include <iostream>
 #include <string_view>
@@ -45,16 +45,18 @@ int main(){
 	active_dash_data = dashData;
 
 #ifdef _WIN32
-	if(argc == 2 && std::string_view(argv[1]) == "--preview-input"){
-		return run_preview_input(dashData);
-	}
 	if(argc != 1){
-		cerr << "Usage: fsdash.exe [--preview-input]\n";
+		const std::string_view option = argv[1];
+		if(argc == 2 && (option == "--preview" || option == "--preview-once")){
+			return run_dashboard_ui(dashData, [loop = option == "--preview"](auto elapsed){
+				return preview_demo_frame(elapsed, loop);
+			});
+		}
+		cerr << "Usage: fsdash.exe [--preview | --preview-once]\n";
 		return 1;
 	}
-#endif
-
-#ifndef _WIN32
+	return run_dashboard_ui(dashData);
+#else
 	system("ip link set can0 down 2>/dev/null; \
 		ip link set can1 down 2>/dev/null; \
 		ip link set can0 up type can bitrate 1000000 2>/dev/null; \
@@ -132,19 +134,35 @@ int main(){
 		producer = make_unique<thread>(&CANBus::listen, &bus, dashData);
 	}
 	else{
-		cerr << "CAN unavailable; running dashboard with default zero values." << endl;
+		cerr << "CAN unavailable; running dashboard without live readings." << endl;
 	}
-#endif
 
-	int ui_result = run_dashboard_ui(dashData);
+	int ui_result = run_dashboard_ui(dashData, [&dashData](auto){
+		DashboardFrame frame;
+		// These are the readings the existing CAN decoder has in common with the new UI.
+		for(const auto& point : dashData->get_points()){
+			if(!point->has_value){
+				continue;
+			}
+			if(point->title == "RPM"){
+				frame.values.rpm = point->value;
+			}
+			else if(point->title == "Speed"){
+				frame.values.speed_mph = point->value;
+			}
+			else if(point->title == "Coolant Temp."){
+				frame.values.coolant_c = point->value;
+			}
+		}
+		return frame;
+	});
 
 	dashData->ui_run = false;
-#ifndef _WIN32
 	if(producer != nullptr && producer->joinable()){
 		producer->join();
 	}
-#endif
 	return ui_result;
+#endif
 }
 
 
