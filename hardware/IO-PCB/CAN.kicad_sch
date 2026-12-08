@@ -2718,7 +2718,7 @@
 		(uuid "47c920f9-bb93-4f19-ac0e-25708f3b940c")
 	)
 	(junction
-		(at 72.39 90.17)
+		(at 73.66 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "765d105c-55a5-432f-abe9-485a30d12dae")
@@ -2730,7 +2730,7 @@
 		(uuid "823e7792-fe29-43ca-9c28-ff68811226c8")
 	)
 	(junction
-		(at 72.39 57.15)
+		(at 73.66 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92228976-b882-4bb1-8ad2-0bc1f13a5b31")
@@ -2748,7 +2748,7 @@
 		(uuid "bb33715f-5c4c-458c-812c-a1162ff095e3")
 	)
 	(junction
-		(at 72.39 123.19)
+		(at 73.66 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cedef5c8-919b-4ba7-ae70-c6ee0d3e5a04")
@@ -2772,11 +2772,11 @@
 		(uuid "ffb99993-fefb-4fed-892a-6985c2242a29")
 	)
 	(no_connect
-		(at 41.91 83.82)
+		(at 43.18 87.63)
 		(uuid "04276c8d-f93b-422d-b071-23a04ea062f4")
 	)
 	(no_connect
-		(at 41.91 50.8)
+		(at 43.18 54.61)
 		(uuid "39c7d8e1-dff8-4811-baf9-8280af6b9efb")
 	)
 	(no_connect
@@ -2804,7 +2804,7 @@
 		(uuid "b7d12518-e1a5-4934-a2be-9215ff96558f")
 	)
 	(no_connect
-		(at 41.91 116.84)
+		(at 43.18 120.65)
 		(uuid "cc1811cd-b2d2-4bce-acaa-41098328cba2")
 	)
 	(no_connect
@@ -2956,7 +2956,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 90.17) (xy 72.39 90.17)
+			(xy 68.58 93.98) (xy 73.66 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3136,7 +3136,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 111.76) (xy 72.39 111.76)
+			(xy 68.58 115.57) (xy 73.66 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3236,7 +3236,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 90.17) (xy 76.2 90.17)
+			(xy 73.66 93.98) (xy 77.47 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3296,7 +3296,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 115.57) (xy 72.39 115.57)
+			(xy 68.58 119.38) (xy 73.66 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3376,7 +3376,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 78.74) (xy 72.39 78.74)
+			(xy 68.58 82.55) (xy 73.66 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3416,7 +3416,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 57.15) (xy 76.2 57.15)
+			(xy 73.66 60.96) (xy 77.47 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3456,7 +3456,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 123.19) (xy 76.2 123.19)
+			(xy 73.66 127) (xy 77.47 127)
 		)
 		(stroke
 			(width 0)
@@ -3476,7 +3476,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 123.19) (xy 72.39 123.19)
+			(xy 68.58 127) (xy 73.66 127)
 		)
 		(stroke
 			(width 0)
@@ -3526,7 +3526,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 50.8) (xy 67.31 49.53)
+			(xy 68.58 54.61) (xy 68.58 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3676,7 +3676,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 116.84) (xy 67.31 115.57)
+			(xy 68.58 120.65) (xy 68.58 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3746,7 +3746,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 83.82) (xy 67.31 82.55)
+			(xy 68.58 87.63) (xy 68.58 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3756,7 +3756,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 55.88) (xy 67.31 57.15)
+			(xy 68.58 59.69) (xy 68.58 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3836,7 +3836,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 82.55) (xy 72.39 82.55)
+			(xy 68.58 86.36) (xy 73.66 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3886,7 +3886,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 45.72) (xy 72.39 45.72)
+			(xy 68.58 49.53) (xy 73.66 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4016,7 +4016,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 88.9) (xy 67.31 90.17)
+			(xy 68.58 92.71) (xy 68.58 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4026,7 +4026,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 49.53) (xy 72.39 49.53)
+			(xy 68.58 53.34) (xy 73.66 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4126,7 +4126,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 121.92) (xy 67.31 123.19)
+			(xy 68.58 125.73) (xy 68.58 127)
 		)
 		(stroke
 			(width 0)
@@ -4196,7 +4196,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 57.15) (xy 72.39 57.15)
+			(xy 68.58 60.96) (xy 73.66 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4315,7 +4315,7 @@
 		(uuid "01d382c1-9b27-49b7-aa22-2e19c02da3c5")
 	)
 	(label "GND_IS02"
-		(at 76.2 90.17 0)
+		(at 77.47 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4425,7 +4425,7 @@
 		(uuid "3c6049a8-37ff-4909-a890-8d5eb98d3550")
 	)
 	(label "GND_IS03"
-		(at 76.2 123.19 0)
+		(at 77.47 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4515,7 +4515,7 @@
 		(uuid "5e3a04b8-1bc5-49da-9ff8-55370e49c484")
 	)
 	(label "5V_IS03"
-		(at 72.39 111.76 0)
+		(at 73.66 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4535,7 +4535,7 @@
 		(uuid "6121071a-744a-4051-a080-322b378bc517")
 	)
 	(label "GND_IS01"
-		(at 76.2 57.15 0)
+		(at 77.47 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4615,7 +4615,7 @@
 		(uuid "8cab8b5b-93d0-4cc2-8312-248774198822")
 	)
 	(label "5V_IS02"
-		(at 72.39 78.74 0)
+		(at 73.66 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4745,7 +4745,7 @@
 		(uuid "cfd608ad-4ad6-4cd7-8e85-00abc271c673")
 	)
 	(label "5V_IS01"
-		(at 72.39 45.72 0)
+		(at 73.66 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4856,7 +4856,7 @@
 	)
 	(hierarchical_label "+24v"
 		(shape input)
-		(at 41.91 78.74 180)
+		(at 43.18 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4867,7 +4867,7 @@
 	)
 	(hierarchical_label "+24v"
 		(shape input)
-		(at 41.91 111.76 180)
+		(at 43.18 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4889,7 +4889,7 @@
 	)
 	(hierarchical_label "+24v"
 		(shape input)
-		(at 41.91 45.72 180)
+		(at 43.18 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5713,7 +5713,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 121.92 0)
+		(at 43.18 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5723,7 +5723,7 @@
 		(dnp no)
 		(uuid "3539172a-60d4-438d-a73c-4a3d149798d6")
 		(property "Reference" "#PWR034"
-			(at 41.91 128.27 0)
+			(at 43.18 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5734,7 +5734,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 41.91 125.73 0)
+			(at 43.18 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5744,7 +5744,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 121.92 0)
+			(at 43.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5755,7 +5755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 121.92 0)
+			(at 43.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5766,7 +5766,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 121.92 0)
+			(at 43.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6355,7 +6355,7 @@
 	)
 	(symbol
 		(lib_id "Würth Magi3C_DCDC:MAGI³C-VISM_SIP-8")
-		(at 54.61 86.36 0)
+		(at 55.88 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6366,7 +6366,7 @@
 		(fields_autoplaced yes)
 		(uuid "800b698b-4b9e-4555-86c4-9102fd18a537")
 		(property "Reference" "U10"
-			(at 54.61 68.58 0)
+			(at 55.88 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6376,7 +6376,7 @@
 			)
 		)
 		(property "Value" "MAGI³C-VISM_SIP-8"
-			(at 54.61 71.12 0)
+			(at 55.88 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6386,7 +6386,7 @@
 			)
 		)
 		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
-			(at 54.61 86.36 0)
+			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6398,7 +6398,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/17791063215_Wurth_Electronics_Inc.pdf"
-			(at 54.61 86.36 0)
+			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6410,7 +6410,7 @@
 			)
 		)
 		(property "Description" "DC DC CONVERTER 3.3-6V 1W"
-			(at 54.61 86.36 0)
+			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6422,7 +6422,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/17791063215_Wurth_Electronics_Inc.pdf"
-			(at 54.61 86.36 0)
+			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6434,7 +6434,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Wurth Electronics Inc."
-			(at 54.61 86.36 0)
+			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6446,7 +6446,7 @@
 			)
 		)
 		(property "MPN" "17791063215"
-			(at 54.61 86.36 0)
+			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6458,7 +6458,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/17791063215/Wurth+Electronics/view-part/"
-			(at 54.61 86.36 0)
+			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6828,7 +6828,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 72.39 53.34 0)
+		(at 73.66 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6838,7 +6838,7 @@
 		(dnp no)
 		(uuid "9e00dde3-c901-40f1-9b71-4804dab8a191")
 		(property "Reference" "R2"
-			(at 74.168 50.038 0)
+			(at 75.438 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6849,7 +6849,7 @@
 			)
 		)
 		(property "Value" "26.7K"
-			(at 74.168 52.07 0)
+			(at 75.438 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6860,7 +6860,7 @@
 			)
 		)
 		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
-			(at 70.612 53.34 90)
+			(at 71.882 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6871,7 +6871,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 53.34 0)
+			(at 73.66 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6882,7 +6882,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 72.39 53.34 0)
+			(at 73.66 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6909,7 +6909,7 @@
 	)
 	(symbol
 		(lib_id "Würth Magi3C_DCDC:MAGI³C-VISM_SIP-8")
-		(at 54.61 53.34 0)
+		(at 55.88 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6920,7 +6920,7 @@
 		(fields_autoplaced yes)
 		(uuid "9fa6d6d8-1594-4bd4-8d3b-9f99e3558a89")
 		(property "Reference" "U9"
-			(at 54.61 35.56 0)
+			(at 55.88 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6930,7 +6930,7 @@
 			)
 		)
 		(property "Value" "MAGI³C-VISM_SIP-8"
-			(at 54.61 38.1 0)
+			(at 55.88 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6940,7 +6940,7 @@
 			)
 		)
 		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
-			(at 54.61 53.34 0)
+			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6952,7 +6952,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/17791063215_Wurth_Electronics_Inc.pdf"
-			(at 54.61 53.34 0)
+			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6964,7 +6964,7 @@
 			)
 		)
 		(property "Description" "DC DC CONVERTER 3.3-6V 1W"
-			(at 54.61 53.34 0)
+			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6976,7 +6976,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/17791063215_Wurth_Electronics_Inc.pdf"
-			(at 54.61 53.34 0)
+			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6988,7 +6988,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Wurth Electronics Inc."
-			(at 54.61 53.34 0)
+			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7000,7 +7000,7 @@
 			)
 		)
 		(property "MPN" "17791063215"
-			(at 54.61 53.34 0)
+			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7012,7 +7012,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/17791063215/Wurth+Electronics/view-part/"
-			(at 54.61 53.34 0)
+			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7410,7 +7410,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 88.9 0)
+		(at 43.18 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7420,7 +7420,7 @@
 		(dnp no)
 		(uuid "b5aca765-b76c-409b-96e2-9b1878028399")
 		(property "Reference" "#PWR033"
-			(at 41.91 95.25 0)
+			(at 43.18 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7431,7 +7431,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 41.91 92.71 0)
+			(at 43.18 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7441,7 +7441,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 88.9 0)
+			(at 43.18 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7452,7 +7452,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 88.9 0)
+			(at 43.18 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7463,7 +7463,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 88.9 0)
+			(at 43.18 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7664,7 +7664,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 55.88 0)
+		(at 43.18 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7674,7 +7674,7 @@
 		(dnp no)
 		(uuid "c47abf3b-7fa0-4456-885c-26967cfe830b")
 		(property "Reference" "#PWR032"
-			(at 41.91 62.23 0)
+			(at 43.18 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7685,7 +7685,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 41.91 59.69 0)
+			(at 43.18 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7695,7 +7695,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 55.88 0)
+			(at 43.18 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7706,7 +7706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 55.88 0)
+			(at 43.18 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7717,7 +7717,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 55.88 0)
+			(at 43.18 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8109,7 +8109,7 @@
 	)
 	(symbol
 		(lib_id "Würth Magi3C_DCDC:MAGI³C-VISM_SIP-8")
-		(at 54.61 119.38 0)
+		(at 55.88 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8120,7 +8120,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2efdebb-c75e-445d-9b01-99359e9f4a22")
 		(property "Reference" "U11"
-			(at 54.61 101.6 0)
+			(at 55.88 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8130,7 +8130,7 @@
 			)
 		)
 		(property "Value" "MAGI³C-VISM_SIP-8"
-			(at 54.61 104.14 0)
+			(at 55.88 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8140,7 +8140,7 @@
 			)
 		)
 		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
-			(at 54.61 119.38 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,7 +8152,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/17791063215_Wurth_Electronics_Inc.pdf"
-			(at 54.61 119.38 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8164,7 +8164,7 @@
 			)
 		)
 		(property "Description" "DC DC CONVERTER 3.3-6V 1W"
-			(at 54.61 119.38 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8176,7 +8176,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/17791063215_Wurth_Electronics_Inc.pdf"
-			(at 54.61 119.38 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8188,7 +8188,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Wurth Electronics Inc."
-			(at 54.61 119.38 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8200,7 +8200,7 @@
 			)
 		)
 		(property "MPN" "17791063215"
-			(at 54.61 119.38 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8212,7 +8212,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/17791063215/Wurth+Electronics/view-part/"
-			(at 54.61 119.38 0)
+			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,7 +8252,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 72.39 86.36 0)
+		(at 73.66 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8262,7 +8262,7 @@
 		(dnp no)
 		(uuid "d4eacaf4-d87c-4a74-952f-74cf927cb7fc")
 		(property "Reference" "R3"
-			(at 74.168 83.058 0)
+			(at 75.438 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8273,7 +8273,7 @@
 			)
 		)
 		(property "Value" "26.7K"
-			(at 74.168 85.09 0)
+			(at 75.438 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8284,7 +8284,7 @@
 			)
 		)
 		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
-			(at 70.612 86.36 90)
+			(at 71.882 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8295,7 +8295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 86.36 0)
+			(at 73.66 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8306,7 +8306,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 72.39 86.36 0)
+			(at 73.66 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8433,7 +8433,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 72.39 119.38 0)
+		(at 73.66 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8443,7 +8443,7 @@
 		(dnp no)
 		(uuid "e15092a5-ac66-484c-8bcc-ce44e4b5b301")
 		(property "Reference" "R4"
-			(at 74.168 116.078 0)
+			(at 75.438 119.888 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8454,7 +8454,7 @@
 			)
 		)
 		(property "Value" "26.7K"
-			(at 74.168 118.11 0)
+			(at 75.438 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8465,7 +8465,7 @@
 			)
 		)
 		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
-			(at 70.612 119.38 90)
+			(at 71.882 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8476,7 +8476,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 119.38 0)
+			(at 73.66 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8487,7 +8487,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 72.39 119.38 0)
+			(at 73.66 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
