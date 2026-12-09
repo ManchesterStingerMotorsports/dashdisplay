@@ -912,7 +912,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "TP1-5,U1-13,J1-7,R1-12,Y1-3,#PWR1-42,BT1,C1-18,D1-3,H1-8,L1-2,M1-2,Module1,Cboot1",
+    "used_designators": "TP1-5,U1-13,J1-7,R1-12,Y1-3,T1-2,#PWR1-42,BT1,C1-18,D1-3,H1-8,L1-2,M1-2,Module1,Cboot1",
     "variants": []
   },
   "sheets": [
