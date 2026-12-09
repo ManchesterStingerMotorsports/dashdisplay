@@ -687,6 +687,10 @@
         "pattern": "/CM5_GPIO ( Ethernet, GPIO, SDCARD)/TRD*"
       },
       {
+        "netclass": "100R",
+        "pattern": "/ETH_LINE*"
+      },
+      {
         "netclass": "90R",
         "pattern": "/CM5_HighSpeed/PCIE_*X_*"
       },
@@ -829,6 +833,41 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "CAN0": [
+        "CAN0_H",
+        "CAN0_L",
+        "CAN0_GND"
+      ],
+      "CAN1": [
+        "CAN1_H",
+        "CAN1_L",
+        "CAN1_GND"
+      ],
+      "CAN2": [
+        "CAN2_H",
+        "CAN2_L",
+        "CAN2_GND"
+      ],
+      "ETH_LINE": [
+        "ETH_LINE0_P",
+        "ETH_LINE0_N",
+        "ETH_LINE1_P",
+        "ETH_LINE1_N",
+        "ETH_LINE2_P",
+        "ETH_LINE2_N",
+        "ETH_LINE3_P",
+        "ETH_LINE3_N"
+      ],
+      "ETH_MDI": [
+        "TRD0_P",
+        "TRD0_N",
+        "TRD1_P",
+        "TRD1_N",
+        "TRD2_P",
+        "TRD2_N",
+        "TRD3_P",
+        "TRD3_N"
+      ],
       "SPI0": [
         "SPI0_SCLK",
         "SPI0_NCS",
@@ -912,7 +951,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "TP1-5,U1-13,J1-7,R1-12,Y1-3,T1-2,#PWR1-42,BT1,C1-18,D1-3,H1-8,L1-2,M1-2,Module1,Cboot1",
+    "used_designators": "L2,#PWR43-48,Cout1,Cff1,Cboot1,Rff1,Cin1,Rfbt1,Cinx1,Rfbb1,Rpg1,U15",
     "variants": []
   },
   "sheets": [
@@ -926,7 +965,7 @@
     ],
     [
       "00000000-0000-0000-0000-00005cff706a",
-      "CM5_GPIO ( Ethernet, GPIO, SDCARD)"
+      "CM5_GPIO ( GPIO, SDCARD)"
     ],
     [
       "00000000-0000-0000-0000-00005ed4bb5b",
@@ -938,7 +977,11 @@
     ],
     [
       "a2298f52-835d-4d08-ac2d-714674113549",
-      "Power Input"
+      "PDM Power Regulation"
+    ],
+    [
+      "61670a07-8bbb-4bb1-8a5b-e59fc630f5b0",
+      "VCU"
     ]
   ],
   "text_variables": {},

@@ -8134,7 +8134,7 @@
 	)
 	(symbol
 		(lib_id "CM5IO:SolderNut")
-		(at 257.81 125.73 0)
+		(at 259.08 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -8145,7 +8145,7 @@
 		(fields_autoplaced yes)
 		(uuid "d724fbc1-c3ee-40a2-95fb-70b7601b787f")
 		(property "Reference" "M2"
-			(at 262.89 124.4599 0)
+			(at 264.16 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8156,7 +8156,7 @@
 			)
 		)
 		(property "Value" "M.2 Solder Nut"
-			(at 262.89 126.9999 0)
+			(at 264.16 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8167,7 +8167,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 125.73 0)
+			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8178,7 +8178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 125.73 0)
+			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8189,7 +8189,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 257.81 125.73 0)
+			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8200,7 +8200,7 @@
 			)
 		)
 		(property "Part Description" "Solder nut for M.2 slot"
-			(at 257.81 125.73 0)
+			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

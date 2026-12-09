@@ -10217,4 +10217,624 @@
 			)
 		)
 	)
+	(symbol "749020010A"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "T"
+			(at 0 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "749020010A"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Footprint" "CM5IO:749020010A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/749020010A.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "350µH LAN 10/100/1000 Base-T Pulse Transformer 1:1 Surface Mount"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://www.we-online.com/components/products/datasheet/749020010A.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Würth Elektronik"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "749020010A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/749020010A/W%25C3%25BCrth+Elektronik+Midcom/view-part/"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(symbol "749020010A_0_0"
+			(rectangle
+				(start -10.16 -19.05)
+				(end 10.16 16.51)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at -12.7 10.16 0)
+				(length 2.54)
+				(name "CD1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 12.7 0)
+				(length 2.54)
+				(name "D1+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "D1-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "CD2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "D2+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "D2-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "CD3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "D3+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -7.62 0)
+				(length 2.54)
+				(name "D3-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -12.7 0)
+				(length 2.54)
+				(name "CD4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "D4+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -15.24 0)
+				(length 2.54)
+				(name "D4-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -15.24 180)
+				(length 2.54)
+				(name "X4-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -10.16 180)
+				(length 2.54)
+				(name "X4+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -12.7 180)
+				(length 2.54)
+				(name "CX4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -7.62 180)
+				(length 2.54)
+				(name "X3-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(name "X3+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 -5.08 180)
+				(length 2.54)
+				(name "CX3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 0 180)
+				(length 2.54)
+				(name "X2-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 5.08 180)
+				(length 2.54)
+				(name "X2+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 2.54 180)
+				(length 2.54)
+				(name "CX2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 7.62 180)
+				(length 2.54)
+				(name "X1-"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 12.7 180)
+				(length 2.54)
+				(name "X1+"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 10.16 180)
+				(length 2.54)
+				(name "CX1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "8STA2-14-35PN"
+		(pin_names (hide yes))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J" (at 0 26.67 0)
+			(effects (font (size 1.1 1.1)))
+		)
+		(property "Value" "8STA2-14-35PN" (at 0 -26.67 0)
+			(effects (font (size 1.1 1.1)))
+		)
+		(property "Footprint" "CM5IO:8STA2-14-35PN" (at 0 0 0) (hide yes)
+			(effects (font (size 1.1 1.1)))
+		)
+		(property "Datasheet" "https://www.fclane.com/sites/default/files/pdf/8sta-series-pc-tail-contacts.pdf" (at 0 0 0) (hide yes)
+			(effects (font (size 1.1 1.1)))
+		)
+		(symbol "8STA2-14-35PN_0_1" (rectangle (start -6.35 24.13) (end 6.35 -24.13) (stroke (width 0.254) (type default)) (fill (type background))))
+		(symbol "8STA2-14-35PN_1_1"
+			(pin passive line (at -8.89 22.86 0) (length 2.54) (name "ETH0+" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 20.32 0) (length 2.54) (name "ETH0-" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 17.78 0) (length 2.54) (name "ETH1+" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 15.24 0) (length 2.54) (name "ETH1-" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 12.7 0) (length 2.54) (name "ETH2+" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 10.16 0) (length 2.54) (name "ETH2-" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 7.62 0) (length 2.54) (name "ETH3+" (effects (font (size 1 1)))) (number "7" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 5.08 0) (length 2.54) (name "ETH3-" (effects (font (size 1 1)))) (number "8" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 2.54 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "9" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 0 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "10" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -2.54 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "11" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -5.08 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "12" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -7.62 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "13" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -10.16 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "14" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -12.7 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "15" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -15.24 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "16" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -17.78 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "17" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -20.32 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "18" (effects (font (size 1 1)))))
+			(pin passive line (at -8.89 -22.86 0) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "19" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 22.86 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "20" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 20.32 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "21" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 17.78 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "22" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 15.24 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "23" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 12.7 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "24" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 10.16 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "25" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 7.62 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "26" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 5.08 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "27" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 2.54 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "28" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 0 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "29" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -2.54 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "30" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -5.08 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "31" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -7.62 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "32" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -10.16 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "33" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -12.7 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "34" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -15.24 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "35" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -17.78 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "36" (effects (font (size 1 1)))))
+			(pin passive line (at 8.89 -20.32 180) (length 2.54) (name "~" (effects (font (size 1 1)))) (number "37" (effects (font (size 1 1)))))
+		)
+	)
 )
