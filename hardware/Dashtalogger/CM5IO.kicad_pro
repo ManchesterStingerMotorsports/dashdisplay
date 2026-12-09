@@ -951,7 +951,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "L2,#PWR43-48,Cout1,Cff1,Cboot1,Rff1,Cin1,Rfbt1,Cinx1,Rfbb1,Rpg1,U15",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
