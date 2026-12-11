@@ -1361,7 +1361,7 @@
 		(uuid "f765c26d-8f91-4aa6-bb64-9514f3e8bee5")
 	)
 	(hierarchical_label "+5V"
-		(shape input)
+		(shape output)
 		(at 184.15 48.26 0)
 		(effects
 			(font
@@ -1371,7 +1371,7 @@
 		)
 		(uuid "12a01a01-e38c-4234-9d3c-fd193255c7aa")
 	)
-	(hierarchical_label "+24V"
+	(hierarchical_label "PDM_24V"
 		(shape input)
 		(at 43.18 48.26 180)
 		(effects

@@ -26,6 +26,8 @@ The WR-MM and VISM footprints come from [Würth Elektronik eiSos](https://github
 
 The unlatched, polarized WR-MM SMT footprints 690367281676, 690367281876, and 690367282676 are from the same Würth library. Their geometry is preserved and their part fields include the datasheet and manufacturer details.
 
+The [WR-FPC 68612014422 footprint](https://github.com/WurthElektronik/KiCad-Library/blob/master/footprints/Connector_SMD_Wurth.pretty/J_Wurth_WR-FPC_68612014422.kicad_mod) and embedded schematic symbol come from Würth Elektronik eiSos under LICENSE.Wurth.pdf. The footprint preserves the pad geometry, corrects the pitch description, and removes the manufacturer-specific 3D model path.
+
 The RPA0010A land pattern follows drawing 4224047/A in the [TPS56637 datasheet](https://www.ti.com/lit/ds/symlink/tps56637.pdf#page=29). The ISO1042 footprint uses the team's existing Ultra Librarian DWV0008A-IPC_A source.
 
 The shared Souriau footprints were exported from the current Sidewall layout and normalized for front-side library placement.
