@@ -1,0 +1,19 @@
+Cmp-Mod V01 Created by PcbNew date = 2026-12-10T18:32:14+00:00
+
+BeginCmp
+TimeStamp = 5adcebcf-87b5-4e44-bda3-8c5c87686aa5
+Path = 
+Reference = REF**;
+ValeurCmp = Board_Medium_Outer-Mounting;
+IdModule = dashdisplay:Board_Medium_Outer-Mounting;
+EndCmp
+
+BeginCmp
+TimeStamp = da7354e6-b8a5-44f7-9093-ef24f7b11b44
+Path = /00000000-0000-0000-0000-00005cff70b1/00000000-0000-0000-0000-00005e471fb9
+Reference = Module1;
+ValeurCmp = ComputeModule5-CM5;
+IdModule = dashdisplay:Raspberry-Pi-5-Compute-Module;
+EndCmp
+
+EndListe

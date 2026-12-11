@@ -622,7 +622,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RPA0010A"
+			(property "Footprint" "dashdisplay:RPA0010A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1814,7 +1814,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "RPA0010A"
+		(property "Footprint" ""
 			(at 195.8848 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2296,7 +2296,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RPA0010A"
+		(property "Footprint" ""
 			(at 176.53 77.7748 0)
 			(hide yes)
 			(show_name no)
@@ -2533,7 +2533,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RPA0010A"
+		(property "Footprint" "dashdisplay:RPA0010A"
 			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2718,7 +2718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "dashdisplay:SOIC-20W_7.5x12.8mm_P1.27mm"
 			(at 186.69 78.74 0)
 			(hide yes)
 			(show_name no)

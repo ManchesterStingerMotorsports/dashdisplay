@@ -5,6 +5,481 @@
 	(uuid "8a7051f2-0480-4d9f-94ab-a043f4196ea9")
 	(paper "A4")
 	(lib_symbols
+		(symbol "8STA2-12-35PN:8STA2-12-35PN"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "8STA2-12-35PN"
+				(at 0 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Footprint" "dashdisplay:8STA2-12-35PN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/wiring-devices-and-connectivity/connectors-cable-assemblies/8sta-series-lightweight-miniature-connector/eaton-souriau-pc-tail-contacts-connector-8STA-datasheet-en-us.pdf#page=10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Description" "Souriau 8STA oval-flange receptacle, shell 12 layout 35, 22 male size 22D PCB tails, normal keying"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(symbol "8STA2-12-35PN_0_1"
+				(rectangle
+					(start -6.35 13.97)
+					(end 6.35 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "8STA2-12-35PN_1_1"
+				(pin passive line
+					(at -8.89 12.7 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 10.16 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 7.62 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 5.08 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -5.08 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -7.62 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -10.16 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -12.7 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 12.7 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 10.16 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 7.62 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 5.08 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -5.08 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -7.62 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -10.16 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -12.7 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "8STA2-14-35PN:8STA2-14-35PN"
 			(pin_names
 				(hide yes)
@@ -34,7 +509,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CM5IO:8STA2-14-35PN"
+			(property "Footprint" "dashdisplay:8STA2-14-35PN"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -750,7 +1225,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Wurth_WR-MM:690368192672"
+		(symbol "Connector_Wurth_WR-MM:690367281876"
 			(pin_names
 				(hide yes)
 			)
@@ -760,225 +1235,191 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "690367281876"
 				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "Value" "690368192672"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-MM_690368192672"
-				(at 0 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.we-online.com/en/components/products/datasheet/690368192672?ki"
-				(at 45.72 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Female Angled Connector with Latch & with Polarization"
+			(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367281876"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "Manufacturer" "Wurth Elektronik"
-				(at 45.72 10.16 0)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367281876.pdf"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Description" "Würth WR-MM 18-pin female straight SMT connector, unlatched and polarized"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Manufacturer" "Würth Elektronik"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
 					)
 				)
 			)
 			(property "Manufacturer URL" "https://www.we-online.com"
-				(at 45.72 7.62 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
 			(property "Series" "WR-MM"
-				(at 45.72 5.08 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
 			(property "Pitch" "2.54 mm"
-				(at 45.72 2.54 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "Mounting Technology" "THT"
-				(at 45.72 0 0)
+			(property "Mounting Technology" "SMT"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "Pins (pcs)" "26"
-				(at 45.72 -2.54 0)
+			(property "Pins (pcs)" "18"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
 			(property "Test Condition P" "per Row"
-				(at 45.72 -5.08 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
 			(property "Gender" "Female"
-				(at 45.72 -7.62 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "Type" "Angled"
-				(at 45.72 -10.16 0)
+			(property "Type" "Straight"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "IR (A)" "1.5"
-				(at 45.72 -12.7 0)
+			(property "Latch" "No"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
 			(property "Polarization" "Yes"
-				(at 45.72 -15.24 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "L (mm)" "37.62"
-				(at 45.72 -17.78 0)
+			(property "L (mm)" "24.86"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.1 1.1)
 					)
 				)
 			)
-			(property "Working Voltage (V (AC))" "250"
-				(at 45.72 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Contact Resistance (mohm)" "10"
-				(at 45.72 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tol. R" "max."
-				(at 45.72 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "THT"
+			(property "ki_keywords" "WR-MM polarized SMT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -989,7 +1430,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*WR-MM*"
+			(property "ki_fp_filters" "J_Wurth_WR-MM_690367281876"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1000,1080 +1441,1085 @@
 					)
 				)
 			)
-			(symbol "690368192672_1_1"
+			(symbol "690367281876_0_1"
 				(rectangle
-					(start -33.02 2.54)
-					(end 33.02 -2.54)
+					(start -3.81 11.43)
+					(end 3.81 -11.43)
 					(stroke
 						(width 0.254)
-						(type solid)
+						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(circle
-					(center -31.75 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -31.75 -1.778) (xy -31.75 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -29.21 1.778) (xy -29.21 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -29.21 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -26.67 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -26.67 -1.778) (xy -26.67 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -24.13 1.778) (xy -24.13 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -24.13 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -21.59 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -21.59 -1.778) (xy -21.59 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -19.05 1.778) (xy -19.05 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -19.05 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -16.51 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -16.51 -1.778) (xy -16.51 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -13.97 1.778) (xy -13.97 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -13.97 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -11.43 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -11.43 -1.778) (xy -11.43 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -8.89 1.778) (xy -8.89 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -8.89 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -6.35 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 -1.778) (xy -6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 1.778) (xy -3.81 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.81 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.27 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.778) (xy -1.27 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.778) (xy 1.27 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.81 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -1.778) (xy 3.81 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 1.778) (xy 6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 6.35 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 8.89 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.89 -1.778) (xy 8.89 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 1.778) (xy 11.43 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 11.43 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 13.97 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 13.97 -1.778) (xy 13.97 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 1.778) (xy 16.51 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 16.51 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 19.05 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 19.05 -1.778) (xy 19.05 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 21.59 1.778) (xy 21.59 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 21.59 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 24.13 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 24.13 -1.778) (xy 24.13 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 26.67 1.778) (xy 26.67 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 26.67 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 29.21 -1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 29.21 -1.778) (xy 29.21 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 31.75 1.778) (xy 31.75 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 31.75 1.27)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "690367281876_1_1"
 				(pin passive line
-					(at 31.75 6.35 270)
-					(length 3.81)
-					(name "1"
+					(at -6.35 10.16 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 29.21 -6.35 90)
-					(length 3.81)
-					(name "2"
+					(at 6.35 10.16 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 26.67 6.35 270)
-					(length 3.81)
-					(name "3"
+					(at -6.35 7.62 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 24.13 -6.35 90)
-					(length 3.81)
-					(name "4"
+					(at 6.35 7.62 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 21.59 6.35 270)
-					(length 3.81)
-					(name "5"
+					(at -6.35 5.08 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 19.05 -6.35 90)
-					(length 3.81)
-					(name "6"
+					(at 6.35 5.08 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "6"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 16.51 6.35 270)
-					(length 3.81)
-					(name "7"
+					(at -6.35 2.54 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "7"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 13.97 -6.35 90)
-					(length 3.81)
-					(name "8"
+					(at 6.35 2.54 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "8"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 11.43 6.35 270)
-					(length 3.81)
-					(name "9"
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "9"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 8.89 -6.35 90)
-					(length 3.81)
-					(name "10"
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "10"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 6.35 6.35 270)
-					(length 3.81)
-					(name "11"
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "11"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 3.81 -6.35 90)
-					(length 3.81)
-					(name "12"
+					(at 6.35 -2.54 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "12"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 1.27 6.35 270)
-					(length 3.81)
-					(name "13"
+					(at -6.35 -5.08 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "13"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -1.27 -6.35 90)
-					(length 3.81)
-					(name "14"
+					(at 6.35 -5.08 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "14"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -3.81 6.35 270)
-					(length 3.81)
-					(name "15"
+					(at -6.35 -7.62 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "15"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -6.35 -6.35 90)
-					(length 3.81)
-					(name "16"
+					(at 6.35 -7.62 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "16"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -8.89 6.35 270)
-					(length 3.81)
-					(name "17"
+					(at -6.35 -10.16 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "17"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -6.35 90)
-					(length 3.81)
-					(name "18"
+					(at 6.35 -10.16 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "18"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Wurth_WR-MM:690367282676"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "690367282676"
+				(at 0 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Manufacturer" "Würth Elektronik"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Manufacturer URL" "https://www.we-online.com"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Series" "WR-MM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Pitch" "2.54 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Mounting Technology" "SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Pins (pcs)" "26"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Test Condition P" "per Row"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Gender" "Female"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Type" "Straight"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Latch" "No"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Polarization" "Yes"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "L (mm)" "35.02"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "IR (A)" "1.5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Working Voltage (V (AC))" "250"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Contact Resistance (mohm)" "10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Tol. R" "max."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "ki_keywords" "WR-MM polarized SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "J_Wurth_WR-MM_690367282676"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "690367282676_0_1"
+				(rectangle
+					(start -3.81 16.51)
+					(end 3.81 -16.51)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "690367282676_1_1"
+				(pin passive line
+					(at -6.35 15.24 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -13.97 6.35 270)
-					(length 3.81)
-					(name "19"
+					(at 6.35 15.24 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 12.7 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 12.7 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 10.16 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 10.16 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 7.62 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 7.62 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 5.08 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 5.08 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -5.08 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -5.08 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -7.62 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
 							)
 						)
 					)
 					(number "19"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -16.51 -6.35 90)
-					(length 3.81)
-					(name "20"
+					(at 6.35 -7.62 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "20"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -19.05 6.35 270)
-					(length 3.81)
-					(name "21"
+					(at -6.35 -10.16 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "21"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -21.59 -6.35 90)
-					(length 3.81)
-					(name "22"
+					(at 6.35 -10.16 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "22"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -24.13 6.35 270)
-					(length 3.81)
-					(name "23"
+					(at -6.35 -12.7 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "23"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -26.67 -6.35 90)
-					(length 3.81)
-					(name "24"
+					(at 6.35 -12.7 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "24"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -29.21 6.35 270)
-					(length 3.81)
-					(name "25"
+					(at -6.35 -15.24 0)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "25"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -31.75 -6.35 90)
-					(length 3.81)
-					(name "26"
+					(at 6.35 -15.24 180)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "26"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
@@ -2082,9 +2528,539 @@
 			(embedded_fonts no)
 		)
 	)
+	(label "CAN0_H"
+		(at 246.38 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0fddcf08-792a-4c34-b143-9f4a1a0e715f")
+	)
+	(label "WSP_3_GND"
+		(at 264.16 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18a7e88f-7d96-4913-b46f-ec89127f0a23")
+	)
+	(label "WSP_1_PWR"
+		(at 264.16 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e45aa53-1fbd-40ae-963c-52f723b1fec4")
+	)
+	(label "ETH_LINE0_N"
+		(at 214.63 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22888a56-c980-4bb3-8955-0cc04473775b")
+	)
+	(label "CAN1_L"
+		(at 196.85 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "230f5a68-f5b7-4219-9a80-30629e8cffea")
+	)
+	(label "BPS_GND"
+		(at 264.16 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c099539-be35-4bf2-82ec-8080a2fff8a3")
+	)
+	(label "ETH_LINE1_N"
+		(at 214.63 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3340b894-7356-474d-82c7-6ed003c48aee")
+	)
+	(label "APPS_B_SIG"
+		(at 246.38 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3428f3c9-a785-41cb-9622-454ef24bdc61")
+	)
+	(label "CAN1_H"
+		(at 246.38 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "351e7ead-2776-4c30-b9f7-c6c283740923")
+	)
+	(label "R2D_BUTTON_IN"
+		(at 246.38 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3d7a9a37-7c8b-4d60-bed6-a8a49eadd05f")
+	)
+	(label "CAN0_L"
+		(at 246.38 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3efb701c-69e4-4e4c-b2b3-e3ff0b552e5a")
+	)
+	(label "CAN1_L"
+		(at 246.38 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "40a33be3-1889-4894-95b5-fe9846662ac3")
+	)
+	(label "R2D_LED_HIGHSIDE"
+		(at 246.38 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "49196b5e-97ad-45f2-a16a-5ad4b897c550")
+	)
+	(label "CAN2_L"
+		(at 196.85 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4cb89504-62c2-4bca-8bb8-d0e544d01742")
+	)
+	(label "ETH_LINE0_P"
+		(at 214.63 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5773c753-cf34-4128-81b5-95355a36bf1e")
+	)
+	(label "APPS_B_GND"
+		(at 246.38 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5de3e02d-8c23-429e-b070-412aa4e4d24a")
+	)
+	(label "PDM_GND"
+		(at 264.16 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f9e0656-234e-4c88-9c4f-8b6e3a95f7d2")
+	)
+	(label "CAN0_GND"
+		(at 246.38 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "61fe19e9-aa01-4001-b151-b0d20cc9dd12")
+	)
+	(label "ETH_LINE2_N"
+		(at 214.63 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66247655-0523-41f5-94c2-eb7275ec1718")
+	)
+	(label "WSP_4_GND"
+		(at 264.16 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66af885a-d40b-49cc-9f4c-30939122df17")
+	)
+	(label "CAN2_L"
+		(at 246.38 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "66e8f051-c3e0-4df6-b735-21e89d4b807a")
+	)
+	(label "BPS_PWR"
+		(at 264.16 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72739266-0570-4f58-8c85-e083e82ab6fa")
+	)
+	(label "WSP_2_SIG"
+		(at 264.16 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "734edbed-c140-4fe1-aa7a-3c2cd5b7ce38")
+	)
+	(label "APPS_A_GND"
+		(at 246.38 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76585f95-2fb8-4bcc-bf66-b31a0ff7a772")
+	)
+	(label "WSP_2_GND"
+		(at 264.16 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "79304d69-3b06-472d-94d7-25e59cc8acc5")
+	)
+	(label "WSP_1_SIG"
+		(at 264.16 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "79bfa831-7dd5-43bc-ace5-2627706978d8")
+	)
+	(label "APPS_B_PWR"
+		(at 246.38 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "79dd4b76-f7c2-4a8e-8ba9-1dd409843946")
+	)
+	(label "CAN1_H"
+		(at 196.85 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "807cb522-fff1-4362-993a-ae8a3bd1458b")
+	)
+	(label "CAN0_L"
+		(at 196.85 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "81786101-ac4d-4a1a-b1cb-797a560e35fa")
+	)
+	(label "BPS_SIG"
+		(at 264.16 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8506362c-15d9-47f3-9c6e-3262046695e9")
+	)
+	(label "ETH_LINE3_P"
+		(at 214.63 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "855b435b-97eb-4bbb-a6ca-c2052f12fccd")
+	)
+	(label "WSP_4_SIG"
+		(at 264.16 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "878cfeb5-6eef-48a2-885e-f384625009d0")
+	)
+	(label "ETH_LINE1_P"
+		(at 214.63 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bf58914-66d4-4d64-a9bf-a65c2b059086")
+	)
+	(label "CAN2_GND"
+		(at 196.85 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8c41e41b-0e9c-4742-914b-777299ca228e")
+	)
+	(label "PDM_24V"
+		(at 264.16 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "917abc1b-df01-40ef-b013-850d066bf1dd")
+	)
+	(label "WSP_4_PWR"
+		(at 264.16 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95d6eab5-023a-40d9-bfbe-ab141b4340aa")
+	)
+	(label "APPS_A_PWR"
+		(at 246.38 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a19e123b-cbdc-4102-833c-6df47398260a")
+	)
+	(label "WSP_1_GND"
+		(at 264.16 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9ff3400-0c5d-4757-ae40-cb659a61c2c8")
+	)
+	(label "WSP_3_PWR"
+		(at 264.16 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "acf39b12-6829-48d9-9e67-e8df581a0172")
+	)
+	(label "APPS_A_SIG"
+		(at 246.38 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b078e97b-6e85-4e7d-ab3f-f36271cefc90")
+	)
+	(label "CAN1_GND"
+		(at 246.38 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bbcbfb9a-5709-4fde-81bb-3bfb078f8b0c")
+	)
+	(label "CAN2_GND"
+		(at 246.38 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c0a3d771-360f-4125-af90-96ffe6c70242")
+	)
+	(label "CAN0_GND"
+		(at 196.85 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c482709d-1aea-4d4f-85b0-ff6a1d236b1c")
+	)
+	(label "ETH_LINE2_P"
+		(at 214.63 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbc79ae5-02a0-4083-9f02-39883e7afc6c")
+	)
+	(label "CAN0_H"
+		(at 196.85 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cddb3f42-37b5-42a3-b140-dc337731607c")
+	)
+	(label "ETH_LINE3_N"
+		(at 214.63 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d15c565b-1349-446b-a760-ad4bd4f434b3")
+	)
+	(label "R2D_BUTTON_OUT"
+		(at 246.38 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d76fec35-135e-4be5-95ae-2dd0e430a4b0")
+	)
+	(label "R2D_LED_LOWSIDE"
+		(at 246.38 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "daea794b-d6fb-4d3c-9d83-c8b3c5d03939")
+	)
+	(label "CAN1_GND"
+		(at 196.85 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dbed619e-698e-433d-af42-6492ff641c93")
+	)
+	(label "WSP_2_PWR"
+		(at 264.16 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb0a7f85-033e-48cf-89c3-49ae26a7959a")
+	)
+	(label "WSP_3_SIG"
+		(at 264.16 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f309a039-ecdb-4dd1-8556-d9ded552c3aa")
+	)
+	(label "CAN2_H"
+		(at 196.85 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f40818df-a39e-48e6-9299-acd699bab1c0")
+	)
+	(label "CAN2_H"
+		(at 246.38 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f984ef63-d767-4278-a0dd-296236d0cead")
+	)
 	(symbol
-		(lib_id "Connector_Wurth_WR-MM:690368192672")
-		(at 52.07 59.69 90)
+		(lib_id "Connector_Wurth_WR-MM:690367282676")
+		(at 52.07 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2095,245 +3071,248 @@
 		(fields_autoplaced yes)
 		(uuid "0770f383-6bae-4b85-80bf-579ef401ae0f")
 		(property "Reference" "J7"
-			(at 52.0699 93.98 0)
+			(at 52.07 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "690368192672"
-			(at 64.77 59.69 0)
-			(hide yes)
+		(property "Value" "690367282676"
+			(at 52.07 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-MM_690368192672"
-			(at 36.83 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.we-online.com/en/components/products/datasheet/690368192672?ki"
-			(at 39.37 13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Female Angled Connector with Latch & with Polarization"
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
 			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
-			(at 41.91 13.97 0)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
+			(at 52.07 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 52.07 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 44.45 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Series" "WR-MM"
-			(at 46.99 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Pitch" "2.54 mm"
-			(at 49.53 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 52.07 13.97 0)
+		(property "Mounting Technology" "SMT"
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Pins (pcs)" "26"
-			(at 54.61 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Test Condition P" "per Row"
-			(at 57.15 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Gender" "Female"
-			(at 59.69 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Type" "Angled"
-			(at 62.23 13.97 0)
+		(property "Type" "Straight"
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "IR (A)" "1.5"
-			(at 64.77 13.97 0)
+		(property "Latch" "No"
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Polarization" "Yes"
-			(at 67.31 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "L (mm)" "37.62"
-			(at 69.85 13.97 0)
+		(property "L (mm)" "35.02"
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "IR (A)" "1.5"
+			(at 52.07 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Working Voltage (V (AC))" "250"
-			(at 72.39 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Contact Resistance (mohm)" "10"
-			(at 74.93 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Tol. R" "max."
-			(at 77.47 13.97 0)
+			(at 52.07 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(pin "1"
 			(uuid "b97ff683-6af8-4af2-a5eb-51185b6927d4")
 		)
+		(pin "2"
+			(uuid "d7cff4ba-d269-40dd-8c69-69de1a9dd22d")
+		)
 		(pin "3"
 			(uuid "74a926c5-682d-4cc7-bd94-2db7ffa83993")
 		)
-		(pin "8"
-			(uuid "ed69d223-1d74-4ffa-bd21-64825aeade40")
-		)
-		(pin "11"
-			(uuid "5a70819a-07f5-4614-8c35-624f03187e54")
-		)
-		(pin "9"
-			(uuid "408b8d42-1ab2-4d69-b860-8b51f3093e65")
-		)
-		(pin "10"
-			(uuid "45b21a16-2419-45ad-a0d1-fe30113e5ec1")
-		)
 		(pin "4"
 			(uuid "2ff86153-2148-44f5-b03e-68f2f68cff24")
+		)
+		(pin "5"
+			(uuid "2c2f6164-1f39-46e7-881f-7b54b96d3d27")
 		)
 		(pin "6"
 			(uuid "235debde-e71e-46b1-9ecf-262a35bfc286")
@@ -2341,56 +3320,62 @@
 		(pin "7"
 			(uuid "09a1e955-dc45-4d94-94c2-a7f2d2d7f25f")
 		)
-		(pin "5"
-			(uuid "2c2f6164-1f39-46e7-881f-7b54b96d3d27")
+		(pin "8"
+			(uuid "ed69d223-1d74-4ffa-bd21-64825aeade40")
 		)
-		(pin "2"
-			(uuid "d7cff4ba-d269-40dd-8c69-69de1a9dd22d")
+		(pin "9"
+			(uuid "408b8d42-1ab2-4d69-b860-8b51f3093e65")
 		)
-		(pin "21"
-			(uuid "c5cf720d-7f66-47d3-b2ea-d15ab9aef094")
+		(pin "10"
+			(uuid "45b21a16-2419-45ad-a0d1-fe30113e5ec1")
 		)
-		(pin "17"
-			(uuid "b5c51fca-304f-4456-966e-711732d27ac0")
-		)
-		(pin "24"
-			(uuid "bd2cd7c4-635b-4311-af01-e395cf081fa4")
+		(pin "11"
+			(uuid "5a70819a-07f5-4614-8c35-624f03187e54")
 		)
 		(pin "12"
 			(uuid "1e4777e8-cc59-4df8-ab7f-7970a3b29d31")
 		)
-		(pin "20"
-			(uuid "e0969858-fecf-4c13-8b24-c475332bea1e")
+		(pin "13"
+			(uuid "27c88e4e-d543-44e5-94c0-825d9857d654")
 		)
 		(pin "14"
 			(uuid "b7f7ebbf-c3a6-4ad9-8f4f-548aa67fabda")
 		)
-		(pin "25"
-			(uuid "642a3e69-a0b9-4b89-a121-fa5c7df042b5")
-		)
-		(pin "13"
-			(uuid "27c88e4e-d543-44e5-94c0-825d9857d654")
-		)
 		(pin "15"
 			(uuid "75858e63-ef2c-467b-8028-6040a6f0f5ef")
-		)
-		(pin "22"
-			(uuid "0cf82565-8bf7-453f-a3a6-52676298ddc9")
-		)
-		(pin "26"
-			(uuid "c587fc59-88b9-4f13-b691-0df38df4ac95")
-		)
-		(pin "19"
-			(uuid "15696108-d216-4e36-b543-15482b250662")
-		)
-		(pin "18"
-			(uuid "4cee2c71-b2e2-4f05-a57b-497782bafbe2")
 		)
 		(pin "16"
 			(uuid "5556e760-a4ed-4cff-8015-13ab5db2169f")
 		)
+		(pin "17"
+			(uuid "b5c51fca-304f-4456-966e-711732d27ac0")
+		)
+		(pin "18"
+			(uuid "4cee2c71-b2e2-4f05-a57b-497782bafbe2")
+		)
+		(pin "19"
+			(uuid "15696108-d216-4e36-b543-15482b250662")
+		)
+		(pin "20"
+			(uuid "e0969858-fecf-4c13-8b24-c475332bea1e")
+		)
+		(pin "21"
+			(uuid "c5cf720d-7f66-47d3-b2ea-d15ab9aef094")
+		)
+		(pin "22"
+			(uuid "0cf82565-8bf7-453f-a3a6-52676298ddc9")
+		)
 		(pin "23"
 			(uuid "a0bd95e5-b3b7-48a0-9707-2c88e0d42195")
+		)
+		(pin "24"
+			(uuid "bd2cd7c4-635b-4311-af01-e395cf081fa4")
+		)
+		(pin "25"
+			(uuid "642a3e69-a0b9-4b89-a121-fa5c7df042b5")
+		)
+		(pin "26"
+			(uuid "c587fc59-88b9-4f13-b691-0df38df4ac95")
 		)
 		(instances
 			(project "Sidewall_Connector_Board"
@@ -2403,7 +3388,7 @@
 	)
 	(symbol
 		(lib_id "8STA2-14-35PN:8STA2-14-35PN")
-		(at 231.14 118.11 0)
+		(at 255.27 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2414,7 +3399,7 @@
 		(fields_autoplaced yes)
 		(uuid "17a213b7-6cb8-48b1-ad91-a77c6cdbc728")
 		(property "Reference" "J2"
-			(at 231.14 88.9 0)
+			(at 255.27 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2424,7 +3409,7 @@
 			)
 		)
 		(property "Value" "8STA2-14-35PN"
-			(at 231.14 91.44 0)
+			(at 255.27 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2433,8 +3418,8 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:8STA2-14-35PN"
-			(at 231.14 118.11 0)
+		(property "Footprint" "dashdisplay:8STA2-14-35PN"
+			(at 255.27 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2445,7 +3430,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.fclane.com/sites/default/files/pdf/8sta-series-pc-tail-contacts.pdf"
-			(at 231.14 118.11 0)
+			(at 255.27 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2456,7 +3441,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 231.14 118.11 0)
+			(at 255.27 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2587,8 +3572,736 @@
 		)
 	)
 	(symbol
+		(lib_id "8STA2-12-35PN:8STA2-12-35PN")
+		(at 205.74 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19535c87-2194-4d48-ac68-ea7604cda751")
+		(property "Reference" "J8"
+			(at 205.74 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "8STA2-12-35PN"
+			(at 205.74 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:8STA2-12-35PN"
+			(at 205.74 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/wiring-devices-and-connectivity/connectors-cable-assemblies/8sta-series-lightweight-miniature-connector/eaton-souriau-pc-tail-contacts-connector-8STA-datasheet-en-us.pdf#page=10"
+			(at 205.74 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Souriau 8STA oval-flange receptacle, shell 12 layout 35, 22 male size 22D PCB tails, normal keying"
+			(at 205.74 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c2610a5-eb28-463f-ba94-64458f7ec316")
+		)
+		(pin "2"
+			(uuid "db654ec4-d2d5-4031-8fde-c74d0e44c7e4")
+		)
+		(pin "3"
+			(uuid "ab1da5e2-1bbe-4215-a20e-ad86c4e42064")
+		)
+		(pin "4"
+			(uuid "c8a6f490-81b0-42e6-a50c-0de19e64550d")
+		)
+		(pin "5"
+			(uuid "8350747b-226a-46ce-89c7-2613ca23733a")
+		)
+		(pin "6"
+			(uuid "acb0d2b3-d757-4c25-9b5e-6bce7c90101a")
+		)
+		(pin "7"
+			(uuid "970345be-1196-4add-b904-e58a526353b0")
+		)
+		(pin "8"
+			(uuid "7c92a645-9c56-4ce5-8f59-8f9009e5d396")
+		)
+		(pin "9"
+			(uuid "2fffbdc3-acb2-4bb4-8f7e-6045feb15cd1")
+		)
+		(pin "10"
+			(uuid "744c4f98-6f33-44e3-8a12-6911f6b4ff71")
+		)
+		(pin "11"
+			(uuid "bfdbfe4d-9d9e-405d-bcea-7b884b9c0ef4")
+		)
+		(pin "12"
+			(uuid "3f2ff466-c972-44fc-a7d1-5c05656f6482")
+		)
+		(pin "13"
+			(uuid "dab3edb0-b788-4010-8d1e-832035501d1e")
+		)
+		(pin "14"
+			(uuid "7b9f1041-5936-4eb3-b641-5c3c4e0b4c5c")
+		)
+		(pin "15"
+			(uuid "7bf4e134-68cf-4512-b768-15187bf951c3")
+		)
+		(pin "16"
+			(uuid "7300e58a-f692-4f29-bceb-bc1dcf8fde59")
+		)
+		(pin "17"
+			(uuid "09533d4d-31e7-4011-85c4-140192836a4b")
+		)
+		(pin "18"
+			(uuid "89cd8647-3d8a-4621-a2dd-0960fecedfa6")
+		)
+		(pin "19"
+			(uuid "4858900e-e6f3-4c20-969a-1ceb8e445a08")
+		)
+		(pin "20"
+			(uuid "6950f82b-2cb4-42fe-a51b-6d5234f934a2")
+		)
+		(pin "21"
+			(uuid "388fbfc6-dd61-4ca8-9e1b-3b89f9e3d03f")
+		)
+		(pin "22"
+			(uuid "d233ecff-6c12-4804-bd72-c667e4e20d57")
+		)
+		(instances
+			(project "Sidewall_Connector_Board"
+				(path "/8a7051f2-0480-4d9f-94ab-a043f4196ea9"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Wurth_WR-MM:690367282676")
+		(at 104.14 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4599991b-e126-45bc-b59b-d0238c09224b")
+		(property "Reference" "J12"
+			(at 104.14 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "690367282676"
+			(at 104.14 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer URL" "https://www.we-online.com"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Series" "WR-MM"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pitch" "2.54 mm"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Mounting Technology" "SMT"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pins (pcs)" "26"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Test Condition P" "per Row"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Gender" "Female"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Type" "Straight"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Latch" "No"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Polarization" "Yes"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "L (mm)" "35.02"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "IR (A)" "1.5"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Working Voltage (V (AC))" "250"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Contact Resistance (mohm)" "10"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Tol. R" "max."
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80786692-1a65-4bce-8e06-cff551ca5b66")
+		)
+		(pin "2"
+			(uuid "643ea53f-74ba-442d-b8c7-21cae1351e51")
+		)
+		(pin "3"
+			(uuid "612bea0a-8e0a-4b4b-b6bc-5fd25b65c66f")
+		)
+		(pin "4"
+			(uuid "ca28ba56-ea1b-4d1c-b2b9-7ba6ee272e72")
+		)
+		(pin "5"
+			(uuid "ab6f1851-f5cb-45c3-b5b2-1c76358deeaf")
+		)
+		(pin "6"
+			(uuid "65022385-9198-43ea-8bd8-61d4141e05e4")
+		)
+		(pin "7"
+			(uuid "5dbabe7d-cc54-4204-970d-3a17db8164f0")
+		)
+		(pin "8"
+			(uuid "87d643f5-3cb8-4e68-94ae-e9a8e2cb9295")
+		)
+		(pin "9"
+			(uuid "bfe6a208-1b91-4444-ba79-4925672cb345")
+		)
+		(pin "10"
+			(uuid "600d0824-858a-4c84-96c0-277d917a1557")
+		)
+		(pin "11"
+			(uuid "3e07c0ec-1985-4fbb-85c5-147216720132")
+		)
+		(pin "12"
+			(uuid "1c5c4975-decc-4490-bd22-1847972031f1")
+		)
+		(pin "13"
+			(uuid "9132db50-199d-4371-a90d-392c9d981c27")
+		)
+		(pin "14"
+			(uuid "1a1a81e8-24ea-4079-9b94-bc8db8c94c6e")
+		)
+		(pin "15"
+			(uuid "a57f0ea3-370a-404b-b88c-72eaca89c0ab")
+		)
+		(pin "16"
+			(uuid "a84493b2-2aa2-4fe9-8aac-90141ef8ff05")
+		)
+		(pin "17"
+			(uuid "0d914c7e-ae85-4a98-bd03-02873040c2b8")
+		)
+		(pin "18"
+			(uuid "30301cba-178d-43da-9f8c-e94687fbf39e")
+		)
+		(pin "19"
+			(uuid "caa3ed8c-1dc0-443a-a126-7fd6a7460ae6")
+		)
+		(pin "20"
+			(uuid "526b69ef-554a-4afb-9f80-fae81e61b4ed")
+		)
+		(pin "21"
+			(uuid "278d841f-58be-4aea-830f-ad03aaaa2e14")
+		)
+		(pin "22"
+			(uuid "47e64372-8a1c-4d09-8255-8a39225cbb3a")
+		)
+		(pin "23"
+			(uuid "2bb5536e-e52e-477f-bf94-379e36b47eb8")
+		)
+		(pin "24"
+			(uuid "8e9cd577-10f9-420c-b299-81b27f26b76c")
+		)
+		(pin "25"
+			(uuid "c0dffc25-cb7f-4df4-8791-60f2657ee6e5")
+		)
+		(pin "26"
+			(uuid "c2df424d-b3f9-437f-921a-724985c20796")
+		)
+		(instances
+			(project "Sidewall_Connector_Board"
+				(path "/8a7051f2-0480-4d9f-94ab-a043f4196ea9"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Wurth_WR-MM:690367281876")
+		(at 130.81 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f4c8903-0410-4e37-b341-715dde1ec3b1")
+		(property "Reference" "J9"
+			(at 130.81 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "690367281876"
+			(at 130.81 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367281876"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367281876.pdf"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Würth WR-MM 18-pin female straight SMT connector, unlatched and polarized"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer URL" "https://www.we-online.com"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Series" "WR-MM"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pitch" "2.54 mm"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Mounting Technology" "SMT"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pins (pcs)" "18"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Test Condition P" "per Row"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Gender" "Female"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Type" "Straight"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Latch" "No"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Polarization" "Yes"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "L (mm)" "24.86"
+			(at 130.81 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8ccb38a-fab4-402c-91ff-40278c5000e0")
+		)
+		(pin "2"
+			(uuid "9105aa7e-8a05-4228-9394-2c3c036b78cf")
+		)
+		(pin "3"
+			(uuid "179a92ff-e91a-4295-b19a-ef4fc016d573")
+		)
+		(pin "4"
+			(uuid "8f0eda65-d0ea-47fb-a413-b974ea20ebf7")
+		)
+		(pin "5"
+			(uuid "b92d186f-9f0a-4e71-9aae-0e06fd483b0c")
+		)
+		(pin "6"
+			(uuid "f5525f7b-1e5e-42a0-9c92-adb0d14acba6")
+		)
+		(pin "7"
+			(uuid "06849349-1756-4104-ad54-43e4ebe2ab78")
+		)
+		(pin "8"
+			(uuid "6bd7968f-9c5c-47aa-80e7-75eb5f2623db")
+		)
+		(pin "9"
+			(uuid "367940c0-c55c-46f9-82f1-ba12a6d19212")
+		)
+		(pin "10"
+			(uuid "85ba8521-b51f-4409-92bf-7a148875214a")
+		)
+		(pin "11"
+			(uuid "d78c5bc9-07f6-415c-80b6-0f2394a00d00")
+		)
+		(pin "12"
+			(uuid "672de86d-d813-4df5-9797-6cb4d24a619d")
+		)
+		(pin "13"
+			(uuid "97f78ddd-8d8c-4e29-8582-67ed046682bd")
+		)
+		(pin "14"
+			(uuid "ad5b00a0-0427-4ad6-b995-df2d116ff7de")
+		)
+		(pin "15"
+			(uuid "8f33eaa2-359f-40ae-9fc5-001e18aa6d9c")
+		)
+		(pin "16"
+			(uuid "c4126223-bcdc-4bed-8743-7eb6906dceb2")
+		)
+		(pin "17"
+			(uuid "3bbba219-7b86-49b7-a975-dd0b4f105acf")
+		)
+		(pin "18"
+			(uuid "0ca01a6e-ff13-4937-aa7e-1489e6bf7d36")
+		)
+		(instances
+			(project "Sidewall_Connector_Board"
+				(path "/8a7051f2-0480-4d9f-94ab-a043f4196ea9"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "8STA2-14-35PN:8STA2-14-35PN")
-		(at 231.14 57.15 0)
+		(at 255.27 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2599,7 +4312,7 @@
 		(fields_autoplaced yes)
 		(uuid "6f9ebdff-17a5-4f2c-8e03-830cb3da818a")
 		(property "Reference" "J1"
-			(at 231.14 27.94 0)
+			(at 255.27 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2609,7 +4322,7 @@
 			)
 		)
 		(property "Value" "8STA2-14-35PN"
-			(at 231.14 30.48 0)
+			(at 255.27 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2618,8 +4331,8 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:8STA2-14-35PN"
-			(at 231.14 57.15 0)
+		(property "Footprint" "dashdisplay:8STA2-14-35PN"
+			(at 255.27 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2630,7 +4343,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.fclane.com/sites/default/files/pdf/8sta-series-pc-tail-contacts.pdf"
-			(at 231.14 57.15 0)
+			(at 255.27 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2641,7 +4354,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 231.14 57.15 0)
+			(at 255.27 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2772,8 +4485,268 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Wurth_WR-MM:690368192672")
-		(at 52.07 138.43 90)
+		(lib_id "Connector_Wurth_WR-MM:690367281876")
+		(at 130.81 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "793e3d35-7891-4007-8394-e69038428fd5")
+		(property "Reference" "J13"
+			(at 130.81 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "690367281876"
+			(at 130.81 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367281876"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367281876.pdf"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Würth WR-MM 18-pin female straight SMT connector, unlatched and polarized"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer URL" "https://www.we-online.com"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Series" "WR-MM"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pitch" "2.54 mm"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Mounting Technology" "SMT"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pins (pcs)" "18"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Test Condition P" "per Row"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Gender" "Female"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Type" "Straight"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Latch" "No"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Polarization" "Yes"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "L (mm)" "24.86"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee82d1bd-d492-419e-bcc5-85ec987c0c26")
+		)
+		(pin "2"
+			(uuid "67be399a-a213-42fa-a7a7-ba2c24456cad")
+		)
+		(pin "3"
+			(uuid "c53163a6-c274-49f5-9f9b-3f4192abeb9a")
+		)
+		(pin "4"
+			(uuid "3ab4d725-ea15-448d-9962-40c2ecad099d")
+		)
+		(pin "5"
+			(uuid "38d0f6e1-5176-4d6c-85fe-9df44cba7a08")
+		)
+		(pin "6"
+			(uuid "0e36bec6-5ea1-4ff6-9782-2be2ef9cf8b4")
+		)
+		(pin "7"
+			(uuid "b868cbf5-e5db-408b-a8e7-27c7149b8081")
+		)
+		(pin "8"
+			(uuid "d43e34f6-9b73-4cff-b39a-b9bdd5e635b6")
+		)
+		(pin "9"
+			(uuid "b7923150-a894-4cb6-b145-40b95aa26620")
+		)
+		(pin "10"
+			(uuid "06de2338-ff9e-4642-bb7d-c577935d6864")
+		)
+		(pin "11"
+			(uuid "a5efe4ca-8a95-4497-a574-9be41caefadf")
+		)
+		(pin "12"
+			(uuid "65308933-543d-491c-8fc5-6d63c273c47c")
+		)
+		(pin "13"
+			(uuid "fb588a58-9f0f-4abb-b29d-aebaaa5fb678")
+		)
+		(pin "14"
+			(uuid "e6213c9d-fdf7-45f9-a446-e331f7b6fac3")
+		)
+		(pin "15"
+			(uuid "7cd97b66-fdbd-4537-af76-671f330c3d14")
+		)
+		(pin "16"
+			(uuid "48de97af-5f65-4719-bc05-afa83fd388b0")
+		)
+		(pin "17"
+			(uuid "3a00bad8-2450-43f2-b4df-4ef1cbe60c81")
+		)
+		(pin "18"
+			(uuid "13b8b6ae-f297-4d0f-9885-af4675590329")
+		)
+		(instances
+			(project "Sidewall_Connector_Board"
+				(path "/8a7051f2-0480-4d9f-94ab-a043f4196ea9"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Wurth_WR-MM:690367282676")
+		(at 104.14 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2784,245 +4757,248 @@
 		(fields_autoplaced yes)
 		(uuid "9b78a491-0edc-485d-b892-606e77a40772")
 		(property "Reference" "J6"
-			(at 52.0699 172.72 0)
+			(at 104.14 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "690368192672"
-			(at 64.77 138.43 0)
+		(property "Value" "690367282676"
+			(at 104.14 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-MM_690368192672"
-			(at 36.83 138.43 0)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/en/components/products/datasheet/690368192672?ki"
-			(at 39.37 92.71 0)
+		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Description" "Female Angled Connector with Latch & with Polarization"
-			(at 52.07 138.43 0)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Wurth Elektronik"
-			(at 41.91 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 44.45 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Series" "WR-MM"
-			(at 46.99 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Pitch" "2.54 mm"
-			(at 49.53 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 52.07 92.71 0)
+		(property "Mounting Technology" "SMT"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Pins (pcs)" "26"
-			(at 54.61 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Test Condition P" "per Row"
-			(at 57.15 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Gender" "Female"
-			(at 59.69 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Type" "Angled"
-			(at 62.23 92.71 0)
+		(property "Type" "Straight"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "IR (A)" "1.5"
-			(at 64.77 92.71 0)
+		(property "Latch" "No"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Polarization" "Yes"
-			(at 67.31 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "L (mm)" "37.62"
-			(at 69.85 92.71 0)
+		(property "L (mm)" "35.02"
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "IR (A)" "1.5"
+			(at 104.14 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Working Voltage (V (AC))" "250"
-			(at 72.39 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Contact Resistance (mohm)" "10"
-			(at 74.93 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Tol. R" "max."
-			(at 77.47 92.71 0)
+			(at 104.14 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(pin "1"
 			(uuid "339a8b1d-e45f-4115-b709-e1fb77ca76a4")
 		)
+		(pin "2"
+			(uuid "9d8281f2-3436-4f89-a648-ad0ada9e705c")
+		)
 		(pin "3"
 			(uuid "682d9355-f647-45ce-bd4e-be6386462c6d")
 		)
-		(pin "8"
-			(uuid "370b4295-e414-4f23-b8b5-614d994bf814")
-		)
-		(pin "11"
-			(uuid "244bf573-6151-40d8-89db-0d3d96371b1c")
-		)
-		(pin "9"
-			(uuid "5af2a296-f969-4855-afa0-2a959a03a66c")
-		)
-		(pin "10"
-			(uuid "afc33d8a-87d5-44f1-b708-253d99c27a6a")
-		)
 		(pin "4"
 			(uuid "600d400e-f5c3-44a4-b882-4e55382c19fe")
+		)
+		(pin "5"
+			(uuid "b330d2cc-8259-4dea-a5f6-726efc05319e")
 		)
 		(pin "6"
 			(uuid "a01dd24c-2c9d-40e4-b8c5-93785160df93")
@@ -3030,56 +5006,62 @@
 		(pin "7"
 			(uuid "375fd66b-e0f0-438a-b91c-cd57a247c126")
 		)
-		(pin "5"
-			(uuid "b330d2cc-8259-4dea-a5f6-726efc05319e")
+		(pin "8"
+			(uuid "370b4295-e414-4f23-b8b5-614d994bf814")
 		)
-		(pin "2"
-			(uuid "9d8281f2-3436-4f89-a648-ad0ada9e705c")
+		(pin "9"
+			(uuid "5af2a296-f969-4855-afa0-2a959a03a66c")
 		)
-		(pin "21"
-			(uuid "28d39153-03f6-4cac-854b-7f21751f43f3")
+		(pin "10"
+			(uuid "afc33d8a-87d5-44f1-b708-253d99c27a6a")
 		)
-		(pin "17"
-			(uuid "87d9aeec-11a2-43ec-9a74-b34053e49ade")
-		)
-		(pin "24"
-			(uuid "50e7d93c-9168-4925-80fc-5ef8a32a9554")
+		(pin "11"
+			(uuid "244bf573-6151-40d8-89db-0d3d96371b1c")
 		)
 		(pin "12"
 			(uuid "ef64764b-550c-4d1d-bb9c-5c21e344aee8")
 		)
-		(pin "20"
-			(uuid "5245d39a-8f0e-40b9-86a1-dfda7f8b44a6")
+		(pin "13"
+			(uuid "159e2116-f14d-40a7-a572-732d76ac4002")
 		)
 		(pin "14"
 			(uuid "b777c34f-f6cc-4076-88e4-ab29080043d1")
 		)
-		(pin "25"
-			(uuid "97e8639c-db1b-4299-990c-b75304e52056")
-		)
-		(pin "13"
-			(uuid "159e2116-f14d-40a7-a572-732d76ac4002")
-		)
 		(pin "15"
 			(uuid "fbcac6c7-fdf5-4995-8c24-232389a23d7a")
-		)
-		(pin "22"
-			(uuid "0b3ecd42-e758-4c68-b688-9e997d97ba48")
-		)
-		(pin "26"
-			(uuid "23043f5b-3f9d-40f2-a097-b5e0e7e68921")
-		)
-		(pin "19"
-			(uuid "5f44e0b0-83dd-44f2-8215-d073e99c38f7")
-		)
-		(pin "18"
-			(uuid "6a0111c9-ec05-466f-80b0-c7d4fc99ac32")
 		)
 		(pin "16"
 			(uuid "8a01b5bb-07b8-4af2-a162-ad4d1141991a")
 		)
+		(pin "17"
+			(uuid "87d9aeec-11a2-43ec-9a74-b34053e49ade")
+		)
+		(pin "18"
+			(uuid "6a0111c9-ec05-466f-80b0-c7d4fc99ac32")
+		)
+		(pin "19"
+			(uuid "5f44e0b0-83dd-44f2-8215-d073e99c38f7")
+		)
+		(pin "20"
+			(uuid "5245d39a-8f0e-40b9-86a1-dfda7f8b44a6")
+		)
+		(pin "21"
+			(uuid "28d39153-03f6-4cac-854b-7f21751f43f3")
+		)
+		(pin "22"
+			(uuid "0b3ecd42-e758-4c68-b688-9e997d97ba48")
+		)
 		(pin "23"
 			(uuid "7096b4bf-61a7-46b4-b7dd-000b5fe7b860")
+		)
+		(pin "24"
+			(uuid "50e7d93c-9168-4925-80fc-5ef8a32a9554")
+		)
+		(pin "25"
+			(uuid "97e8639c-db1b-4299-990c-b75304e52056")
+		)
+		(pin "26"
+			(uuid "23043f5b-3f9d-40f2-a097-b5e0e7e68921")
 		)
 		(instances
 			(project "Sidewall_Connector_Board"
@@ -3091,8 +5073,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Wurth_WR-MM:690368192672")
-		(at 99.06 59.69 90)
+		(lib_id "Connector_Wurth_WR-MM:690367282676")
+		(at 76.2 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3103,245 +5085,248 @@
 		(fields_autoplaced yes)
 		(uuid "b4931d60-c819-4a61-8446-c048041200ce")
 		(property "Reference" "J5"
-			(at 99.0599 93.98 0)
+			(at 76.2 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "690368192672"
-			(at 111.76 59.69 0)
+		(property "Value" "690367282676"
+			(at 76.2 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-MM_690368192672"
-			(at 83.82 59.69 0)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/en/components/products/datasheet/690368192672?ki"
-			(at 86.36 13.97 0)
+		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Description" "Female Angled Connector with Latch & with Polarization"
-			(at 99.06 59.69 0)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Wurth Elektronik"
-			(at 88.9 13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 91.44 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Series" "WR-MM"
-			(at 93.98 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Pitch" "2.54 mm"
-			(at 96.52 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 99.06 13.97 0)
+		(property "Mounting Technology" "SMT"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Pins (pcs)" "26"
-			(at 101.6 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Test Condition P" "per Row"
-			(at 104.14 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Gender" "Female"
-			(at 106.68 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Type" "Angled"
-			(at 109.22 13.97 0)
+		(property "Type" "Straight"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "IR (A)" "1.5"
-			(at 111.76 13.97 0)
+		(property "Latch" "No"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Polarization" "Yes"
-			(at 114.3 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "L (mm)" "37.62"
-			(at 116.84 13.97 0)
+		(property "L (mm)" "35.02"
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "IR (A)" "1.5"
+			(at 76.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Working Voltage (V (AC))" "250"
-			(at 119.38 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Contact Resistance (mohm)" "10"
-			(at 121.92 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Tol. R" "max."
-			(at 124.46 13.97 0)
+			(at 76.2 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(pin "1"
 			(uuid "76b0412a-a10f-4638-a943-23be8acbfd42")
 		)
+		(pin "2"
+			(uuid "00914c06-8052-4827-a645-f191dfacb1cf")
+		)
 		(pin "3"
 			(uuid "79ff0655-8956-4d03-9f6a-c6006fa06bec")
 		)
-		(pin "8"
-			(uuid "4ef22a50-d33b-4331-b5f8-96657649ad02")
-		)
-		(pin "11"
-			(uuid "5ab58c4a-6392-424f-b57b-a66b1990cbcc")
-		)
-		(pin "9"
-			(uuid "59a8969f-a60c-4e43-adbe-4138aa23a99e")
-		)
-		(pin "10"
-			(uuid "6f9d2152-da39-437a-b6e4-9e88322fe3e0")
-		)
 		(pin "4"
 			(uuid "9b07a904-6091-4d58-be24-db22e1e1a757")
+		)
+		(pin "5"
+			(uuid "33d3e4ad-96e1-4887-bc75-49f91c2fbf13")
 		)
 		(pin "6"
 			(uuid "cc1ab8c3-d969-441c-a864-2463ed7ff8ca")
@@ -3349,61 +5334,723 @@
 		(pin "7"
 			(uuid "a7901ca0-fe54-48ae-a5b2-ebc9c7eb2479")
 		)
-		(pin "5"
-			(uuid "33d3e4ad-96e1-4887-bc75-49f91c2fbf13")
+		(pin "8"
+			(uuid "4ef22a50-d33b-4331-b5f8-96657649ad02")
 		)
-		(pin "2"
-			(uuid "00914c06-8052-4827-a645-f191dfacb1cf")
+		(pin "9"
+			(uuid "59a8969f-a60c-4e43-adbe-4138aa23a99e")
 		)
-		(pin "21"
-			(uuid "5d7e2de0-4251-447a-b61a-b1aae755449c")
+		(pin "10"
+			(uuid "6f9d2152-da39-437a-b6e4-9e88322fe3e0")
 		)
-		(pin "17"
-			(uuid "25f9ec3a-07bd-417e-9d51-1aa0d91685b2")
-		)
-		(pin "24"
-			(uuid "96b74c4a-4d1e-49d0-8be7-48ea40cc4e7c")
+		(pin "11"
+			(uuid "5ab58c4a-6392-424f-b57b-a66b1990cbcc")
 		)
 		(pin "12"
 			(uuid "5063695f-d8dd-40fc-8fbd-c5970607fe9c")
 		)
-		(pin "20"
-			(uuid "191fac96-3546-4ebd-9909-2556cbda95bd")
+		(pin "13"
+			(uuid "a27498d6-f275-4ae8-895e-0d6d157da4d3")
 		)
 		(pin "14"
 			(uuid "52ad09fb-93a7-4910-afab-07ab142c0460")
 		)
-		(pin "25"
-			(uuid "2afa55e9-e76d-4c1c-a9ec-6be652453cbf")
-		)
-		(pin "13"
-			(uuid "a27498d6-f275-4ae8-895e-0d6d157da4d3")
-		)
 		(pin "15"
 			(uuid "c35e388d-0823-499d-a65a-4953b924d917")
-		)
-		(pin "22"
-			(uuid "2d9f4d2a-3c3f-4f3e-8e06-8b527a1e4917")
-		)
-		(pin "26"
-			(uuid "78f3383e-7376-4423-9073-c8a89b3a48a9")
-		)
-		(pin "19"
-			(uuid "f3c5adc2-7ad1-4cdb-8f80-96ab4165cccf")
-		)
-		(pin "18"
-			(uuid "2df3e2e6-6fe5-4614-9534-7e7fb9525f1b")
 		)
 		(pin "16"
 			(uuid "38dc17a3-ba67-4cd9-b500-4693abd13b04")
 		)
+		(pin "17"
+			(uuid "25f9ec3a-07bd-417e-9d51-1aa0d91685b2")
+		)
+		(pin "18"
+			(uuid "2df3e2e6-6fe5-4614-9534-7e7fb9525f1b")
+		)
+		(pin "19"
+			(uuid "f3c5adc2-7ad1-4cdb-8f80-96ab4165cccf")
+		)
+		(pin "20"
+			(uuid "191fac96-3546-4ebd-9909-2556cbda95bd")
+		)
+		(pin "21"
+			(uuid "5d7e2de0-4251-447a-b61a-b1aae755449c")
+		)
+		(pin "22"
+			(uuid "2d9f4d2a-3c3f-4f3e-8e06-8b527a1e4917")
+		)
 		(pin "23"
 			(uuid "64d2494e-2b1c-4708-9c4b-947326c362bf")
+		)
+		(pin "24"
+			(uuid "96b74c4a-4d1e-49d0-8be7-48ea40cc4e7c")
+		)
+		(pin "25"
+			(uuid "2afa55e9-e76d-4c1c-a9ec-6be652453cbf")
+		)
+		(pin "26"
+			(uuid "78f3383e-7376-4423-9073-c8a89b3a48a9")
 		)
 		(instances
 			(project "Sidewall_Connector_Board"
 				(path "/8a7051f2-0480-4d9f-94ab-a043f4196ea9"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Wurth_WR-MM:690367282676")
+		(at 52.07 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e54fbc30-9d5f-4c4c-8bae-472a55c9d943")
+		(property "Reference" "J10"
+			(at 52.07 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "690367282676"
+			(at 52.07 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer URL" "https://www.we-online.com"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Series" "WR-MM"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pitch" "2.54 mm"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Mounting Technology" "SMT"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pins (pcs)" "26"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Test Condition P" "per Row"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Gender" "Female"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Type" "Straight"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Latch" "No"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Polarization" "Yes"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "L (mm)" "35.02"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "IR (A)" "1.5"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Working Voltage (V (AC))" "250"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Contact Resistance (mohm)" "10"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Tol. R" "max."
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "895abfb6-2014-4401-a04b-6647ae487e92")
+		)
+		(pin "2"
+			(uuid "bc30d96c-b636-4679-9f4c-876c3a0d9a16")
+		)
+		(pin "3"
+			(uuid "501aa743-47d9-4664-9bfc-2c28459e17bf")
+		)
+		(pin "4"
+			(uuid "e99b1f10-3e21-45f1-9b88-75f483e97a6d")
+		)
+		(pin "5"
+			(uuid "910f78d2-c27f-45a3-933b-a7a13a4c29b6")
+		)
+		(pin "6"
+			(uuid "60abeb86-6a61-44a2-ac0a-41809f9a3660")
+		)
+		(pin "7"
+			(uuid "fa69d837-3939-493c-b9d7-9f18e239df31")
+		)
+		(pin "8"
+			(uuid "a94fc743-47d6-495b-b877-0feca31c863f")
+		)
+		(pin "9"
+			(uuid "fc2c80dd-901f-4174-8a11-4e9156f15240")
+		)
+		(pin "10"
+			(uuid "8fb8ec52-d1f2-40bd-8f75-a97c3541652d")
+		)
+		(pin "11"
+			(uuid "9a2a7f34-58f8-4241-b57e-7f235e860235")
+		)
+		(pin "12"
+			(uuid "8ad63488-b814-4004-80cf-7546b1fa14d3")
+		)
+		(pin "13"
+			(uuid "ddbb46b6-1525-49df-a24a-24b493259eba")
+		)
+		(pin "14"
+			(uuid "4ca00d5d-9c1d-4d0a-be46-15abf600cf4e")
+		)
+		(pin "15"
+			(uuid "6034bebc-be43-418e-b01b-f7d164e60333")
+		)
+		(pin "16"
+			(uuid "abaf8fb5-5127-4466-b3d2-3c062de6947d")
+		)
+		(pin "17"
+			(uuid "dc05e922-589a-4d3b-9065-9c56db1f105f")
+		)
+		(pin "18"
+			(uuid "42d36b36-04b6-4983-9599-731b710bd3db")
+		)
+		(pin "19"
+			(uuid "0e9e7157-debb-4f88-81a2-00376fc82256")
+		)
+		(pin "20"
+			(uuid "627cc6f1-ecc2-4ba0-ab72-88804fca7c2b")
+		)
+		(pin "21"
+			(uuid "0900ebf9-2714-4d8d-b30f-794f45d272a4")
+		)
+		(pin "22"
+			(uuid "d5f7dda2-3f75-4454-b665-14da6d2e18bb")
+		)
+		(pin "23"
+			(uuid "70438380-55c6-4941-8433-ffe84a02c45a")
+		)
+		(pin "24"
+			(uuid "839e0602-f402-480b-ac1b-c75cec40a8ba")
+		)
+		(pin "25"
+			(uuid "2858299a-d9d2-40db-9134-05cfecf7c3d1")
+		)
+		(pin "26"
+			(uuid "421e440d-2fb5-456f-8b1b-66fad2f55966")
+		)
+		(instances
+			(project "Sidewall_Connector_Board"
+				(path "/8a7051f2-0480-4d9f-94ab-a043f4196ea9"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Wurth_WR-MM:690367282676")
+		(at 76.2 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9909b65-0f89-4348-8bdb-bc665ab65073")
+		(property "Reference" "J11"
+			(at 76.2 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "690367282676"
+			(at 76.2 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer URL" "https://www.we-online.com"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Series" "WR-MM"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pitch" "2.54 mm"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Mounting Technology" "SMT"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Pins (pcs)" "26"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Test Condition P" "per Row"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Gender" "Female"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Type" "Straight"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Latch" "No"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Polarization" "Yes"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "L (mm)" "35.02"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "IR (A)" "1.5"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Working Voltage (V (AC))" "250"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Contact Resistance (mohm)" "10"
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Tol. R" "max."
+			(at 76.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1f85458-f256-4e43-8be3-87811bb437fa")
+		)
+		(pin "2"
+			(uuid "cf8bb65a-6c3e-4fb3-8997-700ffca4a139")
+		)
+		(pin "3"
+			(uuid "992cf7d8-7ceb-4d56-b989-f8b87288b3d6")
+		)
+		(pin "4"
+			(uuid "e964426f-c4ba-45a1-bd20-66f28e010906")
+		)
+		(pin "5"
+			(uuid "fa228819-c5ac-43e7-ad2a-34aee995e793")
+		)
+		(pin "6"
+			(uuid "87a8a80d-7c3d-4cfd-99ea-f24c0e05b28c")
+		)
+		(pin "7"
+			(uuid "229b4f2d-87a8-49eb-9887-b533903ac4f2")
+		)
+		(pin "8"
+			(uuid "606fb1f4-3829-4a51-bf73-7ec1d312a9c1")
+		)
+		(pin "9"
+			(uuid "9fe2c1ec-4318-4993-8f8c-b6df117ca237")
+		)
+		(pin "10"
+			(uuid "58ed3575-0528-4ac3-a76c-08a221e89f4f")
+		)
+		(pin "11"
+			(uuid "3d19edc6-97c5-4442-a428-3be1683de5bd")
+		)
+		(pin "12"
+			(uuid "1a6b9f9c-2a17-4b4f-bc54-5d2f0e27cdef")
+		)
+		(pin "13"
+			(uuid "e5afe32a-648f-495b-8fc6-bb497687aa88")
+		)
+		(pin "14"
+			(uuid "1a4ed98d-377d-451e-9052-58110c1e8c08")
+		)
+		(pin "15"
+			(uuid "73e2f219-59bf-4352-8120-0d42fcdf90e4")
+		)
+		(pin "16"
+			(uuid "4d47734c-9382-4ffc-b8f5-4dcf5beb213e")
+		)
+		(pin "17"
+			(uuid "ff08a61c-f66a-4a43-a96f-f721b49e2fc7")
+		)
+		(pin "18"
+			(uuid "ab1c200c-bfa9-4e9b-a23f-3efacca96c2a")
+		)
+		(pin "19"
+			(uuid "b2ec7bfa-4d6f-4b78-bd5c-8103d6a5b28f")
+		)
+		(pin "20"
+			(uuid "1ba26cb5-55f8-4b47-9b98-3ad3ace24d75")
+		)
+		(pin "21"
+			(uuid "4733a962-ff5f-4aad-a4e9-9f71317a33bb")
+		)
+		(pin "22"
+			(uuid "93ae307c-5f1b-45e4-8903-96576c155eda")
+		)
+		(pin "23"
+			(uuid "97688d00-b8a7-446c-8d77-c141ff16b539")
+		)
+		(pin "24"
+			(uuid "77575537-dd11-42b2-a55b-f1c854aa8040")
+		)
+		(pin "25"
+			(uuid "e58ae9b0-bc99-4c43-ae35-62801f95e519")
+		)
+		(pin "26"
+			(uuid "f9054e97-5d39-4668-ba40-96ab25abe91c")
+		)
+		(instances
+			(project "Sidewall_Connector_Board"
+				(path "/8a7051f2-0480-4d9f-94ab-a043f4196ea9"
+					(reference "J11")
 					(unit 1)
 				)
 			)

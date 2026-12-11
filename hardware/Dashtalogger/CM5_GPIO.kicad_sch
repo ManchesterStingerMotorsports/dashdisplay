@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CM5IO:Raspberry-Pi-5-Compute-Module"
+			(property "Footprint" "dashdisplay:Raspberry-Pi-5-Compute-Module"
 				(at 142.24 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3804,7 +3804,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(property "Footprint" "dashdisplay:SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8647,7 +8647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "dashdisplay:SOT-23-5"
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8878,7 +8878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:Raspberry-Pi-5-Compute-Module"
+		(property "Footprint" "dashdisplay:Raspberry-Pi-5-Compute-Module"
 			(at 214.63 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9606,7 +9606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "dashdisplay:C_0805_2012Metric"
 			(at 211.7852 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9907,7 +9907,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "dashdisplay:LED_0603_1608Metric"
 			(at 116.84 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10054,7 +10054,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "dashdisplay:R_0402_1005Metric"
 			(at 115.062 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -10202,7 +10202,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "dashdisplay:LED_0603_1608Metric"
 			(at 153.67 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +10349,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "dashdisplay:R_0402_1005Metric"
 			(at 151.892 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -10496,7 +10496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "dashdisplay:TestPoint_Pad_2.0x2.0mm"
 			(at 148.59 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10629,7 +10629,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "dashdisplay:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 148.59 187.198 90)
 			(hide yes)
 			(show_name no)
@@ -10774,7 +10774,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:SDCARD_MOLEX_503398-1892"
+		(property "Footprint" "dashdisplay:SDCARD_MOLEX_503398-1892"
 			(at 307.34 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -11102,7 +11102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CM5IO:BatteryHolder_Keystone_3034_1x20mm"
+		(property "Footprint" "dashdisplay:BatteryHolder_Keystone_3034_1x20mm"
 			(at 105.41 175.006 90)
 			(hide yes)
 			(show_name no)
@@ -11316,7 +11316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "dashdisplay:R_0402_1005Metric"
 			(at 248.412 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -11452,7 +11452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "dashdisplay:TestPoint_Pad_2.0x2.0mm"
 			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11585,7 +11585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+		(property "Footprint" "dashdisplay:TestPoint_Pad_1.5x1.5mm"
 			(at 107.95 151.13 0)
 			(hide yes)
 			(show_name no)

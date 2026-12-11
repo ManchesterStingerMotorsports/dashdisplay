@@ -334,7 +334,7 @@
 		(remove_unused_layers no)
 		(uuid "c023e606-9337-46f2-b835-98b4401d6a0a")
 	)
-	(model "${KIPRJMOD}/CM5IO.3dshapes/USB3stacked.STEP"
+	(model "${KIPRJMOD}/../Dashtalogger/CM5IO.3dshapes/USB3stacked.STEP"
 		(offset
 			(xyz 0 -0.6 8.5)
 		)

@@ -2,9 +2,20 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid da385e4d-07a3-497c-a169-949cdfc723ce)
+	(uuid "da385e4d-07a3-497c-a169-949cdfc723ce")
 	(paper "A4")
 	(lib_symbols)
+	(text "SCS check button input x3 (do this last)\nAPPS x2\n\n\n"
+		(exclude_from_sim no)
+		(at 16.51 23.622 0)
+		(effects
+			(font
+				(size 2.286 2.286)
+			)
+			(justify left)
+		)
+		(uuid "7e47a5d7-d2ad-47d5-bd30-5fa24e81eb6b")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

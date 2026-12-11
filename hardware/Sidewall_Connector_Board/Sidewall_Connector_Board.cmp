@@ -1,0 +1,59 @@
+Cmp-Mod V01 Created by PcbNew date = 2026-12-11T12:49:28+00:00
+
+BeginCmp
+TimeStamp = 09049f11-cc92-43ef-a15d-49c52a99b4e6
+Path = 
+Reference = REF**;
+ValeurCmp = J_Wurth_WR-MM_690367282676;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
+EndCmp
+
+BeginCmp
+TimeStamp = bf6292e7-5f96-41f8-8559-adb3b830dafb
+Path = 
+Reference = REF**;
+ValeurCmp = J_Wurth_WR-MM_690367282676;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
+EndCmp
+
+BeginCmp
+TimeStamp = 601280fe-974f-4601-ba71-5ac8a4870fb8
+Path = 
+Reference = REF**;
+ValeurCmp = 8STA2-14-35PN;
+IdModule = dashdisplay:8STA2-14-35PN;
+EndCmp
+
+BeginCmp
+TimeStamp = a7e4eab3-5992-4a82-80d5-9dd5dc00c0e5
+Path = 
+Reference = REF**;
+ValeurCmp = 8STA2-16-35PN;
+IdModule = dashdisplay:8STA2-16-35PN;
+EndCmp
+
+BeginCmp
+TimeStamp = f682d718-43c4-42a7-922f-d3b34e9f9dd8
+Path = 
+Reference = REF**;
+ValeurCmp = J_Wurth_WR-MM_690367281676;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367281676;
+EndCmp
+
+BeginCmp
+TimeStamp = 81724d96-2383-4ee3-ab7e-e0c47648241a
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/19535c87-2194-4d48-ac68-ea7604cda751
+Reference = J8;
+ValeurCmp = 8STA2-12-35PN;
+IdModule = dashdisplay:8STA2-12-35PN;
+EndCmp
+
+BeginCmp
+TimeStamp = b3d7a193-20a7-408e-8c48-b8951c7ff97e
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/6f4c8903-0410-4e37-b341-715dde1ec3b1
+Reference = J9;
+ValeurCmp = 690367281876;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367281876;
+EndCmp
+
+EndListe

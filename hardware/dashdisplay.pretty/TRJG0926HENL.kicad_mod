@@ -87,7 +87,7 @@
   (pad "18" thru_hole circle (at 6.63 4.06) (size 1.5 1.5) (drill 1.02) (layers "*.Cu" "*.Mask") (tstamp 69f2ea40-d7fc-4326-951c-feb03e3c4520))
   (pad "19" thru_hole circle (at -7.875 -3.05) (size 2.5 2.5) (drill 1.7) (layers "*.Cu" "*.Mask") (tstamp 290360c5-e72c-49c7-b357-0ee46eebcdd5))
   (pad "20" thru_hole circle (at 7.875 -3.05) (size 2.5 2.5) (drill 1.7) (layers "*.Cu" "*.Mask") (tstamp b6da9771-4617-45db-9811-02e044609eaf))
-  (model "${KIPRJMOD}/CM5IO.3dshapes/TRJG0926HENL .stp"
+  (model "${KIPRJMOD}/../Dashtalogger/CM5IO.3dshapes/TRJG0926HENL .stp"
     (offset (xyz 0 10.45 6.8))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

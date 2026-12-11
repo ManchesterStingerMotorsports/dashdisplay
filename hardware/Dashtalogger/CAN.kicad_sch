@@ -34,7 +34,7 @@
 					)
 				)
 			)
-			(property "Footprint" "DWV0008A-IPC_A"
+			(property "Footprint" "dashdisplay:DWV0008A-IPC_A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -352,7 +352,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "CM5IO:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
+			(property "Footprint" "dashdisplay:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1168,7 +1168,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SOIC14_150MIL_SL_MCH"
+			(property "Footprint" "dashdisplay:SOIC-14_3.9x8.7mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1224,7 +1224,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOIC14_150MIL_SL_MCH SOIC14_150MIL_SL_MCH-M SOIC14_150MIL_SL_MCH-L"
+			(property "ki_fp_filters" "SOIC-14_3.9x8.7mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1570,7 +1570,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SOIC14_150MIL_SL_MCH"
+			(property "Footprint" "dashdisplay:SOIC-14_3.9x8.7mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1626,7 +1626,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOIC14_150MIL_SL_MCH SOIC14_150MIL_SL_MCH-M SOIC14_150MIL_SL_MCH-L"
+			(property "ki_fp_filters" "SOIC-14_3.9x8.7mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1972,7 +1972,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SOIC14_150MIL_SL_MCH"
+			(property "Footprint" "dashdisplay:SOIC-14_3.9x8.7mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2028,7 +2028,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOIC14_150MIL_SL_MCH SOIC14_150MIL_SL_MCH-M SOIC14_150MIL_SL_MCH-L"
+			(property "ki_fp_filters" "SOIC-14_3.9x8.7mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2376,7 +2376,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
+			(property "Footprint" "dashdisplay:U_Wurth_WPME-VISM-SIP-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6009,7 +6009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC14_150MIL_SL_MCH"
+		(property "Footprint" "dashdisplay:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 184.15 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6517,7 +6517,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "c6"
+		(property "Footprint" ""
 			(at 219.4052 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6596,7 +6596,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
+		(property "Footprint" "dashdisplay:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
 			(at 201.93 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6769,7 +6769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
+		(property "Footprint" "dashdisplay:U_Wurth_WPME-VISM-SIP-8"
 			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6911,7 +6911,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
+		(property "Footprint" "dashdisplay:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
 			(at 201.93 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7243,7 +7243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
+		(property "Footprint" ""
 			(at 71.882 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -7323,7 +7323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
+		(property "Footprint" "dashdisplay:U_Wurth_WPME-VISM-SIP-8"
 			(at 55.88 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7544,7 +7544,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC14_150MIL_SL_MCH"
+		(property "Footprint" "dashdisplay:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 184.15 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7978,7 +7978,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DWV0008A-IPC_A"
+		(property "Footprint" "dashdisplay:DWV0008A-IPC_A"
 			(at 219.71 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -8231,7 +8231,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
+		(property "Footprint" "dashdisplay:XTAL_ABM8G-40.000MHZ-18-D2Y-T"
 			(at 201.93 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8405,7 +8405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC14_150MIL_SL_MCH"
+		(property "Footprint" "dashdisplay:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8523,7 +8523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
+		(property "Footprint" "dashdisplay:U_Wurth_WPME-VISM-SIP-8"
 			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8667,7 +8667,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
+		(property "Footprint" ""
 			(at 71.882 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -8747,7 +8747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DWV0008A-IPC_A"
+		(property "Footprint" "dashdisplay:DWV0008A-IPC_A"
 			(at 219.71 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8848,7 +8848,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MAGI³C-VISM_SIP-8:MAGI³C-VISM_SIP-8"
+		(property "Footprint" ""
 			(at 71.882 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -8928,7 +8928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DWV0008A-IPC_A"
+		(property "Footprint" "dashdisplay:DWV0008A-IPC_A"
 			(at 219.71 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9029,7 +9029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:PQFP-160_28x28mm_P0.65mm"
+		(property "Footprint" "dashdisplay:PQFP-160_28x28mm_P0.65mm"
 			(at 219.4052 72.39 0)
 			(hide yes)
 			(show_name no)

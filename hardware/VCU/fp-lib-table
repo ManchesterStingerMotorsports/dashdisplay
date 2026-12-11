@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "dashdisplay")(type "KiCad")(uri "${KIPRJMOD}/../dashdisplay.pretty")(options "")(descr "Shared DashDisplay footprints"))
+)

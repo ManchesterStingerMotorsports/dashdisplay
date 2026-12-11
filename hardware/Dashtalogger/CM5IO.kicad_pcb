@@ -148,7 +148,7 @@
 			(outputdirectory "RPI-CM5IO-R2-Gerber050325/")
 		)
 	)
-	(footprint "Custom_MSM:Board_Medium_Outer-Mounting"
+	(footprint "dashdisplay:Board_Medium_Outer-Mounting"
 		(layer "F.Cu")
 		(uuid "5adcebcf-87b5-4e44-bda3-8c5c87686aa5")
 		(at 143.5 95 90)
@@ -426,7 +426,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "CM5IO:Raspberry-Pi-5-Compute-Module"
+	(footprint "dashdisplay:Raspberry-Pi-5-Compute-Module"
 		(layer "F.Cu")
 		(uuid "da7354e6-b8a5-44f7-9093-ef24f7b11b44")
 		(at 125 71 180)
@@ -2701,7 +2701,7 @@
 			(uuid "cbba1a35-e0ce-408f-b825-d843f9b507f0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/CM5IO.3dshapes/10164227-1001a1rlf.stp"
+		(model "${KIPRJMOD}/../Dashtalogger/CM5IO.3dshapes/10164227-1001a1rlf.stp"
 			(offset
 				(xyz -0.5 21.5 0)
 			)
@@ -2712,7 +2712,7 @@
 				(xyz 0 0 90)
 			)
 		)
-		(model "${KIPRJMOD}/CM5IO.3dshapes/10164227-1001a1rlf.stp"
+		(model "${KIPRJMOD}/../Dashtalogger/CM5IO.3dshapes/10164227-1001a1rlf.stp"
 			(offset
 				(xyz 33.5 21.5 0)
 			)

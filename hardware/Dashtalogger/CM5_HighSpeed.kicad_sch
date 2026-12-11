@@ -42,7 +42,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Footprint" "CM5IO:749020010A"
+			(property "Footprint" "dashdisplay:749020010A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -599,7 +599,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CM5IO:Raspberry-Pi-5-Compute-Module"
+			(property "Footprint" "dashdisplay:Raspberry-Pi-5-Compute-Module"
 				(at 142.24 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4369,7 +4369,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
+			(property "Footprint" "dashdisplay:USON-10_2.5x1.0mm_P0.5mm"
 				(at -24.13 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10613,7 +10613,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CM5IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal"
+		(property "Footprint" "dashdisplay:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal"
 			(at 151.13 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10807,7 +10807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:Raspberry-Pi-5-Compute-Module"
+		(property "Footprint" "dashdisplay:Raspberry-Pi-5-Compute-Module"
 			(at 71.12 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11684,7 +11684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
+		(property "Footprint" "dashdisplay:USON-10_2.5x1.0mm_P0.5mm"
 			(at 146.05 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11855,7 +11855,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric"
+		(property "Footprint" "dashdisplay:C_1812_4532Metric"
 			(at 218.44 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11934,7 +11934,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "dashdisplay:R_0603_1608Metric"
 			(at 180.34 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12013,7 +12013,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "dashdisplay:R_0603_1608Metric"
 			(at 205.74 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12164,7 +12164,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
+		(property "Footprint" "dashdisplay:USON-10_2.5x1.0mm_P0.5mm"
 			(at 146.05 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12412,7 +12412,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "dashdisplay:C_0603_1608Metric"
 			(at 193.04 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12491,7 +12491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+		(property "Footprint" "dashdisplay:MountingHole_3.2mm_M3_Pad"
 			(at 238.76 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12567,7 +12567,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "dashdisplay:C_0603_1608Metric"
 			(at 208.28 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12646,7 +12646,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "dashdisplay:R_0603_1608Metric"
 			(at 193.04 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12725,7 +12725,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "dashdisplay:C_0603_1608Metric"
 			(at 223.52 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12804,7 +12804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "dashdisplay:C_0603_1608Metric"
 			(at 177.8 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12883,7 +12883,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "dashdisplay:R_0603_1608Metric"
 			(at 218.44 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13035,7 +13035,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:749020010A"
+		(property "Footprint" "dashdisplay:749020010A"
 			(at 214.63 124.46 0)
 			(hide yes)
 			(show_name no)

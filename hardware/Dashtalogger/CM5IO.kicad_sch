@@ -40,7 +40,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CM5IO:8STA2-14-35PN"
+			(property "Footprint" "dashdisplay:8STA2-14-35PN"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2879,7 +2879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "dashdisplay:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 62.23 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3124,7 +3124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CM5IO:8STA2-14-35PN"
+		(property "Footprint" "dashdisplay:8STA2-14-35PN"
 			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
