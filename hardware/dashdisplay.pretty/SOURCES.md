@@ -29,3 +29,7 @@ The unlatched, polarized WR-MM SMT footprints 690367281676, 690367281876, and 69
 The RPA0010A land pattern follows drawing 4224047/A in the [TPS56637 datasheet](https://www.ti.com/lit/ds/symlink/tps56637.pdf#page=29). The ISO1042 footprint uses the team's existing Ultra Librarian DWV0008A-IPC_A source.
 
 The shared Souriau footprints were exported from the current Sidewall layout and normalized for front-side library placement.
+
+### Sidewall STEP models
+
+The WR-MM 18- and 26-pin STEP files are from [Würth Elektronik eiSos](https://github.com/WurthElektronik/KiCad-Library/tree/master/3dmodels/Connector_SMD_Wurth.3dshapes). The 8STA shell STEP files are the manufacturer downloads listed for Eaton's [8STA21235PN](https://www.eaton.com/us/en-us/skuPage.8STA21235PN.html) and [8STA21435PN](https://www.eaton.com/us/en-us/skuPage.8STA21435PN.html). Eaton's files contain the shell, flange, and bayonet lugs. The supplier files omit the contact insert and PCB tails. The KiCad footprints rotate the Eaton shells so their rear faces seat at the PCB surface.

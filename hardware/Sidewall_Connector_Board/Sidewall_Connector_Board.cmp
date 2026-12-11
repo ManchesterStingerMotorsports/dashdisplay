@@ -1,47 +1,47 @@
-Cmp-Mod V01 Created by PcbNew date = 2026-12-11T12:49:28+00:00
+Cmp-Mod V01 Created by PcbNew date = 2026-12-11T16:17:29+00:00
 
 BeginCmp
-TimeStamp = 09049f11-cc92-43ef-a15d-49c52a99b4e6
-Path = 
-Reference = REF**;
-ValeurCmp = J_Wurth_WR-MM_690367282676;
-IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
-EndCmp
-
-BeginCmp
-TimeStamp = bf6292e7-5f96-41f8-8559-adb3b830dafb
-Path = 
-Reference = REF**;
-ValeurCmp = J_Wurth_WR-MM_690367282676;
-IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
-EndCmp
-
-BeginCmp
-TimeStamp = 601280fe-974f-4601-ba71-5ac8a4870fb8
-Path = 
-Reference = REF**;
+TimeStamp = d620c525-dd31-4c14-ba38-b7bc79874186
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/6f9ebdff-17a5-4f2c-8e03-830cb3da818a
+Reference = J1;
 ValeurCmp = 8STA2-14-35PN;
 IdModule = dashdisplay:8STA2-14-35PN;
 EndCmp
 
 BeginCmp
-TimeStamp = a7e4eab3-5992-4a82-80d5-9dd5dc00c0e5
-Path = 
-Reference = REF**;
-ValeurCmp = 8STA2-16-35PN;
-IdModule = dashdisplay:8STA2-16-35PN;
+TimeStamp = 4806bd94-fca4-4f61-8981-b6f6e92d4e83
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/17a213b7-6cb8-48b1-ad91-a77c6cdbc728
+Reference = J2;
+ValeurCmp = 8STA2-14-35PN;
+IdModule = dashdisplay:8STA2-14-35PN;
 EndCmp
 
 BeginCmp
-TimeStamp = f682d718-43c4-42a7-922f-d3b34e9f9dd8
-Path = 
-Reference = REF**;
-ValeurCmp = J_Wurth_WR-MM_690367281676;
-IdModule = dashdisplay:J_Wurth_WR-MM_690367281676;
+TimeStamp = 15d3eb01-ae59-43ac-b5d2-21ed2a322f8f
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/b4931d60-c819-4a61-8446-c048041200ce
+Reference = J5;
+ValeurCmp = 690367282676;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
 EndCmp
 
 BeginCmp
-TimeStamp = 81724d96-2383-4ee3-ab7e-e0c47648241a
+TimeStamp = e47fbbba-00bd-4ac6-8e5c-6c4b038926cd
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/9b78a491-0edc-485d-b892-606e77a40772
+Reference = J6;
+ValeurCmp = 690367282676;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
+EndCmp
+
+BeginCmp
+TimeStamp = e0316ad1-2e86-476e-9801-e6f32bbdf7a1
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/0770f383-6bae-4b85-80bf-579ef401ae0f
+Reference = J7;
+ValeurCmp = 690367281876;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367281876;
+EndCmp
+
+BeginCmp
+TimeStamp = 5f8ad6ba-03d1-4e60-9e56-0f716f0feaed
 Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/19535c87-2194-4d48-ac68-ea7604cda751
 Reference = J8;
 ValeurCmp = 8STA2-12-35PN;
@@ -49,9 +49,41 @@ IdModule = dashdisplay:8STA2-12-35PN;
 EndCmp
 
 BeginCmp
-TimeStamp = b3d7a193-20a7-408e-8c48-b8951c7ff97e
+TimeStamp = c7222615-7033-4422-9357-c60b94c9c6be
 Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/6f4c8903-0410-4e37-b341-715dde1ec3b1
 Reference = J9;
+ValeurCmp = 690367281876;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367281876;
+EndCmp
+
+BeginCmp
+TimeStamp = 1b519938-ea59-47af-9ab4-759b456676c5
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/e54fbc30-9d5f-4c4c-8bae-472a55c9d943
+Reference = J10;
+ValeurCmp = 690367282676;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
+EndCmp
+
+BeginCmp
+TimeStamp = b41bb275-dbc8-4af5-baf8-82318dd54918
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/e9909b65-0f89-4348-8bdb-bc665ab65073
+Reference = J11;
+ValeurCmp = 690367282676;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367282676;
+EndCmp
+
+BeginCmp
+TimeStamp = d13aa52c-6f8d-41c5-8c0f-5706ab1553d7
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/4599991b-e126-45bc-b59b-d0238c09224b
+Reference = J12;
+ValeurCmp = 690367281876;
+IdModule = dashdisplay:J_Wurth_WR-MM_690367281876;
+EndCmp
+
+BeginCmp
+TimeStamp = c465f89f-0189-4cd1-9802-3b00ada30795
+Path = /8a7051f2-0480-4d9f-94ab-a043f4196ea9/793e3d35-7891-4007-8394-e69038428fd5
+Reference = J13;
 ValeurCmp = 690367281876;
 IdModule = dashdisplay:J_Wurth_WR-MM_690367281876;
 EndCmp

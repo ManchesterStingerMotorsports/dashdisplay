@@ -395,4 +395,9 @@
 		(uuid "3c99c006-2079-4486-b1c1-0591834785d6")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../dashdisplay.3dshapes/eaton-8sta-series-3d-models-8sta-02-14.stp"
+		(offset (xyz 0 0 11.5))
+		(scale (xyz 1 1 1))
+		(rotate (xyz -90 0 180))
+	)
 )
