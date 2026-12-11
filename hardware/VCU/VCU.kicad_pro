@@ -294,6 +294,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -416,7 +417,7 @@
         "uuid": "da385e4d-07a3-497c-a169-949cdfc723ce"
       }
     ],
-    "used_designators": "J10-13",
+    "used_designators": "R1-13,J10-13,U1-2,#PWR1-13,C1-2",
     "variants": []
   },
   "sheets": [
