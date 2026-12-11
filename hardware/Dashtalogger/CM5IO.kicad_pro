@@ -951,7 +951,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J8-10,J12",
     "variants": []
   },
   "sheets": [
@@ -972,16 +972,8 @@
       "PCIe-M2"
     ],
     [
-      "31760570-69d9-4240-8942-14ff09e8f2d9",
-      "CAN"
-    ],
-    [
       "a2298f52-835d-4d08-ac2d-714674113549",
       "PDM Power Regulation"
-    ],
-    [
-      "61670a07-8bbb-4bb1-8a5b-e59fc630f5b0",
-      "VCU"
     ]
   ],
   "text_variables": {},

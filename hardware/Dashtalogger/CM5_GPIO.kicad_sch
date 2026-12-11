@@ -7805,7 +7805,7 @@
 		)
 		(uuid "22a8e1bc-22fb-4e62-add4-2ae0c07ce05c")
 	)
-	(label "SPI3_SCLK"
+	(label "SPI2_SCLK"
 		(at 246.38 53.34 180)
 		(effects
 			(font
@@ -7815,7 +7815,7 @@
 		)
 		(uuid "246db203-5a67-495d-9093-10121ee560dc")
 	)
-	(label "SPI3_MISO"
+	(label "SPI2_MISO"
 		(at 246.38 64.77 180)
 		(effects
 			(font
@@ -7915,7 +7915,7 @@
 		)
 		(uuid "39b32332-d6eb-4066-9c5a-784c77cb509f")
 	)
-	(label "SPI3_NCS"
+	(label "SPI2_NCS"
 		(at 246.38 57.15 180)
 		(effects
 			(font
@@ -7925,7 +7925,7 @@
 		)
 		(uuid "3cda06e6-c567-4517-bc36-04c15c444e2b")
 	)
-	(label "SPI3_INT_N"
+	(label "SPI2_INT_N"
 		(at 246.38 68.58 180)
 		(effects
 			(font
@@ -7995,7 +7995,7 @@
 		)
 		(uuid "537e61e3-065a-456f-8d29-4eb12afffcdf")
 	)
-	(label "SPI3_NCS"
+	(label "SPI2_NCS"
 		(at 39.37 87.63 180)
 		(effects
 			(font
@@ -8125,7 +8125,7 @@
 		)
 		(uuid "81db1ce3-72a7-4798-875d-27f849ce5e7d")
 	)
-	(label "SPI3_MOSI"
+	(label "SPI2_MOSI"
 		(at 39.37 57.15 180)
 		(effects
 			(font
@@ -8395,7 +8395,7 @@
 		)
 		(uuid "e196416c-d4d1-42d4-979d-990a370627ba")
 	)
-	(label "SPI3_MOSI"
+	(label "SPI2_MOSI"
 		(at 246.38 60.96 180)
 		(effects
 			(font
@@ -8405,7 +8405,7 @@
 		)
 		(uuid "e4ab2f07-b2eb-4e3c-92e3-11a0470cedb1")
 	)
-	(label "SPI3_SCLK"
+	(label "SPI2_SCLK"
 		(at 100.33 67.31 0)
 		(effects
 			(font
@@ -8465,7 +8465,7 @@
 		)
 		(uuid "f8825202-3cf9-43d9-b3ad-7a965520b8f0")
 	)
-	(label "SPI3_INT_N"
+	(label "SPI2_INT_N"
 		(at 100.33 77.47 0)
 		(effects
 			(font
@@ -8475,7 +8475,7 @@
 		)
 		(uuid "fd506435-6a04-43c9-adef-3bd3e4bf4620")
 	)
-	(label "SPI3_MISO"
+	(label "SPI2_MISO"
 		(at 39.37 62.23 180)
 		(effects
 			(font
@@ -8539,7 +8539,7 @@
 		)
 		(uuid "2a6753e8-f9e7-4c11-a472-dc9c7e1759c8")
 	)
-	(hierarchical_label "{SPI3}"
+	(hierarchical_label "{SPI2}"
 		(shape bidirectional)
 		(at 224.79 46.99 180)
 		(effects
