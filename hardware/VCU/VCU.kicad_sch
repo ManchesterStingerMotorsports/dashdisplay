@@ -287,6 +287,722 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Wurth_WR-FPC:68612014422"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "68612014422"
+				(at 12.7 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "dashdisplay:J_Wurth_WR-FPC_68612014422"
+				(at 12.7 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/68612014422.pdf"
+				(at 12.7 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "Würth WR-FPC 20-pin 1.00 mm horizontal bottom-contact ZIF connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Wurth Elektronik"
+				(at 12.7 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Manufacturer URL" "https://www.we-online.com"
+				(at 12.7 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Created Date" "20250926"
+				(at 12.7 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Series" "WR-FPC"
+				(at 12.7 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Part Number" "68612014422"
+				(at 12.7 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Mounting Technology" "SMT"
+				(at 12.7 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "IR (A)" "1.0"
+				(at 12.7 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Pins (pcs)" "20"
+				(at 12.7 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Pitch (mm)" "1.0"
+				(at 12.7 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Type" "Horizontal"
+				(at 12.7 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "L (mm)" "27.0"
+				(at 12.7 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Working Voltage (V (AC))" "125"
+				(at 12.7 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Contact Resistance (mohm)" "20"
+				(at 12.7 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Tol. R" "nan"
+				(at 12.7 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "gender" "ZIF"
+				(at 12.7 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "key" "2S"
+				(at 12.7 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Critical Parameter" "1.0A 20pins 1.0mm"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "ki_keywords" "SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "J_Wurth_WR-FPC_68612014422"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "68612014422_0_1"
+				(rectangle
+					(start -25.4 2.54)
+					(end 25.4 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -24.13 2.54)
+					(end 24.13 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -29.21 0 0)
+					(length 3.81)
+					(name "Z1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "Z1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 29.21 0 180)
+					(length 3.81)
+					(name "Z2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "Z2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "68612014422_1_1"
+				(pin passive line
+					(at -24.13 -6.35 90)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -21.59 -6.35 90)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -6.35 90)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -16.51 -6.35 90)
+					(length 3.81)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -6.35 90)
+					(length 3.81)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -6.35 90)
+					(length 3.81)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -6.35 90)
+					(length 3.81)
+					(name "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -6.35 90)
+					(length 3.81)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -6.35 90)
+					(length 3.81)
+					(name "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 -6.35 90)
+					(length 3.81)
+					(name "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -6.35 90)
+					(length 3.81)
+					(name "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -6.35 90)
+					(length 3.81)
+					(name "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -6.35 90)
+					(length 3.81)
+					(name "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -6.35 90)
+					(length 3.81)
+					(name "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -6.35 90)
+					(length 3.81)
+					(name "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -6.35 90)
+					(length 3.81)
+					(name "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 16.51 -6.35 90)
+					(length 3.81)
+					(name "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 19.05 -6.35 90)
+					(length 3.81)
+					(name "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -6.35 90)
+					(length 3.81)
+					(name "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 24.13 -6.35 90)
+					(length 3.81)
+					(name "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Wurth_WR-MM:690367281876"
 			(pin_names
 				(hide yes)
@@ -2807,722 +3523,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Wurth_WR-FPC:68612014422"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "68612014422"
-				(at 12.7 22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "dashdisplay:J_Wurth_WR-FPC_68612014422"
-				(at 12.7 20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/68612014422.pdf"
-				(at 12.7 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "Würth WR-FPC 20-pin 1.00 mm horizontal bottom-contact ZIF connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Wurth Elektronik"
-				(at 12.7 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Manufacturer URL" "https://www.we-online.com"
-				(at 12.7 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Created Date" "20250926"
-				(at 12.7 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Series" "WR-FPC"
-				(at 12.7 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Part Number" "68612014422"
-				(at 12.7 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Mounting Technology" "SMT"
-				(at 12.7 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "IR (A)" "1.0"
-				(at 12.7 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Pins (pcs)" "20"
-				(at 12.7 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Pitch (mm)" "1.0"
-				(at 12.7 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Type" "Horizontal"
-				(at 12.7 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "L (mm)" "27.0"
-				(at 12.7 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Working Voltage (V (AC))" "125"
-				(at 12.7 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Contact Resistance (mohm)" "20"
-				(at 12.7 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Tol. R" "nan"
-				(at 12.7 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "gender" "ZIF"
-				(at 12.7 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "key" "2S"
-				(at 12.7 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Critical Parameter" "1.0A 20pins 1.0mm"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "ki_keywords" "SMT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "J_Wurth_WR-FPC_68612014422"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "68612014422_0_1"
-				(rectangle
-					(start -25.4 2.54)
-					(end 25.4 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -24.13 2.54)
-					(end 24.13 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -29.21 0 0)
-					(length 3.81)
-					(name "Z1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "Z1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 29.21 0 180)
-					(length 3.81)
-					(name "Z2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "Z2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "68612014422_1_1"
-				(pin passive line
-					(at -24.13 -6.35 90)
-					(length 3.81)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -21.59 -6.35 90)
-					(length 3.81)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -6.35 90)
-					(length 3.81)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -16.51 -6.35 90)
-					(length 3.81)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 -6.35 90)
-					(length 3.81)
-					(name "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -11.43 -6.35 90)
-					(length 3.81)
-					(name "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 -6.35 90)
-					(length 3.81)
-					(name "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -6.35 -6.35 90)
-					(length 3.81)
-					(name "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -6.35 90)
-					(length 3.81)
-					(name "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -1.27 -6.35 90)
-					(length 3.81)
-					(name "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 -6.35 90)
-					(length 3.81)
-					(name "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 -6.35 90)
-					(length 3.81)
-					(name "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -6.35 90)
-					(length 3.81)
-					(name "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 -6.35 90)
-					(length 3.81)
-					(name "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 11.43 -6.35 90)
-					(length 3.81)
-					(name "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 -6.35 90)
-					(length 3.81)
-					(name "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 16.51 -6.35 90)
-					(length 3.81)
-					(name "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 19.05 -6.35 90)
-					(length 3.81)
-					(name "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 21.59 -6.35 90)
-					(length 3.81)
-					(name "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 24.13 -6.35 90)
-					(length 3.81)
-					(name "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(text "APPS A UPPER REF"
 		(exclude_from_sim no)
@@ -5424,6 +5424,190 @@
 	)
 	(symbol
 		(lib_id "74xGxx:74LVC2G17")
+		(at 247.65 133.35 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2bdeaeec-ed19-4614-b48d-aa7113d1af9c")
+		(property "Reference" "U3"
+			(at 246.38 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC2G17"
+			(at 246.38 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 247.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Buffer, Schmitt Triggered, Low-Voltage CMOS"
+			(at 247.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37670e9a-5154-4dc4-8dca-22c111fd4fbc")
+		)
+		(pin "4"
+			(uuid "4d1279ea-dfaf-42e0-b481-e1945c159d0d")
+		)
+		(pin "2"
+			(uuid "8e1ced5d-782e-439b-92ed-8d269cbeb0c6")
+		)
+		(pin "6"
+			(uuid "34785752-6e6c-4c9e-b0f0-166a91a99a55")
+		)
+		(pin "3"
+			(uuid "412f9e2b-0277-4d57-b440-d26931908113")
+		)
+		(pin "5"
+			(uuid "6ecf220e-4b0d-4234-a6d4-a1929f07b28d")
+		)
+		(instances
+			(project "VCU"
+				(path "/da385e4d-07a3-497c-a169-949cdfc723ce"
+					(reference "U3")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC2G17")
+		(at 246.38 156.21 90)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2bdeaeec-ed19-4614-b48d-aa7113d1af9d")
+		(property "Reference" "U3"
+			(at 246.38 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC2G17"
+			(at 246.38 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 246.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Buffer, Schmitt Triggered, Low-Voltage CMOS"
+			(at 246.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37670e9a-5154-4dc4-8dca-22c111fd4fbd")
+		)
+		(pin "4"
+			(uuid "4d1279ea-dfaf-42e0-b481-e1945c159d0e")
+		)
+		(pin "2"
+			(uuid "8e1ced5d-782e-439b-92ed-8d269cbeb0c7")
+		)
+		(pin "6"
+			(uuid "34785752-6e6c-4c9e-b0f0-166a91a99a56")
+		)
+		(pin "3"
+			(uuid "412f9e2b-0277-4d57-b440-d26931908114")
+		)
+		(pin "5"
+			(uuid "6ecf220e-4b0d-4234-a6d4-a1929f07b28e")
+		)
+		(instances
+			(project "VCU"
+				(path "/da385e4d-07a3-497c-a169-949cdfc723ce"
+					(reference "U3")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC2G17")
 		(at 246.38 100.33 0)
 		(unit 1)
 		(body_style 1)
@@ -5433,7 +5617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2bdeaeec-ed19-4614-b48d-aa7113d1af9c")
+		(uuid "2bdeaeec-ed19-4614-b48d-aa7113d1af9e")
 		(property "Reference" "U3"
 			(at 245.11 88.9 0)
 			(show_name no)
@@ -5488,22 +5672,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "37670e9a-5154-4dc4-8dca-22c111fd4fbc")
+			(uuid "37670e9a-5154-4dc4-8dca-22c111fd4fbe")
 		)
 		(pin "4"
-			(uuid "4d1279ea-dfaf-42e0-b481-e1945c159d0d")
+			(uuid "4d1279ea-dfaf-42e0-b481-e1945c159d0f")
 		)
 		(pin "2"
-			(uuid "8e1ced5d-782e-439b-92ed-8d269cbeb0c6")
+			(uuid "8e1ced5d-782e-439b-92ed-8d269cbeb0c8")
 		)
 		(pin "6"
-			(uuid "34785752-6e6c-4c9e-b0f0-166a91a99a55")
+			(uuid "34785752-6e6c-4c9e-b0f0-166a91a99a57")
 		)
 		(pin "3"
-			(uuid "412f9e2b-0277-4d57-b440-d26931908113")
+			(uuid "412f9e2b-0277-4d57-b440-d26931908115")
 		)
 		(pin "5"
-			(uuid "6ecf220e-4b0d-4234-a6d4-a1929f07b28d")
+			(uuid "6ecf220e-4b0d-4234-a6d4-a1929f07b28f")
 		)
 		(instances
 			(project "VCU"
@@ -5754,7 +5938,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Wurth_WR-MM:690367282676")
-		(at 156.21 35.56 0)
+		(at 114.3 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5765,7 +5949,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e3e49b3-dbc7-4828-878b-f8171d48c4cd")
 		(property "Reference" "J10"
-			(at 156.21 15.24 0)
+			(at 114.3 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5775,7 +5959,7 @@
 			)
 		)
 		(property "Value" "690367282676"
-			(at 156.21 17.78 0)
+			(at 114.3 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5785,7 +5969,7 @@
 			)
 		)
 		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5796,7 +5980,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5807,7 +5991,7 @@
 			)
 		)
 		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5818,7 +6002,7 @@
 			)
 		)
 		(property "Manufacturer" "Würth Elektronik"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5829,7 +6013,7 @@
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5840,7 +6024,7 @@
 			)
 		)
 		(property "Series" "WR-MM"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +6035,7 @@
 			)
 		)
 		(property "Pitch" "2.54 mm"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5862,7 +6046,7 @@
 			)
 		)
 		(property "Mounting Technology" "SMT"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5873,7 +6057,7 @@
 			)
 		)
 		(property "Pins (pcs)" "26"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5884,7 +6068,7 @@
 			)
 		)
 		(property "Test Condition P" "per Row"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5895,7 +6079,7 @@
 			)
 		)
 		(property "Gender" "Female"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5906,7 +6090,7 @@
 			)
 		)
 		(property "Type" "Straight"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5917,7 +6101,7 @@
 			)
 		)
 		(property "Latch" "No"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5928,7 +6112,7 @@
 			)
 		)
 		(property "Polarization" "Yes"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,7 +6123,7 @@
 			)
 		)
 		(property "L (mm)" "35.02"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5950,7 +6134,7 @@
 			)
 		)
 		(property "IR (A)" "1.5"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5961,7 +6145,7 @@
 			)
 		)
 		(property "Working Voltage (V (AC))" "250"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,7 +6156,7 @@
 			)
 		)
 		(property "Contact Resistance (mohm)" "10"
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5983,7 +6167,7 @@
 			)
 		)
 		(property "Tol. R" "max."
-			(at 156.21 35.56 0)
+			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7214,6 +7398,167 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Wurth_WR-FPC:68612014422")
+		(at 251.46 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b63109e-7170-477e-aa3f-fd8458651ce0")
+		(property "Reference" "J14"
+			(at 236.22 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "68612014422"
+			(at 256.54 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:J_Wurth_WR-FPC_68612014422"
+			(at 251.46 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/68612014422.pdf"
+			(at 251.46 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Würth WR-FPC 20-pin 1.00 mm horizontal bottom-contact ZIF connector"
+			(at 251.46 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 251.46 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "68612014422"
+			(at 251.46 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd0f9346-4711-4b7f-829b-b011744f4834")
+		)
+		(pin "2"
+			(uuid "541b69ca-6994-4da4-af55-07cea2a388d4")
+		)
+		(pin "3"
+			(uuid "66bbae95-9351-4191-983d-3c42e5572d91")
+		)
+		(pin "4"
+			(uuid "4d922d20-5d8f-4295-95c4-0dfd5a983c5c")
+		)
+		(pin "5"
+			(uuid "cc664b59-a10f-4a0d-92dd-08f318f48fbb")
+		)
+		(pin "6"
+			(uuid "acc5c333-a66d-4e34-af36-f65310e84b9e")
+		)
+		(pin "7"
+			(uuid "3fec6d73-fc4e-4be4-b96e-a14fef0bfde1")
+		)
+		(pin "8"
+			(uuid "2ffb5c89-96e6-4b8f-9c4a-23e6de577972")
+		)
+		(pin "9"
+			(uuid "a292e7ce-e8a2-41d4-b3fa-3fb24f37dc4e")
+		)
+		(pin "10"
+			(uuid "57f055b8-fab2-4aff-a4ee-28e319f9a0a1")
+		)
+		(pin "11"
+			(uuid "2f446449-9c90-4cd0-a3ed-92df8c36a98a")
+		)
+		(pin "12"
+			(uuid "254cecb0-9d17-454d-af0f-6ca686d10308")
+		)
+		(pin "13"
+			(uuid "89af1ddf-599a-4928-9f44-07fb87228b4a")
+		)
+		(pin "14"
+			(uuid "c012657e-9a15-4c2e-9d3c-5ffff8915e1b")
+		)
+		(pin "15"
+			(uuid "5fbe1b76-f583-4eb9-9adc-18bc1c451fb6")
+		)
+		(pin "16"
+			(uuid "d66befcf-d04c-4b79-8a0d-baf3b5696fa4")
+		)
+		(pin "17"
+			(uuid "21b15b0a-612d-450f-a206-6d7f7425fff3")
+		)
+		(pin "18"
+			(uuid "ca6d994e-78e2-4a38-9533-598a18f49789")
+		)
+		(pin "19"
+			(uuid "efe3d81f-13a6-40fc-87ae-26d55325ea70")
+		)
+		(pin "20"
+			(uuid "edc1059a-42d3-4a3e-b295-eb9ef52e73a2")
+		)
+		(pin "Z1"
+			(uuid "937d3f40-0e02-4c57-8bc9-5a38136cb449")
+		)
+		(pin "Z2"
+			(uuid "d11e607a-671b-468e-a20d-b28827e74029")
+		)
+		(instances
+			(project "VCU"
+				(path "/da385e4d-07a3-497c-a169-949cdfc723ce"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 55.88 157.48 0)
 		(unit 1)
@@ -7939,7 +8284,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Wurth_WR-MM:690367281876")
-		(at 234.95 30.48 0)
+		(at 193.04 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7950,7 +8295,7 @@
 		(fields_autoplaced yes)
 		(uuid "d540a8c1-83e6-4eac-abef-901e92f565ca")
 		(property "Reference" "J13"
-			(at 234.95 15.24 0)
+			(at 193.04 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7960,7 +8305,7 @@
 			)
 		)
 		(property "Value" "690367281876"
-			(at 234.95 17.78 0)
+			(at 193.04 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7970,7 +8315,7 @@
 			)
 		)
 		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367281876"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7981,7 +8326,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367281876.pdf"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7992,7 +8337,7 @@
 			)
 		)
 		(property "Description" "Würth WR-MM 18-pin female straight SMT connector, unlatched and polarized"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8003,7 +8348,7 @@
 			)
 		)
 		(property "Manufacturer" "Würth Elektronik"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8014,7 +8359,7 @@
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +8370,7 @@
 			)
 		)
 		(property "Series" "WR-MM"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8036,7 +8381,7 @@
 			)
 		)
 		(property "Pitch" "2.54 mm"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8047,7 +8392,7 @@
 			)
 		)
 		(property "Mounting Technology" "SMT"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8058,7 +8403,7 @@
 			)
 		)
 		(property "Pins (pcs)" "18"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8069,7 +8414,7 @@
 			)
 		)
 		(property "Test Condition P" "per Row"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8080,7 +8425,7 @@
 			)
 		)
 		(property "Gender" "Female"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8091,7 +8436,7 @@
 			)
 		)
 		(property "Type" "Straight"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8102,7 +8447,7 @@
 			)
 		)
 		(property "Latch" "No"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8113,7 +8458,7 @@
 			)
 		)
 		(property "Polarization" "Yes"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8124,7 +8469,7 @@
 			)
 		)
 		(property "L (mm)" "24.86"
-			(at 234.95 30.48 0)
+			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8357,7 +8702,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Wurth_WR-MM:690367282676")
-		(at 180.34 35.56 0)
+		(at 138.43 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8368,7 +8713,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8426dc7-baf0-4881-ad6b-9cdcab180a6d")
 		(property "Reference" "J11"
-			(at 180.34 15.24 0)
+			(at 138.43 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8378,7 +8723,7 @@
 			)
 		)
 		(property "Value" "690367282676"
-			(at 180.34 17.78 0)
+			(at 138.43 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8388,7 +8733,7 @@
 			)
 		)
 		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8399,7 +8744,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8410,7 +8755,7 @@
 			)
 		)
 		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8421,7 +8766,7 @@
 			)
 		)
 		(property "Manufacturer" "Würth Elektronik"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8432,7 +8777,7 @@
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8443,7 +8788,7 @@
 			)
 		)
 		(property "Series" "WR-MM"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8454,7 +8799,7 @@
 			)
 		)
 		(property "Pitch" "2.54 mm"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8465,7 +8810,7 @@
 			)
 		)
 		(property "Mounting Technology" "SMT"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8476,7 +8821,7 @@
 			)
 		)
 		(property "Pins (pcs)" "26"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8487,7 +8832,7 @@
 			)
 		)
 		(property "Test Condition P" "per Row"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8498,7 +8843,7 @@
 			)
 		)
 		(property "Gender" "Female"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8509,7 +8854,7 @@
 			)
 		)
 		(property "Type" "Straight"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8520,7 +8865,7 @@
 			)
 		)
 		(property "Latch" "No"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8531,7 +8876,7 @@
 			)
 		)
 		(property "Polarization" "Yes"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8542,7 +8887,7 @@
 			)
 		)
 		(property "L (mm)" "35.02"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8553,7 +8898,7 @@
 			)
 		)
 		(property "IR (A)" "1.5"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8564,7 +8909,7 @@
 			)
 		)
 		(property "Working Voltage (V (AC))" "250"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +8920,7 @@
 			)
 		)
 		(property "Contact Resistance (mohm)" "10"
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8586,7 +8931,7 @@
 			)
 		)
 		(property "Tol. R" "max."
-			(at 180.34 35.56 0)
+			(at 138.43 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9011,7 +9356,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Wurth_WR-MM:690367282676")
-		(at 208.28 35.56 0)
+		(at 166.37 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9022,7 +9367,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3898f06-77a0-4271-8b4a-05e93e449e90")
 		(property "Reference" "J12"
-			(at 208.28 15.24 0)
+			(at 166.37 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9032,7 +9377,7 @@
 			)
 		)
 		(property "Value" "690367282676"
-			(at 208.28 17.78 0)
+			(at 166.37 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9042,7 +9387,7 @@
 			)
 		)
 		(property "Footprint" "dashdisplay:J_Wurth_WR-MM_690367282676"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9053,7 +9398,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/690367282676.pdf"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9064,7 +9409,7 @@
 			)
 		)
 		(property "Description" "Würth WR-MM 26-pin female straight SMT connector, unlatched and polarized"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9075,7 +9420,7 @@
 			)
 		)
 		(property "Manufacturer" "Würth Elektronik"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +9431,7 @@
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9097,7 +9442,7 @@
 			)
 		)
 		(property "Series" "WR-MM"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9108,7 +9453,7 @@
 			)
 		)
 		(property "Pitch" "2.54 mm"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9119,7 +9464,7 @@
 			)
 		)
 		(property "Mounting Technology" "SMT"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9130,7 +9475,7 @@
 			)
 		)
 		(property "Pins (pcs)" "26"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9141,7 +9486,7 @@
 			)
 		)
 		(property "Test Condition P" "per Row"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9152,7 +9497,7 @@
 			)
 		)
 		(property "Gender" "Female"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9163,7 +9508,7 @@
 			)
 		)
 		(property "Type" "Straight"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9174,7 +9519,7 @@
 			)
 		)
 		(property "Latch" "No"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9185,7 +9530,7 @@
 			)
 		)
 		(property "Polarization" "Yes"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9196,7 +9541,7 @@
 			)
 		)
 		(property "L (mm)" "35.02"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9207,7 +9552,7 @@
 			)
 		)
 		(property "IR (A)" "1.5"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9218,7 +9563,7 @@
 			)
 		)
 		(property "Working Voltage (V (AC))" "250"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9229,7 +9574,7 @@
 			)
 		)
 		(property "Contact Resistance (mohm)" "10"
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9240,7 +9585,7 @@
 			)
 		)
 		(property "Tol. R" "max."
-			(at 208.28 35.56 0)
+			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9574,139 +9919,6 @@
 			(project "VCU"
 				(path "/da385e4d-07a3-497c-a169-949cdfc723ce"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Wurth_WR-FPC:68612014422")
-		(at 204.47 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b63109e-7170-477e-aa3f-fd8458651ce0")
-		(property "Reference" "J14"
-			(at 189.23 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "68612014422"
-			(at 209.55 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" "dashdisplay:J_Wurth_WR-FPC_68612014422"
-			(at 204.47 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/68612014422.pdf"
-			(at 204.47 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Description" "Würth WR-FPC 20-pin 1.00 mm horizontal bottom-contact ZIF connector"
-			(at 204.47 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Manufacturer" "Würth Elektronik"
-			(at 204.47 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Part Number" "68612014422"
-			(at 204.47 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(pin "1"
-			(uuid "dd0f9346-4711-4b7f-829b-b011744f4834")
-		)
-		(pin "2"
-			(uuid "541b69ca-6994-4da4-af55-07cea2a388d4")
-		)
-		(pin "3"
-			(uuid "66bbae95-9351-4191-983d-3c42e5572d91")
-		)
-		(pin "4"
-			(uuid "4d922d20-5d8f-4295-95c4-0dfd5a983c5c")
-		)
-		(pin "5"
-			(uuid "cc664b59-a10f-4a0d-92dd-08f318f48fbb")
-		)
-		(pin "6"
-			(uuid "acc5c333-a66d-4e34-af36-f65310e84b9e")
-		)
-		(pin "7"
-			(uuid "3fec6d73-fc4e-4be4-b96e-a14fef0bfde1")
-		)
-		(pin "8"
-			(uuid "2ffb5c89-96e6-4b8f-9c4a-23e6de577972")
-		)
-		(pin "9"
-			(uuid "a292e7ce-e8a2-41d4-b3fa-3fb24f37dc4e")
-		)
-		(pin "10"
-			(uuid "57f055b8-fab2-4aff-a4ee-28e319f9a0a1")
-		)
-		(pin "11"
-			(uuid "2f446449-9c90-4cd0-a3ed-92df8c36a98a")
-		)
-		(pin "12"
-			(uuid "254cecb0-9d17-454d-af0f-6ca686d10308")
-		)
-		(pin "13"
-			(uuid "89af1ddf-599a-4928-9f44-07fb87228b4a")
-		)
-		(pin "14"
-			(uuid "c012657e-9a15-4c2e-9d3c-5ffff8915e1b")
-		)
-		(pin "15"
-			(uuid "5fbe1b76-f583-4eb9-9adc-18bc1c451fb6")
-		)
-		(pin "16"
-			(uuid "d66befcf-d04c-4b79-8a0d-baf3b5696fa4")
-		)
-		(pin "17"
-			(uuid "21b15b0a-612d-450f-a206-6d7f7425fff3")
-		)
-		(pin "18"
-			(uuid "ca6d994e-78e2-4a38-9533-598a18f49789")
-		)
-		(pin "19"
-			(uuid "efe3d81f-13a6-40fc-87ae-26d55325ea70")
-		)
-		(pin "20"
-			(uuid "edc1059a-42d3-4a3e-b295-eb9ef52e73a2")
-		)
-		(pin "Z1"
-			(uuid "937d3f40-0e02-4c57-8bc9-5a38136cb449")
-		)
-		(pin "Z2"
-			(uuid "d11e607a-671b-468e-a20d-b28827e74029")
-		)
-		(instances
-			(project "VCU"
-				(path "/da385e4d-07a3-497c-a169-949cdfc723ce"
-					(reference "J14")
 					(unit 1)
 				)
 			)
