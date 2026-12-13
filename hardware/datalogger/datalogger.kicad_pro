@@ -523,7 +523,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "CM5IO.kicad_pro",
+    "filename": "datalogger.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -706,11 +706,11 @@
   },
   "pcbnew": {
     "last_paths": {
-      "gencad": "CM5IOUSB3.cad",
+      "gencad": "datalogger.cad",
       "idf": "",
-      "netlist": "CM5IO.net",
-      "plot": "RPI-CM5IO-R2-Gerber050325/",
-      "pos_files": "RPI-CM5IO-Gerber171224/",
+      "netlist": "datalogger.net",
+      "plot": "datalogger-gerbers/",
+      "pos_files": "datalogger-position/",
       "specctra_dsn": "",
       "step": "",
       "svg": "SVG/",
@@ -946,8 +946,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "CM5IO.kicad_sch",
-        "name": "CM5IO",
+        "filename": "datalogger.kicad_sch",
+        "name": "datalogger",
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
@@ -957,7 +957,7 @@
   "sheets": [
     [
       "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55",
-      "CM5IO"
+      "datalogger"
     ],
     [
       "00000000-0000-0000-0000-00005cff70b1",

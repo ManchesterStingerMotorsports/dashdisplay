@@ -5,7 +5,7 @@
 	(uuid "1354903a-b7d2-4e04-b220-6c6c8f058ef7")
 	(paper "A4")
 	(title_block
-		(title "Compute Module 5 IO Board - M2 Socket")
+		(title "datalogger - M2 Socket")
 		(rev "1")
 		(company "Copyright © 2024 Raspberry Pi Ltd.")
 		(comment 1 "www.raspberrypi.com")
@@ -4491,7 +4491,7 @@
 			(uuid "efefa450-a859-4a54-9cc8-7c20d27be06e")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "D3")
 					(unit 1)
@@ -4638,7 +4638,7 @@
 			(uuid "980f9fea-c31a-4e68-869a-8fb800d858d6")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C16")
 					(unit 1)
@@ -4715,7 +4715,7 @@
 			(uuid "9ad78c16-3ab5-45e7-a094-0407ba987bfe")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR018")
 					(unit 1)
@@ -4862,7 +4862,7 @@
 			(uuid "7205a4d7-ddd7-4b01-8256-e7b8644e520c")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C6")
 					(unit 1)
@@ -4995,7 +4995,7 @@
 			(uuid "e831905a-7b9e-4294-8828-513615b4d74f")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "TP1")
 					(unit 1)
@@ -5072,7 +5072,7 @@
 			(uuid "d850957b-ef65-46b8-bb97-2874a7517070")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR021")
 					(unit 1)
@@ -5149,7 +5149,7 @@
 			(uuid "a5d643fb-79f3-41b4-9207-0f8be170db13")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR019")
 					(unit 1)
@@ -5226,7 +5226,7 @@
 			(uuid "96692244-a0d9-413a-b924-2d1cf148cc7c")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR024")
 					(unit 1)
@@ -5373,7 +5373,7 @@
 			(uuid "80a29dd3-dbb3-4999-a110-927476868780")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "R17")
 					(unit 1)
@@ -5496,7 +5496,7 @@
 			(uuid "6a052946-3f24-4c43-90d6-cb192b4f2f67")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "L1")
 					(unit 1)
@@ -5573,7 +5573,7 @@
 			(uuid "00e0af04-76b5-42fb-be63-00399747e207")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR022")
 					(unit 1)
@@ -5709,7 +5709,7 @@
 			(uuid "0d25fe58-1dd3-4136-b71d-526858a6980a")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "R15")
 					(unit 1)
@@ -5856,7 +5856,7 @@
 			(uuid "e086f3d8-34fd-4513-a921-93d0a4961130")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C19")
 					(unit 1)
@@ -6003,7 +6003,7 @@
 			(uuid "4e8987da-8d8f-44f0-a616-6be1dcddad09")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "R14")
 					(unit 1)
@@ -6128,7 +6128,7 @@
 			(uuid "bd6e1f29-92d8-4492-aa70-50ce3b078dcd")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "R16")
 					(unit 1)
@@ -6258,7 +6258,7 @@
 			(uuid "e44c80b6-e9af-4b4c-b09e-3508ad63877a")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "U7")
 					(unit 1)
@@ -6405,7 +6405,7 @@
 			(uuid "c6750fad-f235-4e26-860d-7fc2a786b7ba")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C4")
 					(unit 1)
@@ -6550,7 +6550,7 @@
 			(uuid "e3fce8cf-9bf4-4cca-b3bb-f57c7e9f031c")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "U8")
 					(unit 1)
@@ -6697,7 +6697,7 @@
 			(uuid "87700fc7-eb00-47b3-8c16-963505eb448d")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C10")
 					(unit 1)
@@ -6844,7 +6844,7 @@
 			(uuid "41a9102c-abc0-41a0-9399-eaea2f30cafc")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C14")
 					(unit 1)
@@ -6921,7 +6921,7 @@
 			(uuid "e9dc263b-a168-4fa4-9ac7-f8993bf4b62d")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR020")
 					(unit 1)
@@ -6998,7 +6998,7 @@
 			(uuid "d086e77d-3cf0-4cb4-a735-4f70fe9348ef")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR08")
 					(unit 1)
@@ -7075,7 +7075,7 @@
 			(uuid "c37e2b69-1797-46e8-9901-1298b3e7a0a5")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR016")
 					(unit 1)
@@ -7162,7 +7162,7 @@
 			)
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "M1")
 					(unit 1)
@@ -7239,7 +7239,7 @@
 			(uuid "9b42fc83-cfae-446f-b6e0-eeda880803ca")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR023")
 					(unit 1)
@@ -7331,7 +7331,7 @@
 			(uuid "809b41b9-0002-4e7e-916f-6b0f197f7a2e")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C11")
 					(unit 1)
@@ -7408,7 +7408,7 @@
 			(uuid "6d5b328d-950c-4253-b960-c052c01b73c0")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR015")
 					(unit 1)
@@ -7485,7 +7485,7 @@
 			(uuid "6ce8156e-29f2-4b39-8a77-c65420563887")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR028")
 					(unit 1)
@@ -7632,7 +7632,7 @@
 			(uuid "4c80af60-eb8d-435e-a7da-f62344c0189e")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C15")
 					(unit 1)
@@ -7709,7 +7709,7 @@
 			(uuid "ccf2906c-920b-4751-aada-e64ab481715c")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR025")
 					(unit 1)
@@ -8047,7 +8047,7 @@
 			(uuid "0cdac0cb-685c-4aed-9a00-aec9cd64133a")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "J4")
 					(unit 1)
@@ -8124,7 +8124,7 @@
 			(uuid "837db394-ffbe-4bed-b227-2e57efdc97bb")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR014")
 					(unit 1)
@@ -8211,7 +8211,7 @@
 			)
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "M2")
 					(unit 1)
@@ -8358,7 +8358,7 @@
 			(uuid "57412694-f93a-44f3-af6d-2c372efca802")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "C17")
 					(unit 1)
@@ -8435,7 +8435,7 @@
 			(uuid "73d6095e-946d-4662-bafa-4f7b900465ce")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR026")
 					(unit 1)
@@ -8512,7 +8512,7 @@
 			(uuid "4f85a8f0-fa75-4f89-8d75-8f9c885dec47")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "#PWR017")
 					(unit 1)

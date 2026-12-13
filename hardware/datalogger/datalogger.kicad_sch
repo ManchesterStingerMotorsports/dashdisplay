@@ -5,7 +5,7 @@
 	(uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55")
 	(paper "A4")
 	(title_block
-		(title "Compute Module 5 IO Board - Top Level")
+		(title "datalogger - Top Level")
 		(rev "1")
 		(company "Copyright © 2024 Raspberry Pi Ltd.")
 		(comment 1 "www.raspberrypi.com")
@@ -5061,7 +5061,7 @@
 			(uuid "8d95fb34-4e47-4802-98e1-c2a2a0c8bf79")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J8")
 					(unit 1)
@@ -5222,7 +5222,7 @@
 			(uuid "58486c36-9ee4-4a60-9f5e-4a111d7130fb")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J13")
 					(unit 1)
@@ -5550,7 +5550,7 @@
 			(uuid "41dd0cd2-e284-4c06-8f58-a1a168593fb0")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J9")
 					(unit 1)
@@ -5810,7 +5810,7 @@
 			(uuid "77bfc52a-05ea-4f95-a83d-bea9317dce33")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J10")
 					(unit 1)
@@ -5979,7 +5979,7 @@
 			(uuid "50951762-fdee-419e-aeb0-b7310ba2514e")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J11")
 					(unit 1)
@@ -6056,7 +6056,7 @@
 			(uuid "cda5947c-c30d-4019-9c99-4366d9097258")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR02")
 					(unit 1)
@@ -6316,7 +6316,7 @@
 			(uuid "d922b4f3-be7d-44c3-8ea0-3336c0be6ffe")
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J12")
 					(unit 1)
@@ -6523,7 +6523,7 @@
 			)
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(page "3")
 				)
@@ -6809,7 +6809,7 @@
 			)
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(page "2")
 				)
@@ -6966,7 +6966,7 @@
 			)
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(page "4")
 				)
@@ -7033,7 +7033,7 @@
 			)
 		)
 		(instances
-			(project "CM5IO"
+			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(page "6")
 				)

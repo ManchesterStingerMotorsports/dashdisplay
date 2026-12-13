@@ -145,7 +145,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "RPI-CM5IO-R2-Gerber050325/")
+			(outputdirectory "datalogger-gerbers/")
 		)
 	)
 	(footprint "dashdisplay:Board_Medium_Outer-Mounting"
@@ -2701,7 +2701,7 @@
 			(uuid "cbba1a35-e0ce-408f-b825-d843f9b507f0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../Dashtalogger/CM5IO.3dshapes/10164227-1001a1rlf.stp"
+		(model "${KIPRJMOD}/../datalogger/datalogger.3dshapes/10164227-1001a1rlf.stp"
 			(offset
 				(xyz -0.5 21.5 0)
 			)
@@ -2712,7 +2712,7 @@
 				(xyz 0 0 90)
 			)
 		)
-		(model "${KIPRJMOD}/../Dashtalogger/CM5IO.3dshapes/10164227-1001a1rlf.stp"
+		(model "${KIPRJMOD}/../datalogger/datalogger.3dshapes/10164227-1001a1rlf.stp"
 			(offset
 				(xyz 33.5 21.5 0)
 			)
