@@ -5296,7 +5296,7 @@
 		)
 		(uuid "03fe0650-a399-44b3-bdb6-39c8ceb80554")
 	)
-	(label "CN2_GPIO14"
+	(label "DD_PROG_D-"
 		(at 119.38 162.56 180)
 		(effects
 			(font
@@ -5406,7 +5406,7 @@
 		)
 		(uuid "0c6c5a3e-5fc0-405a-87a6-0bd51ee3a54a")
 	)
-	(label "CN2_GPIO8"
+	(label "DD_5V"
 		(at 119.38 154.94 180)
 		(effects
 			(font
@@ -5816,7 +5816,7 @@
 		)
 		(uuid "28007bb2-dec4-4232-95fe-3dbb73f529bd")
 	)
-	(label "CN2_GPIO10"
+	(label "DD_CANH"
 		(at 266.7 127 0)
 		(effects
 			(font
@@ -6066,7 +6066,7 @@
 		)
 		(uuid "41c9fdcd-8573-454f-9dc4-53f39edc1cc8")
 	)
-	(label "CN2_GPIO11"
+	(label "DD_CANL"
 		(at 137.16 157.48 0)
 		(effects
 			(font
@@ -6146,7 +6146,7 @@
 		)
 		(uuid "46f7a4c5-eab4-4cb6-bab7-06573e8b40ea")
 	)
-	(label "CN2_GPIO11"
+	(label "DD_CANL"
 		(at 54.61 157.48 0)
 		(effects
 			(font
@@ -6196,7 +6196,7 @@
 		)
 		(uuid "4cb89504-62c2-4bca-8bb8-d0e544d01742")
 	)
-	(label "CN2_GPIO15"
+	(label "DD_VBUS_SENSE"
 		(at 54.61 162.56 0)
 		(effects
 			(font
@@ -6246,7 +6246,7 @@
 		)
 		(uuid "52990035-5f1f-42a8-8609-72d4a3160940")
 	)
-	(label "CN2_GPIO9"
+	(label "DD_GND"
 		(at 54.61 154.94 0)
 		(effects
 			(font
@@ -6296,7 +6296,7 @@
 		)
 		(uuid "54cf3875-003d-4929-aae7-0ed46f7b9686")
 	)
-	(label "CN2_GPIO10"
+	(label "DD_CANH"
 		(at 119.38 157.48 180)
 		(effects
 			(font
@@ -6696,7 +6696,7 @@
 		)
 		(uuid "78b964b0-5784-47a2-b6a0-899befe69684")
 	)
-	(label "CN2_GPIO13"
+	(label "DD_PROG_D+"
 		(at 266.7 134.62 0)
 		(effects
 			(font
@@ -6816,7 +6816,7 @@
 		)
 		(uuid "831d3520-73a6-46e6-b3ca-e837cebb46a7")
 	)
-	(label "CN2_GPIO8"
+	(label "DD_5V"
 		(at 36.83 154.94 180)
 		(effects
 			(font
@@ -6956,7 +6956,7 @@
 		)
 		(uuid "96b371eb-d47b-4826-8a89-cc5f00388208")
 	)
-	(label "CN2_GPIO13"
+	(label "DD_PROG_D+"
 		(at 137.16 160.02 0)
 		(effects
 			(font
@@ -7016,7 +7016,7 @@
 		)
 		(uuid "9b3e505b-1f28-4211-8dcd-53571514ea5e")
 	)
-	(label "CN2_GPIO14"
+	(label "DD_PROG_D-"
 		(at 36.83 162.56 180)
 		(effects
 			(font
@@ -7126,7 +7126,7 @@
 		)
 		(uuid "b1470e9d-3396-4b47-b245-9d9019711c94")
 	)
-	(label "CN2_GPIO15"
+	(label "DD_VBUS_SENSE"
 		(at 137.16 162.56 0)
 		(effects
 			(font
@@ -7186,7 +7186,7 @@
 		)
 		(uuid "b448210e-4ee7-4f43-86d9-a6ce370e5dea")
 	)
-	(label "CN2_GPIO12"
+	(label "DD_CANGND"
 		(at 266.7 132.08 0)
 		(effects
 			(font
@@ -7196,7 +7196,7 @@
 		)
 		(uuid "b4539523-b98f-4c18-b359-6966597ce99f")
 	)
-	(label "CN2_GPIO12"
+	(label "DD_CANGND"
 		(at 36.83 160.02 180)
 		(effects
 			(font
@@ -7246,7 +7246,7 @@
 		)
 		(uuid "b8db6b1b-2cc9-4847-99a7-760189a03640")
 	)
-	(label "CN2_GPIO10"
+	(label "DD_CANH"
 		(at 36.83 157.48 180)
 		(effects
 			(font
@@ -7296,7 +7296,7 @@
 		)
 		(uuid "bb986abe-2ec8-46dc-8aef-74ca3e1ac5d0")
 	)
-	(label "CN2_GPIO14"
+	(label "DD_PROG_D-"
 		(at 266.7 137.16 0)
 		(effects
 			(font
@@ -7326,7 +7326,7 @@
 		)
 		(uuid "bd5af058-8926-490e-8b22-5c63302438ce")
 	)
-	(label "CN2_GPIO13"
+	(label "DD_PROG_D+"
 		(at 54.61 160.02 0)
 		(effects
 			(font
@@ -7346,7 +7346,7 @@
 		)
 		(uuid "bfc5267d-46fa-4252-8366-00463a5397a1")
 	)
-	(label "CN2_GPIO15"
+	(label "DD_VBUS_SENSE"
 		(at 266.7 139.7 0)
 		(effects
 			(font
@@ -7376,7 +7376,7 @@
 		)
 		(uuid "c614bd53-6c8f-4db3-9e47-308dd7aba418")
 	)
-	(label "CN2_GPIO9"
+	(label "DD_GND"
 		(at 266.7 124.46 0)
 		(effects
 			(font
@@ -7426,7 +7426,7 @@
 		)
 		(uuid "c9938ed9-6446-46ce-b0bb-c1746c806a08")
 	)
-	(label "CN2_GPIO8"
+	(label "DD_5V"
 		(at 266.7 121.92 0)
 		(effects
 			(font
@@ -7456,7 +7456,7 @@
 		)
 		(uuid "cddb3f42-37b5-42a3-b140-dc337731607c")
 	)
-	(label "CN2_GPIO9"
+	(label "DD_GND"
 		(at 137.16 154.94 0)
 		(effects
 			(font
@@ -7776,7 +7776,7 @@
 		)
 		(uuid "ee00fa2e-2e18-4808-a132-d0446aaf6c4f")
 	)
-	(label "CN2_GPIO11"
+	(label "DD_CANL"
 		(at 266.7 129.54 0)
 		(effects
 			(font
@@ -7866,7 +7866,7 @@
 		)
 		(uuid "f42541e5-ddde-406a-b092-0fe408410394")
 	)
-	(label "CN2_GPIO12"
+	(label "DD_CANGND"
 		(at 119.38 160.02 180)
 		(effects
 			(font
