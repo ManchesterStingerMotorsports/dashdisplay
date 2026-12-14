@@ -1035,6 +1035,10 @@
     [
       "1f077a6a-9caf-473f-a7de-81e3e82498be",
       "Display Driver (Power&CAN)"
+    ],
+    [
+      "ec19e99b-e40b-42ca-865b-5a6b760a363d",
+      "VCU flex"
     ]
   ],
   "text_variables": {},
