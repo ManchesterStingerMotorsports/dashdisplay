@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "dashdisplay")(type "KiCad")(uri "${KIPRJMOD}/../dashdisplay.kicad_sym")(options "")(descr "Shared DashDisplay symbols"))
+)
