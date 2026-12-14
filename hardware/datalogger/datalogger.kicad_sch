@@ -6364,17 +6364,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "W\\u00fcrth Elektronik"
-			(at 54.61 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
 		(property "Manufacturer URL" "https://www.we-online.com"
 			(at 54.61 35.56 0)
 			(hide yes)
@@ -6843,17 +6832,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "W\\u00fcrth Elektronik"
-			(at 54.61 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
 		(property "Manufacturer URL" "https://www.we-online.com"
 			(at 54.61 77.47 0)
 			(hide yes)
@@ -7245,17 +7223,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "W\\u00fcrth Elektronik"
-			(at 54.61 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
 		(property "Manufacturer URL" "https://www.we-online.com"
 			(at 54.61 115.57 0)
 			(hide yes)
@@ -7506,17 +7473,6 @@
 			)
 		)
 		(property "MPN" "DX07S016JA1R1500"
-			(at 251.46 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JAE Electronics"
 			(at 251.46 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7807,17 +7763,6 @@
 			)
 		)
 		(property "Description" "Wurth WR-MM right-angle female through-hole connector, unkeyed, non-latching"
-			(at 54.61 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Manufacturer" "W\\u00fcrth Elektronik"
 			(at 54.61 149.86 0)
 			(hide yes)
 			(show_name no)
