@@ -650,8 +650,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "100R",
@@ -1178,7 +1178,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "#PWR171-172,#PWR232,C1,C81,D28,J8-10,J12,R50",
+    "used_designators": "U1,C82-85,#PWR1,#PWR3-6,R2-3,FB1",
     "variants": []
   },
   "sheets": [

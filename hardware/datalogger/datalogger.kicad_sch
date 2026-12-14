@@ -4221,6 +4221,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 161.29) (xy 124.46 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2072c680-7009-40e6-9dff-9e615fb92703")
+	)
+	(wire
+		(pts
 			(xy 194.31 53.34) (xy 240.03 53.34)
 		)
 		(stroke
@@ -4709,6 +4719,16 @@
 		)
 		(uuid "80279418-d6c4-451f-992c-ef7ae53c6c41")
 	)
+	(wire
+		(pts
+			(xy 154.94 172.72) (xy 154.94 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81b0fe78-4023-4817-9b92-273b11504425")
+	)
 	(bus
 		(pts
 			(xy 185.42 86.36) (xy 185.42 101.6)
@@ -5128,6 +5148,16 @@
 			(type default)
 		)
 		(uuid "cd130afd-97a9-4761-8072-37c680f4b691")
+	)
+	(wire
+		(pts
+			(xy 154.94 161.29) (xy 124.46 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf5eb8c8-1645-4658-a351-0cc2f1786427")
 	)
 	(wire
 		(pts
@@ -8850,6 +8880,16 @@
 				(justify left)
 			)
 		)
+		(pin "ADC_AVDD" input
+			(at 124.46 149.86 270)
+			(uuid "3d36cf96-77c2-4f80-b8ae-10cd3c60614c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
@@ -8915,6 +8955,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "ADC_AVDD" output
+			(at 154.94 172.72 90)
+			(uuid "ad170864-1aa9-48dc-8750-ba05a623f110")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
