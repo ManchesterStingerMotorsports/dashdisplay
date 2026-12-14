@@ -4022,7 +4022,7 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 58.42) (xy 325.12 55.88)
+			(xy 190.5 40.64) (xy 190.5 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4209,6 +4209,16 @@
 			(type default)
 		)
 		(uuid "2763026c-f626-4aa3-ab60-26691fa5e97a")
+	)
+	(wire
+		(pts
+			(xy 262.89 85.09) (xy 262.89 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28cf132d-dc30-4a1b-b3c1-af74a74dafe3")
 	)
 	(wire
 		(pts
@@ -4469,16 +4479,6 @@
 			(type default)
 		)
 		(uuid "49fc3fb6-d342-4556-a01a-5e2e5672b00f")
-	)
-	(wire
-		(pts
-			(xy 299.72 66.04) (xy 299.72 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b731df3-cdce-4409-8133-bb57c5f08226")
 	)
 	(wire
 		(pts
@@ -5082,7 +5082,7 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 66.04) (xy 325.12 68.58)
+			(xy 190.5 48.26) (xy 190.5 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5582,16 +5582,6 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 58.42) (xy 299.72 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe14a786-c694-4f1d-ac81-6abbdeaee537")
-	)
-	(wire
-		(pts
 			(xy 254 46.99) (xy 262.89 46.99)
 		)
 		(stroke
@@ -5701,7 +5691,7 @@
 		(uuid "7af71aa8-ad36-4785-9366-06a6b6aff61f")
 	)
 	(label "+3.3v"
-		(at 325.12 55.88 0)
+		(at 190.5 38.1 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -5780,16 +5770,6 @@
 		)
 		(uuid "9e7a2622-f0ba-4c84-b5ed-edf1b2325222")
 	)
-	(label "DASHCAN_RESET_N"
-		(at 299.72 68.58 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "a4bd3191-754b-4946-bac7-9c0fa0996dfc")
-	)
 	(label "TERM_GATE"
 		(at 137.16 189.23 180)
 		(effects
@@ -5861,7 +5841,7 @@
 		(uuid "ae80db45-d5a7-439c-bfe4-4712f6ecda16")
 	)
 	(label "SPI1_NCS"
-		(at 325.12 68.58 0)
+		(at 190.5 50.8 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -5930,16 +5910,6 @@
 		)
 		(uuid "d6cdb872-c1c3-4f41-857f-641b628364ac")
 	)
-	(label "+3.3v"
-		(at 299.72 55.88 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "dbe86639-83c4-4f9b-bd66-2db956fb6029")
-	)
 	(label "DD_SLEW"
 		(at 60.96 60.96 0)
 		(effects
@@ -5969,6 +5939,16 @@
 			(justify left bottom)
 		)
 		(uuid "de8ce1b4-93f7-4902-aca4-3c513b16a20d")
+	)
+	(label "+3.3v"
+		(at 262.89 85.09 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0530700-55aa-4be8-8c03-288f6637367b")
 	)
 	(label "SPI1_NCS"
 		(at 203.2 49.53 0)
@@ -8131,7 +8111,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 299.72 62.23 0)
+		(at 262.89 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8141,7 +8121,7 @@
 		(dnp no)
 		(uuid "6f924bf8-eafe-40b2-b741-c5ffa208c7cb")
 		(property "Reference" "R28"
-			(at 303.53 60.96 0)
+			(at 259.08 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8151,7 +8131,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 303.53 63.5 0)
+			(at 259.08 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8161,7 +8141,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 299.72 62.23 0)
+			(at 262.89 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8172,7 +8152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 299.72 62.23 0)
+			(at 262.89 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8183,7 +8163,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 299.72 62.23 0)
+			(at 262.89 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,7 +9444,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 325.12 62.23 0)
+		(at 190.5 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9474,7 +9454,7 @@
 		(dnp no)
 		(uuid "abdfb721-45b0-4cc3-9586-6d9c6344f406")
 		(property "Reference" "R29"
-			(at 328.93 60.96 0)
+			(at 194.31 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9484,7 +9464,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 328.93 63.5 0)
+			(at 194.31 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9494,7 +9474,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 325.12 62.23 0)
+			(at 190.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9505,7 +9485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 325.12 62.23 0)
+			(at 190.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9516,7 +9496,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 325.12 62.23 0)
+			(at 190.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

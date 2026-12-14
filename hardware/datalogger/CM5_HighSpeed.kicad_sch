@@ -1545,198 +1545,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Management:TPS2051CDBV"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -7.62 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TPS2051CDBV"
-				(at -7.62 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 1.27 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2051c.pdf"
-				(at 1.27 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Limit USB Active High"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPS2051CDBV_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TPS2051CDBV_1_1"
-				(pin power_out line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "~{FLT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Power_Protection:TPD2E2U06DCK"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7198,6 +7006,259 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "datalogger:TPS22960DCNR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Value" "TPS22960DCNR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Footprint" "dashdisplay:SOT-23-8_TI_DCN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22960.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Description" "Dual active-high 5.5 V load switch with quick output discharge, TI DCN (SOT-23-8)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "MPN" "TPS22960DCNR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT-23-8_TI_DCN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS22960DCNR_1_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "ON1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 -7.62 90)
+					(length 2.54)
+					(name "SR"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TPS22960DCNR_2_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "ON2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -7432,28 +7493,6 @@
 		)
 		(uuid "4055931a-c64e-4ec4-a3f6-01023b24cab4")
 	)
-	(text "CM5 USB3 port 0, USB 2.0 pair"
-		(exclude_from_sim no)
-		(at 24.13 220.98 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "66a939f2-8c1f-4538-8dce-43cbad47414a")
-	)
-	(text "ESP32 forced recovery. Hold TP2 BOOT at TP3 GND, pulse TP1 RESET low, then release BOOT."
-		(exclude_from_sim no)
-		(at 24.13 262.89 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "6b099cbe-b3aa-41a4-a559-090ef9fb76e9")
-	)
 	(text "Ethernet termination and shield"
 		(exclude_from_sim no)
 		(at 234.95 24.13 0)
@@ -7477,28 +7516,6 @@
 			(justify left)
 		)
 		(uuid "9db6e6a0-c71a-41b0-b744-81d6803c57a9")
-	)
-	(text "Cable-side common-mode termination"
-		(exclude_from_sim no)
-		(at 241.3 64.77 0)
-		(effects
-			(font
-				(size 1.22 1.22)
-			)
-			(justify left)
-		)
-		(uuid "a2294dad-8763-4fb1-853a-f9c343734a55")
-	)
-	(text "PHY centre-tap decoupling"
-		(exclude_from_sim no)
-		(at 238.76 33.02 0)
-		(effects
-			(font
-				(size 1.22 1.22)
-			)
-			(justify left)
-		)
-		(uuid "cbf89c56-93ed-44ce-a290-7ad17ef29121")
 	)
 	(junction
 		(at 177.8 87.63)
@@ -7793,10 +7810,6 @@
 		(uuid "3fac0141-a67a-4035-b373-77853399dee0")
 	)
 	(no_connect
-		(at 203.2 237.49)
-		(uuid "4f10820b-3d38-4e52-8f7f-c132ab444bac")
-	)
-	(no_connect
 		(at 114.3 162.56)
 		(uuid "5336ba3f-7c83-4628-b815-9f4793b1ddb8")
 	)
@@ -7891,6 +7904,10 @@
 	(no_connect
 		(at 114.3 127)
 		(uuid "d5a29207-ae58-446d-b49c-4f29a108c88c")
+	)
+	(no_connect
+		(at 256.54 246.38)
+		(uuid "d76ae5d6-26a2-4103-81b0-7ce2f2458af7")
 	)
 	(no_connect
 		(at 53.34 132.08)
@@ -8335,6 +8352,16 @@
 			(type default)
 		)
 		(uuid "22cb962c-a406-4828-b52f-af535ee41611")
+	)
+	(wire
+		(pts
+			(xy 228.6 246.38) (xy 236.22 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e034ea-90b6-4f94-bf81-58c8aa07d262")
 	)
 	(wire
 		(pts
@@ -9248,6 +9275,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 251.46) (xy 231.14 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d17b668-e9f1-4da6-9168-2cb116cd44f9")
+	)
+	(wire
+		(pts
 			(xy 114.3 55.88) (xy 130.81 55.88)
 		)
 		(stroke
@@ -9468,7 +9505,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 237.49) (xy 173.99 237.49)
+			(xy 171.45 237.49) (xy 173.99 237.49)
 		)
 		(stroke
 			(width 0)
@@ -9658,6 +9695,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 242.57) (xy 203.2 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c58ccf2b-5625-416b-bbf7-c5f73681dbca")
+	)
+	(wire
+		(pts
 			(xy 177.8 72.39) (xy 177.8 64.77)
 		)
 		(stroke
@@ -9705,6 +9752,16 @@
 			(type solid)
 		)
 		(uuid "d04eabf5-018b-4006-a739-ce16277681b7")
+	)
+	(wire
+		(pts
+			(xy 231.14 251.46) (xy 231.14 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0eb306a-6ee2-467c-befc-17f351e515aa")
 	)
 	(wire
 		(pts
@@ -9838,16 +9895,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 237.49) (xy 110.49 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e583735b-914c-4486-a12c-4a2b2d2cf164")
-	)
-	(wire
-		(pts
 			(xy 177.8 57.15) (xy 177.8 49.53)
 		)
 		(stroke
@@ -9935,16 +9982,6 @@
 			(type default)
 		)
 		(uuid "ee5391f1-843a-4899-8a04-df3905589f49")
-	)
-	(wire
-		(pts
-			(xy 99.06 232.41) (xy 110.49 232.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee8a7a97-f272-4db5-b1f9-7f448e6b86ee")
 	)
 	(wire
 		(pts
@@ -10096,6 +10133,16 @@
 		)
 		(uuid "fe722ca4-bd15-4f59-a8a1-476b8baf0dff")
 	)
+	(label "+5V"
+		(at 228.6 246.38 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "00f53c69-785b-4153-abc0-3bce960962aa")
+	)
 	(label "CD2"
 		(at 259.08 39.37 0)
 		(effects
@@ -10145,16 +10192,6 @@
 			(justify right bottom)
 		)
 		(uuid "0af9d534-b4aa-413c-ae01-c0280e66e8b7")
-	)
-	(label "DD_PROG_D+"
-		(at 99.06 232.41 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "10c9b4ca-e077-46ef-84b5-86699deb2667")
 	)
 	(label "VBUS_EN"
 		(at 130.81 50.8 180)
@@ -10217,7 +10254,7 @@
 		(uuid "1e3570d2-06c6-474f-bf6c-29024d168f3d")
 	)
 	(label "VBUS_EN"
-		(at 170.18 237.49 180)
+		(at 171.45 237.49 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -10385,16 +10422,6 @@
 			(justify right bottom)
 		)
 		(uuid "4c4b4317-29d0-438a-b331-525ede18773a")
-	)
-	(label "DD_PROG_D-"
-		(at 99.06 237.49 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "571c5a05-fd0d-4d18-9bb0-0a166c41cb30")
 	)
 	(label "DPHY0_D0_P"
 		(at 191.77 90.17 180)
@@ -10826,6 +10853,16 @@
 		)
 		(uuid "ce3e13f5-5f6b-455c-9b3b-cdd78df212b9")
 	)
+	(label "+5V"
+		(at 203.2 242.57 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d11cc293-484e-4fde-9750-5245473cfe6b")
+	)
 	(label "ETH_LINE0_N"
 		(at 283.21 154.94 0)
 		(effects
@@ -11010,17 +11047,6 @@
 		)
 		(uuid "25247d0c-5910-484b-9651-5750d422a450")
 	)
-	(hierarchical_label "DD_PROG_D+"
-		(shape bidirectional)
-		(at 110.49 232.41 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "416ad38a-479f-45ac-8a6b-0e52d1ac1584")
-	)
 	(hierarchical_label "PCIE_RX_N"
 		(shape input)
 		(at 46.99 58.42 180)
@@ -11031,6 +11057,17 @@
 			(justify right)
 		)
 		(uuid "4aee84d1-0859-48ac-a053-5a981ee1b24a")
+	)
+	(hierarchical_label "DD_PROG_D-"
+		(shape bidirectional)
+		(at 66.04 237.49 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "5251ca76-2603-4784-8dfd-0690605f8da5")
 	)
 	(hierarchical_label "SCL0"
 		(shape input)
@@ -11109,6 +11146,17 @@
 		)
 		(uuid "69f75991-c8c0-49a9-aed8-daa6ca9a5d73")
 	)
+	(hierarchical_label "DD_PROG_D+"
+		(shape bidirectional)
+		(at 66.04 232.41 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "733e9eb7-6cd2-4fdc-badc-6ac34545cd69")
+	)
 	(hierarchical_label "PCIE_TX_P"
 		(shape output)
 		(at 46.99 63.5 180)
@@ -11119,17 +11167,6 @@
 			(justify right)
 		)
 		(uuid "811f5389-c208-4640-ab1a-b454491bb330")
-	)
-	(hierarchical_label "DD_PROG_D-"
-		(shape bidirectional)
-		(at 110.49 237.49 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "8738de6b-1fef-455f-a50c-2942711ede39")
 	)
 	(hierarchical_label "PCIE_nWAKE"
 		(shape input)
@@ -14272,6 +14309,114 @@
 		)
 	)
 	(symbol
+		(lib_id "datalogger:TPS22960DCNR")
+		(at 246.38 248.92 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac4028b4-c1cc-4045-ae4f-77b37d2915f1")
+		(property "Reference" "U23"
+			(at 246.38 239.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "TPS22960DCNR"
+			(at 246.38 241.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "dashdisplay:SOT-23-8_TI_DCN"
+			(at 246.38 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22960.pdf"
+			(at 246.38 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Dual active-high 5.5 V load switch with quick output discharge, TI DCN (SOT-23-8)"
+			(at 246.38 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MPN" "TPS22960DCNR"
+			(at 246.38 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "aed82650-b901-4952-af58-52ee9bfff5e3")
+		)
+		(pin "3"
+			(uuid "d9953495-ef97-4c21-a20e-fd8341bd46fd")
+		)
+		(pin "4"
+			(uuid "c9aa4b35-8e18-455c-a7e7-d32b7446219e")
+		)
+		(pin "1"
+			(uuid "dcaf2e76-f2c7-4056-acf1-e0f6cfb5016a")
+		)
+		(pin "2"
+			(uuid "32793359-b49a-42fa-b2a3-b85a06646819")
+		)
+		(pin "6"
+			(uuid "0f5159d1-ec8f-4fd1-a448-7cb72f978cdb")
+		)
+		(pin "8"
+			(uuid "b30372d7-e58b-4566-8950-5c23c407dd3d")
+		)
+		(pin "7"
+			(uuid "eaea0d8f-252d-437c-930f-1fb3e619d699")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
+					(reference "U23")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 160.02 245.11 0)
 		(unit 1)
@@ -14773,7 +14918,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Management:TPS2051CDBV")
+		(lib_id "datalogger:TPS22960DCNR")
 		(at 193.04 234.95 0)
 		(unit 1)
 		(body_style 1)
@@ -14793,7 +14938,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2051CDBVR"
+		(property "Value" "TPS22960DCNR"
 			(at 193.04 227.965 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14803,7 +14948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "dashdisplay:SOT-23-8_TI_DCN"
 			(at 193.04 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -14814,7 +14959,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2051c.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22960.pdf"
 			(at 193.04 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -14825,7 +14970,7 @@
 				)
 			)
 		)
-		(property "Description" "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5"
+		(property "Description" "Dual active-high 5.5 V load switch with quick output discharge, TI DCN (SOT-23-8)"
 			(at 193.04 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -14836,8 +14981,106 @@
 				)
 			)
 		)
-		(property "MPN" "TPS2051CDBVR"
+		(property "MPN" "TPS22960DCNR"
 			(at 193.04 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "f7fbcd73-9372-4a80-ae6b-3f13eea6cf2b")
+		)
+		(pin "6"
+			(uuid "ce02bec2-2800-4756-beaf-9ce696588cc6")
+		)
+		(pin "2"
+			(uuid "cf208d6b-36c3-4c44-9b9e-73b4b0103d7a")
+		)
+		(pin "1"
+			(uuid "ef6c0198-3d32-485a-923a-c5fa2459ea6b")
+		)
+		(pin "7"
+			(uuid "29ed9e42-a8da-4d20-a436-f15b45a4640d")
+		)
+		(pin "4"
+			(uuid "ae26e6eb-94ca-419a-903f-66432bb25135")
+		)
+		(pin "3"
+			(uuid "9f138dc7-2e3c-4188-ae84-96bfe1c83666")
+		)
+		(pin "5"
+			(uuid "0edba4be-0356-4357-a308-856c0146ab5f")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
+					(reference "U23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 231.14 255.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fcbcd636-2141-41e8-8b67-c51e3fe3edc4")
+		(property "Reference" "#PWR0999"
+			(at 231.14 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.14 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\"
+			(at 231.14 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14848,24 +15091,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f7fbcd73-9372-4a80-ae6b-3f13eea6cf2b")
-		)
-		(pin "2"
-			(uuid "ce02bec2-2800-4756-beaf-9ce696588cc6")
-		)
-		(pin "3"
-			(uuid "ff78e362-987e-49f2-9e84-c2d5eb1d5fa3")
-		)
-		(pin "4"
-			(uuid "cf208d6b-36c3-4c44-9b9e-73b4b0103d7a")
-		)
-		(pin "5"
-			(uuid "ef6c0198-3d32-485a-923a-c5fa2459ea6b")
+			(uuid "926328e6-87c0-4fbd-add8-92425feb673b")
 		)
 		(instances
 			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "U23")
+					(reference "#PWR0999")
 					(unit 1)
 				)
 			)
