@@ -18,4 +18,9 @@
   (pad "2" smd rect (at -2.275 0.635) (size 1.85 0.6) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "3" smd rect (at 2.275 0.635) (size 1.85 0.6) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "4" smd rect (at 2.275 -0.635) (size 1.85 0.6) (layers "F.Cu" "F.Paste" "F.Mask"))
+		(model "${KIPRJMOD}/../display/display.3dshapes/WE-SLM-744242.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 )

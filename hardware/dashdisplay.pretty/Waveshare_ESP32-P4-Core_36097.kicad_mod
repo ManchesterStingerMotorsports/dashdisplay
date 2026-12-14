@@ -84,4 +84,9 @@
   (pad "74" smd roundrect (at -8 -10) (size 0.65 1.85) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
   (pad "75" smd roundrect (at -9 -10) (size 0.65 1.85) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
   (pad "76" smd roundrect (at -10 -10) (size 0.65 1.85) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
+		(model "${KIPRJMOD}/../display/display.3dshapes/Waveshare-ESP32-P4-Core.step"
+			(offset (xyz -12 -10 0.85))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 )

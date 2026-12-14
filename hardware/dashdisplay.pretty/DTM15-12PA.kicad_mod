@@ -27,4 +27,9 @@
   (pad "" np_thru_hole circle (at -17.41 12.7) (size 3.43 3.43) (drill 3.43) (layers "*.Cu" "*.Mask"))
   (pad "" np_thru_hole circle (at 17.41 -12.7) (size 3.43 3.43) (drill 3.43) (layers "*.Cu" "*.Mask"))
   (pad "" np_thru_hole circle (at 17.41 12.7) (size 3.43 3.43) (drill 3.43) (layers "*.Cu" "*.Mask"))
+		(model "${KIPRJMOD}/../display/display.3dshapes/DTM15-12PA-coloured.step"
+			(offset (xyz 0 0 30.226))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 )

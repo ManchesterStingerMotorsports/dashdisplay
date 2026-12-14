@@ -16,3 +16,9 @@
     (layer "B.Cu")
     (condition "A.NetName == 'GND' && (A.Type == 'Track' || (A.Type == 'Pad' && A.memberOfFootprint('U2') && A.Pad_Number == '2')) && B.Type == 'Pad' && B.memberOfFootprint('U2') && (B.Pad_Number == '1' || B.Pad_Number == '3')")
     (constraint clearance (min 0.15mm)))
+
+# 0.145 mm traces with a 0.105 mm edge gap on JLC04161H-2116.
+(rule "USB differential trace clearance"
+    (layer "B.Cu")
+    (condition "A.hasNetclass('USB 2.0') && B.hasNetclass('USB 2.0') && AB.isCoupledDiffPair()")
+    (constraint clearance (min 0.10mm)))
