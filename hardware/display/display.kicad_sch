@@ -6150,7 +6150,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:PESD5V0S1BL"
+		(symbol "display:PESD5V0V1BA-Q"
 			(pin_names
 				(offset 0.762)
 				(hide yes)
@@ -6170,7 +6170,7 @@
 					)
 				)
 			)
-			(property "Value" "PESD5V0S1BL"
+			(property "Value" "PESD5V0V1BA-Q"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6180,18 +6180,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SOD-882"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.nexperia.com/product/PESD5V0S1BL"
+			(property "Footprint" "Diode_SMD:D_SOD-323"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6202,7 +6191,7 @@
 					)
 				)
 			)
-			(property "Description" "Low-capacitance bidirectional USB ESD diode"
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0V1BA-Q.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6213,7 +6202,18 @@
 					)
 				)
 			)
-			(symbol "PESD5V0S1BL_0_1"
+			(property "Description" "5 V bidirectional low-capacitance USB ESD protection diode, SOD323"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "PESD5V0V1BA-Q_0_1"
 				(polyline
 					(pts
 						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
@@ -6251,7 +6251,7 @@
 					)
 				)
 			)
-			(symbol "PESD5V0S1BL_1_1"
+			(symbol "PESD5V0V1BA-Q_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -6896,7 +6896,7 @@
 		)
 		(uuid "e0a8b75b-c56a-4271-9c7b-11f607924c89")
 	)
-	(text "DD_CANGND is the isolated CAN return at DTM contact 8."
+	(text "CANGND is the isolated CAN return at DTM contact 8."
 		(exclude_from_sim no)
 		(at 17.78 271.78 0)
 		(effects
@@ -6919,7 +6919,7 @@
 		)
 		(uuid "128c2875-caa3-57ce-aaab-fc312f2f6448")
 	)
-	(text "GND returns power and USB. DD_CANGND is the isolated bus reference."
+	(text "GND returns power and USB. CANGND is the isolated bus reference."
 		(exclude_from_sim no)
 		(at 303.53 83.82 0)
 		(effects
@@ -6953,7 +6953,7 @@
 		)
 		(uuid "3dca1de4-6c79-5d6f-b167-0f43aabd2be0")
 	)
-	(text "GPIO27 high bonds DD_CANGND to GND."
+	(text "GPIO27 high bonds CANGND to GND."
 		(exclude_from_sim no)
 		(at 201.93 250.19 0)
 		(effects
@@ -7195,12 +7195,6 @@
 		(uuid "5ebe2e4c-5b1f-4bcc-b14e-8342bace471c")
 	)
 	(junction
-		(at 180.34 218.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60a39123-6411-4ae6-bbcd-6d2276dd21e0")
-	)
-	(junction
 		(at 173.99 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7297,12 +7291,6 @@
 		(uuid "c3692bb2-c231-4b02-a2f2-f76b9f8b535c")
 	)
 	(junction
-		(at 180.34 220.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf3bf5ff-8c3a-4229-990e-b7dbac85ac74")
-	)
-	(junction
 		(at 292.1 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7331,6 +7319,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1c98174-3953-4ea7-8427-23c4e584749e")
+	)
+	(junction
+		(at 128.27 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e20d1203-8b3f-4104-b842-0547256e64da")
 	)
 	(junction
 		(at 40.64 208.28)
@@ -7419,6 +7413,10 @@
 		(uuid "4bb93226-c181-5cb5-8a6f-b751a43cc929")
 	)
 	(no_connect
+		(at 358.14 40.64)
+		(uuid "4d5ba275-df83-4e0f-b4e2-8db0aa1029d0")
+	)
+	(no_connect
 		(at 110.49 111.76)
 		(uuid "4d897c22-03e7-5434-bd34-bc17abece90d")
 	)
@@ -7437,6 +7435,10 @@
 	(no_connect
 		(at 358.14 48.26)
 		(uuid "587d5ab1-4e81-d8f4-aeef-2bec9aaffc63")
+	)
+	(no_connect
+		(at 358.14 35.56)
+		(uuid "5e77a994-c604-41f9-aea5-ffd6b70b74b1")
 	)
 	(no_connect
 		(at 110.49 114.3)
@@ -7535,20 +7537,12 @@
 		(uuid "c2671ad4-8c26-5042-8aea-8aefd7976c55")
 	)
 	(no_connect
-		(at 358.14 45.72)
-		(uuid "c5d9017f-9b8c-2cba-229b-845992103f26")
-	)
-	(no_connect
 		(at 110.49 83.82)
 		(uuid "c6d968c6-543c-50fd-9d27-ddc1822ab5f5")
 	)
 	(no_connect
 		(at 54.61 33.02)
 		(uuid "c6da78b6-e4dd-5402-bdbc-7d1b7ab2087b")
-	)
-	(no_connect
-		(at 358.14 43.18)
-		(uuid "c82b1a8e-f203-86cc-6b99-47ddf1fd8edb")
 	)
 	(no_connect
 		(at 54.61 40.64)
@@ -7657,16 +7651,6 @@
 			(type default)
 		)
 		(uuid "055833df-e386-5dfd-bb9a-13e961dffe3e")
-	)
-	(wire
-		(pts
-			(xy 337.82 35.56) (xy 358.14 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09ba3546-b748-34c5-bb0a-d9d6d85d85a1")
 	)
 	(wire
 		(pts
@@ -7860,7 +7844,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 116.84) (xy 128.27 116.84)
+			(xy 110.49 116.84) (xy 137.16 116.84)
 		)
 		(stroke
 			(width 0)
@@ -8010,7 +7994,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 124.46) (xy 132.08 124.46)
+			(xy 128.27 124.46) (xy 130.81 124.46)
 		)
 		(stroke
 			(width 0)
@@ -8027,16 +8011,6 @@
 			(type default)
 		)
 		(uuid "316cf85f-7cb6-4bff-a302-e1d7daded88c")
-	)
-	(wire
-		(pts
-			(xy 177.8 251.46) (xy 177.8 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31b31ccf-4602-4c7c-84a0-ad11a7e892c4")
 	)
 	(wire
 		(pts
@@ -8080,6 +8054,16 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 45.72) (xy 358.14 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34abbd85-aa05-4266-9359-8fb23e6f07b8")
+	)
+	(wire
+		(pts
 			(xy 54.61 73.66) (xy 36.83 73.66)
 		)
 		(stroke
@@ -8120,7 +8104,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 218.44) (xy 180.34 218.44)
+			(xy 142.24 218.44) (xy 182.88 218.44)
 		)
 		(stroke
 			(width 0)
@@ -8210,16 +8194,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 213.36) (xy 180.34 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41a44261-11f6-4291-aaec-fbe6580c18af")
-	)
-	(wire
-		(pts
 			(xy 180.34 125.73) (xy 161.29 125.73)
 		)
 		(stroke
@@ -8267,6 +8241,16 @@
 			(type default)
 		)
 		(uuid "4578281d-5f39-47f2-8492-a5aafdf248ed")
+	)
+	(wire
+		(pts
+			(xy 337.82 33.02) (xy 358.14 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47b1c8cd-c594-4962-aa75-1f942927cdb7")
 	)
 	(wire
 		(pts
@@ -8470,26 +8454,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 220.98) (xy 180.34 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e370928-ac52-4333-bf64-23db88d173d8")
-	)
-	(wire
-		(pts
-			(xy 365.76 228.6) (xy 365.76 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e89586e-e701-5284-bdf4-eb5a2be58250")
-	)
-	(wire
-		(pts
 			(xy 54.61 78.74) (xy 36.83 78.74)
 		)
 		(stroke
@@ -8670,16 +8634,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 116.84) (xy 135.89 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7164760c-8485-4160-8d53-ac376c2a2390")
-	)
-	(wire
-		(pts
 			(xy 331.47 111.76) (xy 344.17 111.76)
 		)
 		(stroke
@@ -8727,16 +8681,6 @@
 			(type default)
 		)
 		(uuid "7805f8a7-001c-45c3-98ba-7882f0ccb2c7")
-	)
-	(wire
-		(pts
-			(xy 180.34 220.98) (xy 180.34 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "783373c9-3e06-468f-9999-55047661ec21")
 	)
 	(wire
 		(pts
@@ -8940,16 +8884,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 218.44) (xy 182.88 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88bb0b75-37e8-4609-80d3-ee78970a3913")
-	)
-	(wire
-		(pts
 			(xy 25.4 226.06) (xy 17.78 226.06)
 		)
 		(stroke
@@ -9137,16 +9071,6 @@
 			(type default)
 		)
 		(uuid "9ffcd9c8-d20f-4c06-887d-0bdc0f5baf21")
-	)
-	(wire
-		(pts
-			(xy 177.8 251.46) (xy 175.26 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a227a7aa-54f4-4cb1-87a5-4ed0bce427c9")
 	)
 	(wire
 		(pts
@@ -9410,16 +9334,6 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 33.02) (xy 358.14 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1a9d196-7c3d-5531-90e6-72156a756f83")
-	)
-	(wire
-		(pts
 			(xy 223.52 210.82) (xy 223.52 222.25)
 		)
 		(stroke
@@ -9427,16 +9341,6 @@
 			(type default)
 		)
 		(uuid "c1d39951-3401-4386-9392-e1bdf7a3ccab")
-	)
-	(wire
-		(pts
-			(xy 337.82 40.64) (xy 358.14 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2b564fd-2bfb-9ecb-7315-18f574ddcb35")
 	)
 	(wire
 		(pts
@@ -9790,6 +9694,16 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 43.18) (xy 358.14 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecebc7a4-8cd9-46b5-a4dc-35384f38d3ab")
+	)
+	(wire
+		(pts
 			(xy 60.96 198.12) (xy 60.96 200.66)
 		)
 		(stroke
@@ -9800,7 +9714,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 220.98) (xy 182.88 220.98)
+			(xy 175.26 220.98) (xy 182.88 220.98)
 		)
 		(stroke
 			(width 0)
@@ -10018,7 +9932,7 @@
 		)
 		(uuid "14214c78-28f7-5aef-98e6-e0b8dd80a212")
 	)
-	(label "DD_CANGND"
+	(label "CANGND"
 		(at 288.29 210.82 180)
 		(effects
 			(font
@@ -10068,7 +9982,7 @@
 		)
 		(uuid "2c7baec9-8d04-5709-a688-fac104503efb")
 	)
-	(label "DD_CANH"
+	(label "CANH"
 		(at 337.82 27.94 0)
 		(effects
 			(font
@@ -10108,7 +10022,7 @@
 		)
 		(uuid "3bc95c4b-a815-414b-bd46-a4bcbd752a0c")
 	)
-	(label "DD_CANGND"
+	(label "CANGND"
 		(at 158.75 254 0)
 		(effects
 			(font
@@ -10128,7 +10042,7 @@
 		)
 		(uuid "3eff220b-737f-556d-9a89-8a0de7949c49")
 	)
-	(label "DD_CANH"
+	(label "CANH"
 		(at 182.88 218.44 180)
 		(effects
 			(font
@@ -10168,7 +10082,7 @@
 		)
 		(uuid "56375945-f66c-52d4-b042-42c0e9679f0e")
 	)
-	(label "DD_VBUS_SENSE"
+	(label "VBUS_SENSE"
 		(at 337.82 38.1 0)
 		(effects
 			(font
@@ -10188,7 +10102,7 @@
 		)
 		(uuid "5bcb0fdc-708f-5f20-86bc-2b8c715d0ff7")
 	)
-	(label "DD_CANL"
+	(label "CANL"
 		(at 182.88 220.98 180)
 		(effects
 			(font
@@ -10198,17 +10112,17 @@
 		)
 		(uuid "5d234a31-bdb8-577d-81b1-0e36e83384c6")
 	)
-	(label "DD_PROG_D+"
-		(at 337.82 33.02 0)
+	(label "PROG_D+"
+		(at 337.82 43.18 0)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
 			(justify left bottom)
 		)
-		(uuid "61157e9a-4d87-3990-f09f-9f4cbadffe43")
+		(uuid "5fbb0a11-1926-428b-8575-a8bb1ca147cb")
 	)
-	(label "DD_CANGND"
+	(label "CANGND"
 		(at 116.84 210.82 0)
 		(effects
 			(font
@@ -10268,7 +10182,7 @@
 		)
 		(uuid "6b945100-7dc8-5470-a43c-5883677da451")
 	)
-	(label "DD_PROG_D-"
+	(label "PROG_D-"
 		(at 350.52 123.19 0)
 		(effects
 			(font
@@ -10288,7 +10202,7 @@
 		)
 		(uuid "76886afc-fe21-52f9-a05c-408e7128086b")
 	)
-	(label "DD_CANL"
+	(label "CANL"
 		(at 337.82 30.48 0)
 		(effects
 			(font
@@ -10317,16 +10231,6 @@
 			(justify left bottom)
 		)
 		(uuid "85f02558-154e-5a2f-bc02-8c934d92b64a")
-	)
-	(label "DD_PROG_D-"
-		(at 337.82 35.56 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "8730753f-23a5-2e92-b48e-10c3476a6d2e")
 	)
 	(label "DSI_CLK_N"
 		(at 36.83 86.36 0)
@@ -10399,7 +10303,7 @@
 		(uuid "a5e9f393-5cb7-5be3-bb8d-3cf1f6cc0355")
 	)
 	(label "BUCK_EN"
-		(at 201.93 44.45 0)
+		(at 201.93 44.45 180)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -10418,7 +10322,7 @@
 		)
 		(uuid "a8b7c68e-e663-5242-8d3c-ce4addd93dbe")
 	)
-	(label "DD_PROG_D+"
+	(label "PROG_D+"
 		(at 350.52 111.76 0)
 		(effects
 			(font
@@ -10438,7 +10342,7 @@
 		)
 		(uuid "abe860c0-6c61-5827-b490-5a209acd9cfe")
 	)
-	(label "DD_CANGND"
+	(label "CANGND"
 		(at 147.32 210.82 0)
 		(effects
 			(font
@@ -10478,16 +10382,6 @@
 		)
 		(uuid "b6471123-527d-5c02-9911-9b08d974c6e3")
 	)
-	(label "DD_CANGND"
-		(at 337.82 40.64 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "bb8f3d6c-0af4-6bd3-8579-10059f6fa82a")
-	)
 	(label "ESP_EN"
 		(at 36.83 30.48 0)
 		(effects
@@ -10508,7 +10402,7 @@
 		)
 		(uuid "bff4d3f3-7a97-5f06-b228-d2b37a0e7bd8")
 	)
-	(label "DD_VBUS_SENSE"
+	(label "VBUS_SENSE"
 		(at 302.26 153.67 0)
 		(effects
 			(font
@@ -10518,7 +10412,7 @@
 		)
 		(uuid "c7230494-7eb1-5b19-a321-e99509b4aa08")
 	)
-	(label "DD_PROG_D-"
+	(label "PROG_D-"
 		(at 344.17 123.19 180)
 		(effects
 			(font
@@ -10538,7 +10432,7 @@
 		)
 		(uuid "cc4fd452-a862-55c3-a147-8a044a75e983")
 	)
-	(label "DD_VBUS_SENSE"
+	(label "VBUS_SENSE"
 		(at 309.88 151.13 0)
 		(effects
 			(font
@@ -10547,16 +10441,6 @@
 			(justify left bottom)
 		)
 		(uuid "ce444cfc-449c-51e1-8306-4ce1eacae5fc")
-	)
-	(label "DD_CANGND"
-		(at 177.8 254 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "d1065b9f-3eee-58cf-8b97-f518b6de2f59")
 	)
 	(label "BUCK_FB"
 		(at 246.38 44.45 0)
@@ -10568,7 +10452,17 @@
 		)
 		(uuid "d5de3c52-a0a6-4c8d-ab85-30441daf3387")
 	)
-	(label "DD_CANGND"
+	(label "CANGND"
+		(at 337.82 33.02 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "da8bec55-7110-4ad9-80b8-d339ef7cc8a0")
+	)
+	(label "CANGND"
 		(at 106.68 238.76 0)
 		(effects
 			(font
@@ -10578,7 +10472,7 @@
 		)
 		(uuid "deefeff0-b9f1-52e4-9e82-c045189f9e1d")
 	)
-	(label "DD_PROG_D+"
+	(label "PROG_D+"
 		(at 344.17 111.76 180)
 		(effects
 			(font
@@ -10627,6 +10521,16 @@
 			(justify left bottom)
 		)
 		(uuid "f7f20191-ec35-5133-ade8-fcf75c253968")
+	)
+	(label "PROG_D-"
+		(at 337.82 45.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff125ff7-2356-416d-be77-a3ffba36d93f")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -10724,7 +10628,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Value" "SMBJ5.0A"
 			(at 165.1 41.91 90)
@@ -10733,7 +10639,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 167.64 40.64 0)
@@ -10799,7 +10707,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "IRLML0030TRPBF"
 			(at 341.63 152.4 0)
@@ -10808,7 +10718,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 336.55 151.13 0)
@@ -10880,7 +10792,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10K"
 			(at 68.58 204.47 0)
@@ -10889,7 +10803,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 71.12 203.2 0)
@@ -10958,7 +10874,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Value" "CAN1TX"
 			(at 58.928 232.41 90)
@@ -10967,7 +10885,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 60.96 236.22 0)
@@ -11106,7 +11026,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10k"
 			(at 226.06 227.33 0)
@@ -11115,7 +11037,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 223.52 226.06 0)
@@ -11164,83 +11088,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 175.26 251.46 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0f69b266-7749-41b5-820f-7ba428727e76")
-		(property "Reference" "TP7"
-			(at 175.26 246.38 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "CAN1GND"
-			(at 175.26 248.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 175.26 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 175.26 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a96a1e86-34be-436b-af67-66e4d42cf432")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 60.96 193.04 0)
 		(unit 1)
@@ -11262,7 +11109,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 60.96 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11332,7 +11179,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10 uF / 10 V"
 			(at 280.67 48.26 0)
@@ -11341,7 +11190,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 278.13 46.99 0)
@@ -11407,7 +11258,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "100K"
 			(at 109.22 232.41 0)
@@ -11416,7 +11269,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 106.68 231.14 0)
@@ -11484,7 +11339,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "2.2 k"
 			(at 270.51 119.38 0)
@@ -11493,7 +11350,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 267.97 118.11 0)
@@ -11715,7 +11574,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 232.41 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11789,7 +11648,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 292.1 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11859,7 +11718,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10 uF / 10 V"
 			(at 234.95 147.32 0)
@@ -11868,7 +11729,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 232.41 146.05 0)
@@ -11934,7 +11797,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10 k"
 			(at 369.57 207.01 0)
@@ -11943,7 +11808,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 367.03 205.74 0)
@@ -12157,7 +12024,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "100 nF"
 			(at 191.77 41.91 0)
@@ -12166,7 +12035,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 189.23 40.64 0)
@@ -12216,7 +12087,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 132.08 124.46 0)
+		(at 130.81 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12226,7 +12097,7 @@
 		(dnp no)
 		(uuid "2cce6e0b-cc8b-4ebe-bd26-b1ca26e531ba")
 		(property "Reference" "#PWR0132"
-			(at 132.08 124.46 0)
+			(at 130.81 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12236,8 +12107,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
-			(at 132.08 120.65 0)
+		(property "Value" "+3V3"
+			(at 131.064 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12247,7 +12118,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 124.46 0)
+			(at 130.81 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12257,7 +12128,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 124.46 0)
+			(at 130.81 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12267,7 +12138,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 132.08 124.46 0)
+			(at 130.81 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12306,7 +12177,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10k"
 			(at 27.94 234.95 0)
@@ -12315,7 +12188,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 25.4 233.68 0)
@@ -12439,80 +12314,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 365.76 233.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "345c04b4-f25b-4280-81f7-d768bca72642")
-		(property "Reference" "#PWR0107"
-			(at 365.76 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 365.76 237.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 365.76 233.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 365.76 233.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 365.76 233.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bc950936-7801-453f-afab-437963b71635")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "#PWR0107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 71.12 238.76 0)
 		(unit 1)
 		(body_style 1)
@@ -12580,81 +12381,6 @@
 			(project "display"
 				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
 					(reference "#PWR0128")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 180.34 213.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3748423c-324e-4e5b-a06b-710603b14d37")
-		(property "Reference" "TP4"
-			(at 182.118 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				) (justify left))
-		)
-		(property "Value" "CAN1H"
-			(at 182.118 214.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				) (justify left))
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 185.42 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 180.34 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "734ef8bc-7d4a-4938-8d83-81fc0ebd6359")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -12830,7 +12556,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10n"
 			(at 48.26 204.47 0)
@@ -12839,7 +12567,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 50.8 203.2 0)
@@ -12891,7 +12621,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 113.03 0)
+		(at 137.16 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12901,7 +12631,7 @@
 		(dnp no)
 		(uuid "3f9ab65f-99de-45f7-8dae-64a5944546da")
 		(property "Reference" "#PWR0120"
-			(at 135.89 113.03 0)
+			(at 137.16 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12912,7 +12642,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 116.84 0)
+			(at 137.16 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12922,7 +12652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 113.03 0)
+			(at 137.16 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12932,7 +12662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 113.03 0)
+			(at 137.16 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12942,7 +12672,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 113.03 0)
+			(at 137.16 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12981,7 +12711,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10n"
 			(at 129.54 204.47 0)
@@ -12990,7 +12722,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127 203.2 0)
@@ -13062,7 +12796,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 379.73 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13136,7 +12870,7 @@
 				)
 			)
 		)
-		(property "Value" "DD_5V_FUSED"
+		(property "Value" "5V_FUSED"
 			(at 30.48 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13513,7 +13247,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Value" "4.7n"
 			(at 161.29 250.19 0)
@@ -13522,7 +13258,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 158.75 248.92 0)
@@ -13591,7 +13329,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "60R"
 			(at 172.72 227.33 0)
@@ -13600,7 +13340,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 175.26 226.06 0)
@@ -13668,7 +13410,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Value" "100 nF"
 			(at 289.56 53.34 0)
@@ -13677,7 +13421,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 292.1 52.07 0)
@@ -13743,7 +13489,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "2.2 k"
 			(at 234.95 119.38 0)
@@ -13752,7 +13500,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 232.41 118.11 0)
@@ -13969,7 +13719,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "200k"
 			(at 269.24 41.91 0)
@@ -13978,7 +13730,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 266.7 40.64 0)
@@ -14044,7 +13798,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "BOOT"
 			(at 339.09 229.87 0)
@@ -14053,7 +13809,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 335.28 228.6 0)
@@ -14339,7 +14097,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Value" "CAN1RX"
 			(at 61.468 242.57 90)
@@ -14348,7 +14108,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify right))
+				)
+				(justify right)
+			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 63.5 246.38 0)
@@ -14413,7 +14175,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10u"
 			(at 149.86 204.47 0)
@@ -14422,7 +14186,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 147.32 203.2 0)
@@ -14547,7 +14313,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:PESD5V0S1BL")
+		(lib_id "display:PESD5V0V1BA-Q")
 		(at 372.11 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -14567,7 +14333,7 @@
 				)
 			)
 		)
-		(property "Value" "PESD5V0S1BL"
+		(property "Value" "PESD5V0V1BA-Q"
 			(at 372.11 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14577,7 +14343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 372.11 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -14588,8 +14354,9 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0V1BA-Q.pdf"
 			(at 372.11 111.76 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14598,13 +14365,25 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "5 V bidirectional low-capacitance USB ESD protection diode, SOD323"
 			(at 372.11 111.76 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD5V0V1BA-QX"
+			(at 372.11 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -14618,78 +14397,6 @@
 			(project "display"
 				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 365.76 228.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6f8690a4-4017-5e2c-b331-ca633842487b")
-		(property "Reference" "TP3"
-			(at 369.57 227.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				) (justify left))
-		)
-		(property "Value" "GND"
-			(at 369.57 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				) (justify left))
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 365.76 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 365.76 228.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 365.76 228.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6dad78b-079b-5ff8-9782-500581d49087")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -14714,7 +14421,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "NX3008NBKS"
 			(at 177.8 237.49 0)
@@ -14723,7 +14432,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
 			(at 177.8 236.22 0)
@@ -14991,7 +14702,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 312.42 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15064,7 +14775,7 @@
 				)
 			)
 		)
-		(property "Value" "1 uH"
+		(property "Value" "1.2 uH"
 			(at 250.19 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15074,7 +14785,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-24xx"
+		(property "Footprint" "dashdisplay:L_Wuerth_WE-TPC-4828"
 			(at 250.19 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -15085,8 +14796,9 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/7440430012.pdf"
 			(at 250.19 34.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15095,13 +14807,25 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Wurth WE-TPC 4828 shielded power inductor, 1.2 uH, 4.8 x 4.8 x 2.8 mm"
 			(at 250.19 34.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "7440430012"
+			(at 250.19 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -15212,7 +14936,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "44.2k"
 			(at 269.24 55.88 0)
@@ -15221,7 +14947,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 266.7 54.61 0)
@@ -15361,7 +15089,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "100 nF"
 			(at 270.51 147.32 0)
@@ -15370,7 +15100,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 267.97 146.05 0)
@@ -15437,7 +15169,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10u"
 			(at 27.94 204.47 0)
@@ -15446,7 +15180,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 30.48 203.2 0)
@@ -15596,7 +15332,7 @@
 				)
 			)
 		)
-		(property "Value" "DD_5V_FUSED"
+		(property "Value" "5V_FUSED"
 			(at 185.42 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15670,7 +15406,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 156.21 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15895,7 +15631,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "RESET"
 			(at 308.61 229.87 0)
@@ -15904,7 +15642,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 304.8 228.6 0)
@@ -15971,7 +15711,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 267.97 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16041,7 +15781,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "60R"
 			(at 144.78 227.33 0)
@@ -16050,7 +15792,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 142.24 226.06 0)
@@ -16249,7 +15993,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:PESD5V0S1BL")
+		(lib_id "display:PESD5V0V1BA-Q")
 		(at 372.11 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -16269,7 +16013,7 @@
 				)
 			)
 		)
-		(property "Value" "PESD5V0S1BL"
+		(property "Value" "PESD5V0V1BA-Q"
 			(at 372.11 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16279,7 +16023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 372.11 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -16290,8 +16034,9 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0V1BA-Q.pdf"
 			(at 372.11 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16300,13 +16045,25 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "5 V bidirectional low-capacitance USB ESD protection diode, SOD323"
 			(at 372.11 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD5V0V1BA-QX"
+			(at 372.11 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
@@ -16344,7 +16101,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "NX3008NBKS"
 			(at 144.78 237.49 0)
@@ -16353,7 +16112,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
 			(at 144.78 236.22 0)
@@ -16916,7 +16677,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10u"
 			(at 119.38 204.47 0)
@@ -16925,7 +16688,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 116.84 203.2 0)
@@ -17071,7 +16836,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 232.41 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17399,7 +17164,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "1u"
 			(at 139.7 204.47 0)
@@ -17408,7 +17175,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 137.16 203.2 0)
@@ -17459,81 +17228,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 180.34 226.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d0e5cc3e-042f-407e-8b11-35b0d407d719")
-		(property "Reference" "TP5"
-			(at 182.118 224.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				) (justify left))
-		)
-		(property "Value" "CAN1L"
-			(at 182.118 227.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				) (justify left))
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 185.42 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 180.34 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5be049e-33eb-4952-8852-48104d6bf9b8")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "TP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 267.97 137.16 0)
 		(unit 1)
@@ -17555,7 +17249,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 267.97 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17889,7 +17583,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10 k"
 			(at 367.03 170.18 0)
@@ -17898,7 +17594,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 364.49 168.91 0)
@@ -17964,7 +17662,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10 k"
 			(at 314.96 207.01 0)
@@ -17973,7 +17673,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 312.42 205.74 0)
@@ -18039,7 +17741,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "100 k"
 			(at 304.8 166.37 0)
@@ -18048,7 +17752,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 302.26 165.1 0)
@@ -18114,7 +17820,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "100 k"
 			(at 204.47 37.592 0)
@@ -18123,7 +17831,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 201.93 38.1 0)
@@ -18543,7 +18253,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "1u"
 			(at 38.1 204.47 0)
@@ -18552,7 +18264,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 40.64 203.2 0)
@@ -18620,7 +18334,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "1 uF"
 			(at 340.36 207.01 0)
@@ -18629,7 +18345,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 337.82 205.74 0)
@@ -18696,7 +18414,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "100n"
 			(at 58.42 204.47 0)
@@ -18705,7 +18425,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 60.96 203.2 0)
@@ -18866,7 +18588,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_DD"
+		(property "Value" "+3V3"
 			(at 367.03 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18936,7 +18658,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "100n"
 			(at 109.22 204.47 0)
@@ -18945,7 +18669,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 106.68 203.2 0)
@@ -19013,7 +18739,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Value" "10 uF"
 			(at 176.53 41.91 0)
@@ -19022,7 +18750,9 @@
 			(effects
 				(font
 					(size 1.016 1.016)
-				) (justify left))
+				)
+				(justify left)
+			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 173.99 40.64 0)

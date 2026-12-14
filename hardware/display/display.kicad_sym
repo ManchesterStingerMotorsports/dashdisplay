@@ -174,13 +174,13 @@
   (pin passive line (at -17.78 -15.24 0) (length 5.08) (name "3V3" (effects (font (size 1 1)))) (number "14" (effects (font (size 0.85 0.85)))))
   (pin passive line (at -17.78 -17.78 0) (length 5.08) (name "3V3" (effects (font (size 1 1)))) (number "15" (effects (font (size 0.85 0.85)))))
   ))
-  (symbol "PESD5V0S1BL" (pin_names (offset 0.762) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (symbol "PESD5V0V1BA-Q" (pin_names (offset 0.762) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
   (property "Reference" "D" (at 0 0 0) (effects (font (size 1 1))))
-  (property "Value" "PESD5V0S1BL" (at 0 0 0) (effects (font (size 1 1))))
-  (property "Footprint" "Diode_SMD:D_SOD-882" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-  (property "Datasheet" "https://www.nexperia.com/product/PESD5V0S1BL" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-  (property "Description" "Low-capacitance bidirectional USB ESD diode" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-	(symbol "PESD5V0S1BL_0_1"
+  (property "Value" "PESD5V0V1BA-Q" (at 0 0 0) (effects (font (size 1 1))))
+  (property "Footprint" "Diode_SMD:D_SOD-323" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+  (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0V1BA-Q.pdf" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+  (property "Description" "5 V bidirectional low-capacitance USB ESD protection diode, SOD323" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+	(symbol "PESD5V0V1BA-Q_0_1"
 			(polyline
 				(pts
 					(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
@@ -218,7 +218,7 @@
 				)
 			)
 		)
-	(symbol "PESD5V0S1BL_1_1"
+	(symbol "PESD5V0V1BA-Q_1_1"
 			(pin passive line
 				(at -3.81 0 0)
 				(length 2.54)

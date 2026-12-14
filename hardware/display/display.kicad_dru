@@ -1,0 +1,18 @@
+(version 1)
+
+# The MP1605 SOT-563 lands have a 0.15 mm gap between EN (pad 5) and the two adjacent pads.
+(rule "U2 EN adjacent-pad clearance"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U2') && B.memberOfFootprint('U2') && ((A.Pad_Number == '5' && (B.Pad_Number == '4' || B.Pad_Number == '6')) || (B.Pad_Number == '5' && (A.Pad_Number == '4' || A.Pad_Number == '6')))")
+    (constraint clearance (min 0.15mm)))
+
+# Allow a 0.10 mm pad-to-track gap at the DSI escapes on 1 oz outer copper.
+# The pair gap and track-to-track clearances still come from the DSI net class.
+(rule "DSI pad fan-out"
+    (condition "A.Type == 'Track' && A.hasNetclass('MIPI DSI') && B.Type == 'Pad' && ((B.memberOfFootprint('U1') && (B.Pad_Number == '22' || B.Pad_Number == '23' || B.Pad_Number == '24' || B.Pad_Number == '25' || B.Pad_Number == '26' || B.Pad_Number == '27')) || (B.memberOfFootprint('J2') && (B.Pad_Number == '4' || B.Pad_Number == '5' || B.Pad_Number == '6' || B.Pad_Number == '7' || B.Pad_Number == '8' || B.Pad_Number == '9' || B.Pad_Number == '10')))")
+    (constraint clearance (min 0.10mm)))
+
+# U2's SOT-563 pads are on 0.50 mm pitch with a 0.15 mm copper gap.
+(rule "U2 pin 2 ground escape"
+    (layer "B.Cu")
+    (condition "A.NetName == 'GND' && (A.Type == 'Track' || (A.Type == 'Pad' && A.memberOfFootprint('U2') && A.Pad_Number == '2')) && B.Type == 'Pad' && B.memberOfFootprint('U2') && (B.Pad_Number == '1' || B.Pad_Number == '3')")
+    (constraint clearance (min 0.15mm)))
