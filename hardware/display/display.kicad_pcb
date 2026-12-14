@@ -1744,7 +1744,7 @@
 				)
 			)
 		)
-		(property "Value" "2N7002"
+		(property "Value" "IRLML0030TRPBF"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "a99370e4-80d5-4963-9b72-4830a18d2389")
@@ -1755,7 +1755,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlml0030-datasheet-en.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1766,7 +1766,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Infineon 30 V N-channel MOSFET, SOT-23"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
