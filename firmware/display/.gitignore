@@ -1,0 +1,2 @@
+# This CSV is firmware source. The repo ignores CSV exports from KiCad.
+!/partitions.csv
