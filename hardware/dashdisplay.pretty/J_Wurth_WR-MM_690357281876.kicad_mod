@@ -307,7 +307,7 @@
 		(uuid "7e7879f5-3ea2-480b-b0d6-70d9d8919daa")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357281876.step"
+	(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357281876_assembled.step"
 		(offset
 			(xyz 0 0 0)
 		)

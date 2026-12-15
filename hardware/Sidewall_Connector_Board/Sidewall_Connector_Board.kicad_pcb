@@ -763,7 +763,7 @@
 			(uuid "741194c8-54cf-4e21-901b-d27ccc78c01d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357282676.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357282676_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1531,7 +1531,7 @@
 			(uuid "3c061aa0-28ac-40e5-90f7-25172ac05b41")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367282676.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367282676_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2299,7 +2299,7 @@
 			(uuid "97a87c90-a624-495b-b8ea-e9f47d6d1f68")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367282676.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367282676_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2939,7 +2939,7 @@
 			(uuid "402b8d52-52fb-47f5-9b13-baa5358c7d99")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367281876.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367281876_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3470,7 +3470,7 @@
 			(uuid "815b0b11-fd1f-4f67-9547-50cccca556f5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357281876.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357281876_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4110,7 +4110,7 @@
 			(uuid "011fe830-9606-4fd9-976b-69406ef8ad6a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367281876.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690367281876_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4641,7 +4641,7 @@
 			(uuid "5639cf24-0873-4164-ad30-8f79e54fa2ae")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357281876.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357281876_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5264,7 +5264,7 @@
 			(uuid "f687004f-86d6-4057-9108-d496f8bc9b29")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357282676.step"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/J_Wurth_WR-MM_690357282676_assembled.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5770,7 +5770,7 @@
 			(uuid "cb21fdb2-4e0a-49c0-81b7-2d3efb97e614")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/eaton-8sta-series-3d-models-8sta-02-14.stp"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/8STA2-14-35PN_detailed.step"
 			(offset
 				(xyz 0 0 11.5)
 			)
@@ -6150,7 +6150,7 @@
 			(uuid "762d8ca1-ebd5-4aea-9498-72804a428dfb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/eaton-8sta-series-3d-models-8sta-02-12.stp"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/8STA2-12-35PN_detailed.step"
 			(offset
 				(xyz 0 0 11.5)
 			)
@@ -6656,7 +6656,7 @@
 			(uuid "1c9e669e-4e33-40fd-8f35-64cf59be501f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../dashdisplay.3dshapes/eaton-8sta-series-3d-models-8sta-02-14.stp"
+		(model "${KIPRJMOD}/../dashdisplay.3dshapes/8STA2-14-35PN_detailed.step"
 			(offset
 				(xyz 0 0 11.5)
 			)
