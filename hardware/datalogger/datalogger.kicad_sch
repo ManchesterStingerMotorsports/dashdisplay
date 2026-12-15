@@ -3753,6 +3753,10 @@
 		(uuid "7a51e30b-518c-43de-a3aa-288b9b5db87a")
 	)
 	(no_connect
+		(at 60.96 160.02)
+		(uuid "835f6722-0de2-458a-9e0e-40d3a22578a7")
+	)
+	(no_connect
 		(at 60.96 107.95)
 		(uuid "86a8dad5-6988-4cb3-aa07-498ca5f06e4c")
 	)
@@ -9006,5 +9010,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(no_connect (at 60.96 160.02) (uuid "835f6722-0de2-458a-9e0e-40d3a22578a7"))
 )

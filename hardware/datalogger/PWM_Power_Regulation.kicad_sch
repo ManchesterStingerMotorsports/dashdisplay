@@ -326,6 +326,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
@@ -1574,6 +1726,12 @@
 		(uuid "85bb16db-7ce6-4cfe-ab10-b65c6f210756")
 	)
 	(junction
+		(at 38.1 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e87cfd8-e365-4efa-9e2e-02222738bd1a")
+	)
+	(junction
 		(at 137.16 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1640,16 +1798,16 @@
 		(uuid "ce750b8c-5393-44f9-9be2-6bc9c84749df")
 	)
 	(junction
-		(at 38.1 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e75c8282-e5aa-435c-aa85-94df9422098b")
-	)
-	(junction
 		(at 208.28 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea67a09c-3980-475f-ba69-4138ae4dc613")
+	)
+	(junction
+		(at 40.64 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efbed88c-9042-49ee-8e37-29d81b2b8492")
 	)
 	(junction
 		(at 137.16 113.03)
@@ -1668,6 +1826,16 @@
 	(no_connect
 		(at 123.19 35.56)
 		(uuid "8376bfd0-7b4c-4c9f-aa0e-368cb6ec47fa")
+	)
+	(wire
+		(pts
+			(xy 38.1 26.67) (xy 38.1 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00c12dbf-eecf-417e-b47a-10d3aa0c6c43")
 	)
 	(wire
 		(pts
@@ -1721,7 +1889,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 59.69) (xy 38.1 50.8)
+			(xy 40.64 59.69) (xy 40.64 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1748,6 +1916,16 @@
 			(type default)
 		)
 		(uuid "1e07e5b9-fdf8-4142-979b-60c4a462f498")
+	)
+	(wire
+		(pts
+			(xy 38.1 36.83) (xy 38.1 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e84979e-0246-48c0-8d13-0ecec71dbdc3")
 	)
 	(wire
 		(pts
@@ -1991,6 +2169,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 26.67) (xy 26.67 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a1bebd2-4341-4d47-ba95-eda0b25bb220")
+	)
+	(wire
+		(pts
 			(xy 123.19 113.03) (xy 128.27 113.03)
 		)
 		(stroke
@@ -2011,23 +2199,13 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 30.48) (xy 52.07 30.48)
+			(xy 38.1 30.48) (xy 40.64 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5f8b4ea3-261f-4cc6-9a3f-eb1147637b59")
-	)
-	(wire
-		(pts
-			(xy 38.1 43.18) (xy 38.1 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6422d490-b790-4c10-a30f-e61c15da3af3")
 	)
 	(wire
 		(pts
@@ -2101,16 +2279,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 30.48) (xy 38.1 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cb70e37-48fc-4bfa-9c16-5fed527d05ce")
-	)
-	(wire
-		(pts
 			(xy 208.28 30.48) (xy 222.25 30.48)
 		)
 		(stroke
@@ -2161,6 +2329,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 36.83) (xy 38.1 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dcadc6e-e4f0-4b21-863f-091dcb163a8d")
+	)
+	(wire
+		(pts
 			(xy 222.25 40.64) (xy 222.25 50.8)
 		)
 		(stroke
@@ -2188,6 +2366,16 @@
 			(type default)
 		)
 		(uuid "94f11164-8010-455e-b750-af00dc1509d6")
+	)
+	(wire
+		(pts
+			(xy 22.86 26.67) (xy 22.86 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94f58186-69e1-4913-bdaf-5703a4784280")
 	)
 	(wire
 		(pts
@@ -2248,6 +2436,16 @@
 			(type default)
 		)
 		(uuid "b4ea3736-9a63-40a0-a894-4b72f25db35e")
+	)
+	(wire
+		(pts
+			(xy 40.64 30.48) (xy 40.64 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbe7765d-850c-49c9-a398-56c5a11c4b1a")
 	)
 	(wire
 		(pts
@@ -2321,6 +2519,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 30.48) (xy 52.07 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf448522-a85c-4db7-937d-1401df66f0eb")
+	)
+	(wire
+		(pts
 			(xy 77.47 50.8) (xy 77.47 59.69)
 		)
 		(stroke
@@ -2379,6 +2587,26 @@
 		)
 		(uuid "f48b629e-1be9-4482-8c41-e4b134f2a826")
 	)
+	(wire
+		(pts
+			(xy 22.86 36.83) (xy 26.67 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f93e8125-f851-4d54-a182-79c1fd4a0cd1")
+	)
+	(wire
+		(pts
+			(xy 34.29 26.67) (xy 38.1 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc997120-cebf-4d68-bea9-1d71736efe84")
+	)
 	(hierarchical_label "+5V"
 		(shape output)
 		(at 250.19 30.48 0)
@@ -2403,7 +2631,7 @@
 	)
 	(hierarchical_label "PDM_24V"
 		(shape input)
-		(at 27.94 30.48 180)
+		(at 22.86 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3178,6 +3406,173 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 30.48 36.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "348eabca-c35c-4ea2-ab6b-7aaf1057ff31")
+		(property "Reference" "F4"
+			(at 30.48 32.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "NANO2 453 (1.5A)"
+			(at 30.48 34.544 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
+			(at 30.48 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_451_453_datasheet.pdf.pdf"
+			(at 30.48 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "VCU flex branch fuse. Select rating from inrush, continuous load and cable protection."
+			(at 30.48 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "MFN" "Littelfuse Inc."
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "045301.5MR"
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "1.39"
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Littelfuse/045301.5MR?qs=rkYlxpo0zrFV%2FoxiAJYQ2w%3D%3D"
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "576-045301.5MR "
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.72"
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/littelfuse-inc/045301-5mr/552267"
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "F3342CT-ND"
+			(at 30.48 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "701cf3cd-5dec-4597-88e5-b19e757c465e")
+		)
+		(pin "2"
+			(uuid "227597c6-44d0-4d19-af41-19146f050d23")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/a2298f52-835d-4d08-ac2d-714674113549"
+					(reference "F4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 125.73 58.42 0)
 		(unit 1)
@@ -3837,6 +4232,173 @@
 			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/a2298f52-835d-4d08-ac2d-714674113549"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 30.48 26.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "765e2e61-6494-47b1-98fb-13b426576b9f")
+		(property "Reference" "F3"
+			(at 30.48 21.844 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "NANO2 453 (1.5A)"
+			(at 30.48 24.384 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
+			(at 30.48 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_451_453_datasheet.pdf.pdf"
+			(at 30.48 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "VCU flex branch fuse. Select rating from inrush, continuous load and cable protection."
+			(at 30.48 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "MFN" "Littelfuse Inc."
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "045301.5MR"
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "1.39"
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Littelfuse/045301.5MR?qs=rkYlxpo0zrFV%2FoxiAJYQ2w%3D%3D"
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "576-045301.5MR "
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.72"
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/littelfuse-inc/045301-5mr/552267"
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "F3342CT-ND"
+			(at 30.48 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f28cc9fa-57eb-47fa-afa7-56ec28d582df")
+		)
+		(pin "2"
+			(uuid "4846b8eb-dda9-4430-9e84-26f97cf19227")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/a2298f52-835d-4d08-ac2d-714674113549"
+					(reference "F3")
 					(unit 1)
 				)
 			)
@@ -5067,7 +5629,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 38.1 59.69 0)
+		(at 40.64 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5078,7 +5640,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc35f5de-f517-47aa-9bb0-bab3c55e7bf4")
 		(property "Reference" "#PWR0172"
-			(at 38.1 66.04 0)
+			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5089,7 +5651,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.1 64.77 0)
+			(at 40.64 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5099,7 +5661,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 59.69 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5110,7 +5672,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 59.69 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +5683,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 59.69 0)
+			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5394,7 +5956,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 38.1 46.99 270)
+		(at 40.64 46.99 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5404,7 +5966,7 @@
 		(dnp no)
 		(uuid "e4d3442f-6020-4bc8-a6c8-fca63a1c084d")
 		(property "Reference" "D28"
-			(at 23.622 47.244 90)
+			(at 26.162 47.244 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5415,7 +5977,7 @@
 			)
 		)
 		(property "Value" "PTZTFTE2533B"
-			(at 23.622 49.784 90)
+			(at 26.162 49.784 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5426,7 +5988,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 46.99 0)
+			(at 40.64 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5437,7 +5999,7 @@
 			)
 		)
 		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/diode/zener/ptztfte2533b-e.pdf"
-			(at 38.1 46.99 0)
+			(at 40.64 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5448,7 +6010,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 38.1 46.99 0)
+			(at 40.64 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5459,7 +6021,7 @@
 			)
 		)
 		(property "MFN" "Rohm Semiconductor"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5470,7 +6032,7 @@
 			)
 		)
 		(property "MFP" "PTZTFTE2533B"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5481,7 +6043,7 @@
 			)
 		)
 		(property "S1PC" "0.74"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5492,7 +6054,7 @@
 			)
 		)
 		(property "S1PL" "https://www.digikey.co.uk/en/products/detail/rohm-semiconductor/ptztfte2533b/16022551"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5503,7 +6065,7 @@
 			)
 		)
 		(property "S1PN" "846-PTZTFTE2533BCT-ND"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5514,7 +6076,7 @@
 			)
 		)
 		(property "S2PC" "0.71"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5525,7 +6087,7 @@
 			)
 		)
 		(property "S2PL" "https://www.mouser.co.uk/en/ProductDetail/ROHM-Semiconductor/PTZTFTE2533B?qs=4v%252BiZTmLVHFPuA34jBFZjg%3D%3D"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5536,7 +6098,7 @@
 			)
 		)
 		(property "S2PN" "755-PTZTFTE2533B"
-			(at 38.1 46.99 90)
+			(at 40.64 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

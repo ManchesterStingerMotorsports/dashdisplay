@@ -5486,16 +5486,6 @@
 	)
 	(wire
 		(pts
-			(xy 407.67 26.67) (xy 398.78 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79890a7f-3a40-466c-809d-da53209823fb")
-	)
-	(wire
-		(pts
 			(xy 345.44 247.65) (xy 374.65 247.65)
 		)
 		(stroke
@@ -6616,7 +6606,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 26.67) (xy 378.46 26.67)
+			(xy 384.81 26.67) (xy 378.46 26.67)
 		)
 		(stroke
 			(width 0)
@@ -14852,7 +14842,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 394.97 26.67 90)
+		(at 388.62 26.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14862,7 +14852,7 @@
 		(dnp no)
 		(uuid "4d541877-6cde-4d41-bca5-844a7442a3d5")
 		(property "Reference" "R64"
-			(at 394.97 20.32 90)
+			(at 388.62 20.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14872,7 +14862,7 @@
 			)
 		)
 		(property "Value" "56k"
-			(at 394.97 22.86 90)
+			(at 388.62 22.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14882,7 +14872,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 394.97 26.67 0)
+			(at 388.62 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14893,7 +14883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 394.97 26.67 0)
+			(at 388.62 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14904,7 +14894,7 @@
 			)
 		)
 		(property "Description" "Upper leg of input hysteresis threshold, 1%"
-			(at 394.97 26.67 0)
+			(at 388.62 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

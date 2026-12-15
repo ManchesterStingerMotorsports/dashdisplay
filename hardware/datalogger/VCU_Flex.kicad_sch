@@ -680,6 +680,18 @@
 		)
 		(uuid "70f50a0b-95a0-4a97-9c06-e1f569eef175")
 	)
+	(junction
+		(at 100.33 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82ea9cf8-389b-4c5d-a294-95bcc482ab60")
+	)
+	(junction
+		(at 83.82 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5d38c03-6937-44ce-9fea-7b01ba533ad6")
+	)
 	(no_connect
 		(at 119.38 87.63)
 		(uuid "32332b60-4a18-470c-b070-2c71a20ad390")
@@ -691,6 +703,26 @@
 	(no_connect
 		(at 119.38 49.53)
 		(uuid "bf26fcf4-994f-4501-9268-89d4e68ed4e4")
+	)
+	(wire
+		(pts
+			(xy 83.82 45.72) (xy 87.63 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19f359d5-dcc7-439e-98a0-98f8c58df08b")
+	)
+	(wire
+		(pts
+			(xy 95.25 36.83) (xy 100.33 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22c3dc3a-c61c-46b2-8ad0-6ff87523a025")
 	)
 	(wire
 		(pts
@@ -724,6 +756,46 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 40.64) (xy 111.76 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e43604c-a80d-43c6-acf7-b5b29238f5a7")
+	)
+	(wire
+		(pts
+			(xy 83.82 36.83) (xy 87.63 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f3d6e84-6340-43c9-868e-2882166a7b96")
+	)
+	(wire
+		(pts
+			(xy 83.82 40.64) (xy 63.5 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400f95c6-5306-482a-bf04-82e3d729df15")
+	)
+	(wire
+		(pts
+			(xy 83.82 36.83) (xy 83.82 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4606b9aa-6180-469d-8ada-a2c0f8c95f55")
+	)
+	(wire
+		(pts
 			(xy 43.18 66.04) (xy 60.96 66.04)
 		)
 		(stroke
@@ -731,6 +803,26 @@
 			(type default)
 		)
 		(uuid "5476423f-040d-47b8-b13f-3e60d374f198")
+	)
+	(wire
+		(pts
+			(xy 83.82 45.72) (xy 83.82 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60583c9b-6ffa-4b6f-96d3-e2580dc05ea0")
+	)
+	(wire
+		(pts
+			(xy 100.33 36.83) (xy 100.33 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d2b2d08-9f56-414f-a1f3-be3a3d928b80")
 	)
 	(wire
 		(pts
@@ -764,6 +856,26 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 45.72) (xy 100.33 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad2e2383-177b-4f74-9bc2-bba8abfd65a6")
+	)
+	(wire
+		(pts
+			(xy 95.25 45.72) (xy 100.33 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1137d63-a21a-40a3-8a8f-942fb85f6ae4")
+	)
+	(wire
+		(pts
 			(xy 113.03 69.85) (xy 86.36 69.85)
 		)
 		(stroke
@@ -771,16 +883,6 @@
 			(type default)
 		)
 		(uuid "b4e06a69-85af-4a3e-995d-65d6fc336758")
-	)
-	(wire
-		(pts
-			(xy 63.5 40.64) (xy 86.36 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8092f5f-079a-4195-a1c8-0d92c3a32c86")
 	)
 	(wire
 		(pts
@@ -854,16 +956,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 40.64) (xy 111.76 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef2b1dba-fd3a-4117-988c-989e3b0bf058")
-	)
-	(wire
-		(pts
 			(xy 113.03 59.69) (xy 101.6 59.69)
 		)
 		(stroke
@@ -893,7 +985,7 @@
 		(uuid "571ace0c-1810-46a4-bc1d-56514785b95d")
 	)
 	(label "VCU_24V_FUSED"
-		(at 111.76 40.64 0)
+		(at 110.49 40.64 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -1344,7 +1436,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 90.17 40.64 90)
+		(at 91.44 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1352,9 +1444,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "94f23d05-06b0-451a-8803-31b58195000a")
-		(property "Reference" "F1"
-			(at 90.17 34.29 90)
+		(uuid "849d7adb-f18c-456e-aa4f-67ccfb6278a4")
+		(property "Reference" "F2"
+			(at 91.44 40.894 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1363,8 +1455,8 @@
 				)
 			)
 		)
-		(property "Value" "NANO2 453 (rating TBD)"
-			(at 90.17 36.83 90)
+		(property "Value" "NANO2 453 (1A)"
+			(at 91.44 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1374,7 +1466,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
-			(at 90.17 40.64 0)
+			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1385,7 +1477,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_451_453_datasheet.pdf.pdf"
-			(at 90.17 40.64 0)
+			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1396,13 +1488,268 @@
 			)
 		)
 		(property "Description" "VCU flex branch fuse. Select rating from inrush, continuous load and cable protection."
-			(at 90.17 40.64 0)
+			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "MFN" "Littelfuse Inc."
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "0453001.MR"
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "1.39"
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Littelfuse/0453001.MR?qs=WtG364jHAdzeCI7i5DImog%3D%3D"
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "576-0453001.MR"
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.72"
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/littelfuse-inc/0453001-mr/552257"
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "F3137CT-ND"
+			(at 91.44 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "267ffa1d-9cab-45e2-a9e2-53ff75baf559")
+		)
+		(pin "2"
+			(uuid "e3aba005-37c0-4ffc-a5bd-f566cba93f79")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/ec19e99b-e40b-42ca-865b-5a6b760a363d"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 91.44 36.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94f23d05-06b0-451a-8803-31b58195000a")
+		(property "Reference" "F1"
+			(at 91.44 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "NANO2 453 (1A)"
+			(at 91.44 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453"
+			(at 91.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_451_453_datasheet.pdf.pdf"
+			(at 91.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "VCU flex branch fuse. Select rating from inrush, continuous load and cable protection."
+			(at 91.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "MFN" "Littelfuse Inc."
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "0453001.MR"
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "1.39"
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Littelfuse/0453001.MR?qs=WtG364jHAdzeCI7i5DImog%3D%3D"
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "576-0453001.MR"
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.72"
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/littelfuse-inc/0453001-mr/552257"
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "F3137CT-ND"
+			(at 91.44 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
