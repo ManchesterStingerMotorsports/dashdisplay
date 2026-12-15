@@ -5,7 +5,3 @@
 (rule "TPS22960 DCN VIN-to-ON pad clearance"
     (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U25') && B.memberOfFootprint('U25')) || (A.memberOfFootprint('U27') && B.memberOfFootprint('U27')) || (A.memberOfFootprint('U31') && B.memberOfFootprint('U31')) || (A.memberOfFootprint('U33') && B.memberOfFootprint('U33'))) && ((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1') || (A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3'))")
     (constraint clearance (min 0.20mm)))
-
-(rule "U23 TPS22960 DCN adjacent pad clearance"
-    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U23') && B.memberOfFootprint('U23') && ((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1') || (A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3') || (A.Pad_Number == '6' && B.Pad_Number == '7') || (A.Pad_Number == '7' && B.Pad_Number == '6') || (A.Pad_Number == '7' && B.Pad_Number == '8') || (A.Pad_Number == '8' && B.Pad_Number == '7'))")
-    (constraint clearance (min 0.20mm)))

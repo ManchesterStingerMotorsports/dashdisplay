@@ -4311,16 +4311,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 55.88) (xy 137.16 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38df7dea-f85d-4558-bb31-824ba47061e6")
-	)
-	(wire
-		(pts
 			(xy 81.28 73.66) (xy 92.71 73.66)
 		)
 		(stroke
@@ -4578,16 +4568,6 @@
 			(type default)
 		)
 		(uuid "6cf36a40-ac64-5d42-bd9f-939845f40cb6")
-	)
-	(wire
-		(pts
-			(xy 60.96 160.02) (xy 63.5 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e154c90-c80b-4563-b81e-5d4891110878")
 	)
 	(bus
 		(pts
@@ -5221,16 +5201,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 59.69) (xy 137.16 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d916b2c9-364c-4743-84b1-765078c3e38b")
-	)
-	(wire
-		(pts
 			(xy 48.26 80.01) (xy 45.72 80.01)
 		)
 		(stroke
@@ -5448,16 +5418,6 @@
 			(justify left bottom)
 		)
 		(uuid "05037b19-18ea-4c9e-a1f4-6d5b1349cff6")
-	)
-	(label "DD_VBUS_SENSE"
-		(at 63.5 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "05678d90-0793-40df-96ef-a107868a6f29")
 	)
 	(label "+5V"
 		(at 26.67 177.8 0)
@@ -6049,16 +6009,6 @@
 		)
 		(uuid "b137e904-b65e-498b-85f0-a94ea8bbfc05")
 	)
-	(label "DD_VBUS_SENSE"
-		(at 118.11 55.88 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b96ed85e-80ca-4af9-8136-d078c40d649e")
-	)
 	(label "AIN2_RAW"
 		(at 63.5 50.8 0)
 		(effects
@@ -6268,16 +6218,6 @@
 			(justify left bottom)
 		)
 		(uuid "f4f8b463-f6c9-49e0-8924-8951b22689b2")
-	)
-	(label "+5V"
-		(at 118.11 59.69 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f7f42d1e-61c7-45a1-bb5a-70d93162c3ba")
 	)
 	(label "DIN4_RAW"
 		(at 67.31 116.84 0)
@@ -8421,26 +8361,6 @@
 				(justify left)
 			)
 		)
-		(pin "DD_VBUS_SENSE" output
-			(at 137.16 55.88 180)
-			(uuid "6969f99f-4f60-4ce1-bb6d-f0bcd7d259c3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "+5V" input
-			(at 137.16 59.69 180)
-			(uuid "b834febe-7417-4eb6-be0e-0ce37bfbb4f2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(instances
 			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
@@ -9086,4 +9006,5 @@
 		)
 	)
 	(embedded_fonts no)
+	(no_connect (at 60.96 160.02) (uuid "835f6722-0de2-458a-9e0e-40d3a22578a7"))
 )

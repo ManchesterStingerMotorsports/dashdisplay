@@ -1828,321 +1828,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:IRLML0030"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "IRLML0030"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.infineon.com/dgdl/irlml0030pbf.pdf?fileId=5546d462533600a401535664773825df"
-				(at 5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "5.3A Id, 30V Vds, 27mOhm Rds, N-Channel HEXFET Power MOSFET, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "N-Channel HEXFET MOSFET Logic-Level"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "IRLML0030_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381) (xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "IRLML0030_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:Q_Dual_NMOS_S1G1D2S2G2D1"
 			(pin_names
 				(offset 0)
@@ -6802,7 +6487,7 @@
 	)
 	(rectangle
 		(start 299.72 96.52)
-		(end 407.67 182.88)
+		(end 407.67 135.89)
 		(stroke
 			(width 0.254)
 			(type default)
@@ -7011,17 +6696,6 @@
 		)
 		(uuid "7259e74b-706f-5769-8686-345a049e1082")
 	)
-	(text "5 V host VBUS sense is active-low at GPIO22."
-		(exclude_from_sim no)
-		(at 303.53 135.89 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "806161d3-3c5a-5359-8205-5a0d33f33634")
-	)
 	(text "ESP32-P4 Core module"
 		(exclude_from_sim no)
 		(at 17.78 17.78 0)
@@ -7046,7 +6720,7 @@
 		)
 		(uuid "8c3e0db1-2628-5b93-8e5b-1c5d808c1598")
 	)
-	(text "CM5 USB and VBUS sensing"
+	(text "CM5 USB programming"
 		(exclude_from_sim no)
 		(at 303.53 101.6 0)
 		(effects
@@ -7854,16 +7528,6 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 161.29) (xy 302.26 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22d0f259-1b69-5186-8562-610ba39a02c3")
-	)
-	(wire
-		(pts
 			(xy 146.05 34.29) (xy 151.13 34.29)
 		)
 		(stroke
@@ -8061,16 +7725,6 @@
 			(type default)
 		)
 		(uuid "34abbd85-aa05-4266-9359-8fb23e6f07b8")
-	)
-	(wire
-		(pts
-			(xy 54.61 73.66) (xy 36.83 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36a563ec-9683-5dbb-8727-7b15668217a6")
 	)
 	(wire
 		(pts
@@ -8364,16 +8018,6 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 172.72) (xy 364.49 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "553c38f9-4d32-5514-b01a-e85073d17b61")
-	)
-	(wire
-		(pts
 			(xy 106.68 236.22) (xy 106.68 238.76)
 		)
 		(stroke
@@ -8614,16 +8258,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 156.21) (xy 360.68 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f4b3b25-1e3c-5c7a-b917-8b414d3b7750")
-	)
-	(wire
-		(pts
 			(xy 367.03 209.55) (xy 367.03 217.17)
 		)
 		(stroke
@@ -8744,16 +8378,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 146.05) (xy 363.22 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e28b3d1-2ae1-51a5-9433-892c118b3108")
-	)
-	(wire
-		(pts
 			(xy 54.61 124.46) (xy 36.83 124.46)
 		)
 		(stroke
@@ -8811,16 +8435,6 @@
 			(type default)
 		)
 		(uuid "832e7f48-a214-410a-8600-95158091a4df")
-	)
-	(wire
-		(pts
-			(xy 364.49 157.48) (xy 379.73 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8342957a-df75-4cd4-8150-4116032d2c54")
 	)
 	(wire
 		(pts
@@ -9184,16 +8798,6 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 165.1) (xy 364.49 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0148d17-2b5b-5a2d-9714-0a89293e85f2")
-	)
-	(wire
-		(pts
 			(xy 142.24 223.52) (xy 142.24 218.44)
 		)
 		(stroke
@@ -9271,16 +8875,6 @@
 			(type default)
 		)
 		(uuid "b614d514-953e-408d-9530-6a99168b92ae")
-	)
-	(wire
-		(pts
-			(xy 302.26 168.91) (xy 302.26 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8cc736d-142d-553e-b52f-c58af611bf35")
 	)
 	(wire
 		(pts
@@ -9544,16 +9138,6 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 38.1) (xy 358.14 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e267362d-d7bd-fed6-3216-6a6e1c7923b3")
-	)
-	(wire
-		(pts
 			(xy 161.29 34.29) (xy 167.64 34.29)
 		)
 		(stroke
@@ -9764,16 +9348,6 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 151.13) (xy 309.88 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f70229b5-06a4-51fe-a772-ecc6baad43fa")
-	)
-	(wire
-		(pts
 			(xy 232.41 121.92) (xy 232.41 129.54)
 		)
 		(stroke
@@ -9901,16 +9475,6 @@
 			(type default)
 		)
 		(uuid "ffa31a34-7a1b-47e1-882d-1e43a238a778")
-	)
-	(label "USB_VBUS_N"
-		(at 36.83 73.66 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "08f664bb-1e2b-54f8-81a9-9c1f9029b65c")
 	)
 	(label "USB_FS_P"
 		(at 311.15 111.76 0)
@@ -10052,16 +9616,6 @@
 		)
 		(uuid "46defa6b-e452-5188-804c-b408e2cb0350")
 	)
-	(label "USB_VBUS_N"
-		(at 364.49 180.34 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "47b08987-bfc6-5ab3-9dba-0712ba5efc27")
-	)
 	(label "CAN_TERM_EN"
 		(at 36.83 76.2 0)
 		(effects
@@ -10081,16 +9635,6 @@
 			(justify left bottom)
 		)
 		(uuid "56375945-f66c-52d4-b042-42c0e9679f0e")
-	)
-	(label "VBUS_SENSE"
-		(at 337.82 38.1 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "57645a7f-f8b9-91f6-9c5d-58e7ed2da04a")
 	)
 	(label "DSI_I2C_SCL"
 		(at 36.83 53.34 0)
@@ -10392,26 +9936,6 @@
 		)
 		(uuid "bbdba6e1-94c5-5b2c-a466-5149daaaed39")
 	)
-	(label "USB_VBUS_N"
-		(at 363.22 146.05 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "bff4d3f3-7a97-5f06-b228-d2b37a0e7bd8")
-	)
-	(label "VBUS_SENSE"
-		(at 302.26 153.67 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "c7230494-7eb1-5b19-a321-e99509b4aa08")
-	)
 	(label "PROG_D-"
 		(at 344.17 123.19 180)
 		(effects
@@ -10431,16 +9955,6 @@
 			(justify left bottom)
 		)
 		(uuid "cc4fd452-a862-55c3-a147-8a044a75e983")
-	)
-	(label "VBUS_SENSE"
-		(at 309.88 151.13 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "ce444cfc-449c-51e1-8306-4ce1eacae5fc")
 	)
 	(label "BUCK_FB"
 		(at 246.38 44.45 0)
@@ -10684,90 +10198,6 @@
 			(project "display"
 				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
 					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:IRLML0030")
-		(at 336.55 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "07c8ad28-b538-548c-b82f-714cc23262ac")
-		(property "Reference" "Q1"
-			(at 341.63 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IRLML0030TRPBF"
-			(at 341.63 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 336.55 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlml0030-datasheet-en.pdf"
-			(at 336.55 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Infineon 30 V N-channel MOSFET, SOT-23"
-			(at 336.55 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d454fe41-1e7b-59cc-ad51-1eca24aacd67")
-		)
-		(pin "3"
-			(uuid "f5a06c52-7e0f-553d-a552-772639bed205")
-		)
-		(pin "2"
-			(uuid "cea21ef8-5de7-5289-ae5a-16877bef6e7d")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -11860,80 +11290,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 360.68 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26b28d34-ab6a-4a43-ab79-a6b9fd055e29")
-		(property "Reference" "#PWR0113"
-			(at 360.68 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 360.68 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 360.68 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 360.68 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e3bfa616-54a7-4b09-b9c0-db48e6a212a5")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "#PWR0113")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 288.29 215.9 0)
 		(unit 1)
 		(body_style 1)
@@ -12775,80 +12131,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 379.73 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "41d6f0fa-aa72-4ffe-a75d-716b40907ddb")
-		(property "Reference" "#PWR0112"
-			(at 379.73 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 379.73 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 379.73 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 379.73 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 379.73 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05c8e630-f048-49c9-8d72-eb41c97b23b1")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "#PWR0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 30.48 193.04 0)
 		(unit 1)
@@ -12917,80 +12199,6 @@
 			(project "display"
 				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
 					(reference "#PWR0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 302.26 176.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4fa5d531-143d-48e1-9e68-20d42d0edd2f")
-		(property "Reference" "#PWR0122"
-			(at 302.26 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 302.26 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 302.26 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 302.26 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 302.26 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7570ce6b-38d3-4ed8-9fcf-f1a2385c9caf")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -17567,85 +16775,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 364.49 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dbe49051-4614-5fa7-a8be-440cc34a1234")
-		(property "Reference" "R9"
-			(at 367.03 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10 k"
-			(at 367.03 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 364.49 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 364.49 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 364.49 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f87428ec-7881-5b95-ab08-df5fc5a63a7c")
-		)
-		(pin "2"
-			(uuid "0d1f2f74-2d61-50da-8e94-93758e1911dd")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 312.42 205.74 0)
 		(unit 1)
 		(body_style 1)
@@ -17718,85 +16847,6 @@
 			(project "display"
 				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 302.26 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e39cf823-e15a-5f81-b247-779d1c02f44f")
-		(property "Reference" "R8"
-			(at 304.8 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 k"
-			(at 304.8 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 302.26 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 302.26 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 302.26 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bdaa6138-a20e-5f07-b4ac-02200b314177")
-		)
-		(pin "2"
-			(uuid "cfbb03eb-14f5-53ab-96eb-eed39534c1a9")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -18806,4 +17856,6 @@
 		)
 	)
 	(embedded_fonts no)
+	(no_connect (at 54.61 73.66) (uuid "528aee4a-27f0-40ba-bb85-7253c3131a05"))
+	(no_connect (at 358.14 38.1) (uuid "736b81cb-ac29-487b-a96d-81cfa68b065a"))
 )
