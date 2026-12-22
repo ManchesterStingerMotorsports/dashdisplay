@@ -206,7 +206,14 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -517,6 +524,158 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Analogue inputs",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "CAN",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "CAN ground",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.75,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Display power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.75,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.28,
+        "diff_pair_via_gap": 0.28,
+        "diff_pair_width": 0.28,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Ethernet",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.28,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 1.0,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PDM power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.5,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Sensor power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.34,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.34,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -524,7 +683,108 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "PDM power",
+        "pattern": "/PDM_24V"
+      },
+      {
+        "netclass": "PDM power",
+        "pattern": "/PDM_GND"
+      },
+      {
+        "netclass": "Display power",
+        "pattern": "/DD_5V"
+      },
+      {
+        "netclass": "Display power",
+        "pattern": "/DD_GND"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/SENS_5V_*"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/SENS_GND*"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/WSP_*_PWR"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/WSP_*_GND"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/APPS_*_PWR"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/APPS_*_GND"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/BPS_PWR"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/BPS_GND"
+      },
+      {
+        "netclass": "CAN ground",
+        "pattern": "/CAN*_GND"
+      },
+      {
+        "netclass": "CAN ground",
+        "pattern": "/DD_CANGND"
+      },
+      {
+        "netclass": "Sensor power",
+        "pattern": "/R2D_LED_*"
+      },
+      {
+        "netclass": "Ethernet",
+        "pattern": "/ETH_LINE*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/DD_PROG_D+"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/DD_PROG_D-"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "/CAN*_H"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "/CAN*_L"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "/DD_CANH"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "/DD_CANL"
+      },
+      {
+        "netclass": "Analogue inputs",
+        "pattern": "/AIN*_RAW"
+      },
+      {
+        "netclass": "Analogue inputs",
+        "pattern": "/APPS_*_SIG"
+      },
+      {
+        "netclass": "Analogue inputs",
+        "pattern": "/BPS_SIG"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

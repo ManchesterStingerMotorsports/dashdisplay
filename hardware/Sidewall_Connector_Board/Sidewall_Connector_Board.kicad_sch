@@ -5672,6 +5672,10 @@
 		(uuid "98beaff9-1749-4df8-b1e1-6b621d6bf405")
 	)
 	(no_connect
+		(at 134.62 45.72)
+		(uuid "7f0db30c-084a-4408-9c14-8df00005333a")
+	)
+	(no_connect
 		(at 134.62 43.18)
 		(uuid "b98ccbdf-7b72-4c5c-ac74-fb460c1c43be")
 	)
@@ -7695,16 +7699,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 45.72) (xy 137.16 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5b239c2-3cce-4a3a-b005-b411a6c52d06")
-	)
-	(wire
-		(pts
 			(xy 242.57 101.6) (xy 246.38 101.6)
 		)
 		(stroke
@@ -8403,16 +8397,6 @@
 		)
 		(uuid "0901995f-dcf3-43a9-804d-e0c78c5b23d3")
 	)
-	(label "ETH_SHIELD"
-		(at 137.16 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "096f3420-016d-4a5f-9bde-5aca0dec2ee0")
-	)
 	(label "BPS_GND"
 		(at 242.57 116.84 180)
 		(effects
@@ -8583,7 +8567,7 @@
 		)
 		(uuid "16914c4d-0a00-46f3-899e-002306b5bbe5")
 	)
-	(label "CAN0_H"
+	(label "SENS_GND2"
 		(at 242.57 104.14 180)
 		(effects
 			(font
@@ -9193,7 +9177,7 @@
 		)
 		(uuid "4cb89504-62c2-4bca-8bb8-d0e544d01742")
 	)
-	(label "DD_VBUS_SENSE"
+	(label "CN2_SPARE8"
 		(at 54.61 162.56 0)
 		(effects
 			(font
@@ -9203,7 +9187,7 @@
 		)
 		(uuid "4d3c29f5-443a-486c-8ad0-a9475e84f359")
 	)
-	(label "CAN0_L"
+	(label "SENS_5V_1B"
 		(at 242.57 106.68 180)
 		(effects
 			(font
@@ -9533,7 +9517,7 @@
 		)
 		(uuid "6d66d136-6c37-4af6-afb1-390e5b60e91a")
 	)
-	(label "SENS_GND2"
+	(label "AIN4_RAW"
 		(at 243.84 60.96 180)
 		(effects
 			(font
@@ -9673,7 +9657,7 @@
 		)
 		(uuid "7869c963-23de-4187-9a19-86a4a53a6314")
 	)
-	(label "SENS_5V_2B"
+	(label "SENS_GND5"
 		(at 243.84 66.04 180)
 		(effects
 			(font
@@ -10073,7 +10057,7 @@
 		)
 		(uuid "b1470e9d-3396-4b47-b245-9d9019711c94")
 	)
-	(label "DD_VBUS_SENSE"
+	(label "CN2_SPARE8"
 		(at 137.16 162.56 0)
 		(effects
 			(font
@@ -10173,7 +10157,7 @@
 		)
 		(uuid "b847289b-1aaf-439b-8971-eb24cd1fb2b1")
 	)
-	(label "AIN4_RAW"
+	(label "CAN0_L"
 		(at 243.84 78.74 180)
 		(effects
 			(font
@@ -10213,7 +10197,7 @@
 		)
 		(uuid "bb1ab51a-9105-45d3-9d5d-dcf17a1910ae")
 	)
-	(label "DD_VBUS_SENSE"
+	(label "CN2_SPARE8"
 		(at 242.57 134.62 180)
 		(effects
 			(font
@@ -10513,7 +10497,7 @@
 		)
 		(uuid "d89afc97-9fbc-4e20-8afb-1a63781d7d54")
 	)
-	(label "SENS_GND5"
+	(label "CAN0_GND"
 		(at 243.84 73.66 180)
 		(effects
 			(font
@@ -10673,7 +10657,7 @@
 		)
 		(uuid "e7a52bba-821d-4b48-8d77-1239ea11be66")
 	)
-	(label "SENS_GND3"
+	(label "CAN0_H"
 		(at 243.84 76.2 180)
 		(effects
 			(font
@@ -10843,7 +10827,7 @@
 		)
 		(uuid "f9a42c01-d519-4a55-b508-290524a09e69")
 	)
-	(label "CAN0_GND"
+	(label "SENS_5V_2B"
 		(at 242.57 109.22 180)
 		(effects
 			(font
@@ -10863,7 +10847,7 @@
 		)
 		(uuid "fc0fcd63-2102-4c11-b1ef-52ee706c7659")
 	)
-	(label "SENS_5V_1B"
+	(label "SENS_GND3"
 		(at 243.84 63.5 180)
 		(effects
 			(font
