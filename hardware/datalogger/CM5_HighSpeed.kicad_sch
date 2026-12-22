@@ -1932,7 +1932,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:749020010A"
+		(symbol "datalogger:749020310"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1952,7 +1952,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Value" "749020010A"
+			(property "Value" "749020310"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1963,7 +1963,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Footprint" "dashdisplay:749020010A"
+			(property "Footprint" "dashdisplay:749020310"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1975,7 +1975,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/749020010A.pdf"
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/749020310.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1999,7 +1999,7 @@
 					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://www.we-online.com/components/products/datasheet/749020010A.pdf"
+			(property "DATASHEET_URL" "https://www.we-online.com/components/products/datasheet/749020310.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2023,7 +2023,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MPN" "749020010A"
+			(property "MPN" "749020310"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2035,7 +2035,7 @@
 					(justify bottom)
 				)
 			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/749020010A/W%25C3%25BCrth+Elektronik+Midcom/view-part/"
+			(property "SOURCE_URL" "https://www.we-online.com/components/products/datasheet/749020310.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2047,7 +2047,7 @@
 					(justify bottom)
 				)
 			)
-			(symbol "749020010A_0_0"
+			(symbol "749020310_0_0"
 				(rectangle
 					(start -10.16 -19.05)
 					(end 10.16 16.51)
@@ -13723,7 +13723,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:749020010A")
+		(lib_id "datalogger:749020310")
 		(at 267.97 162.56 0)
 		(unit 1)
 		(body_style 1)
@@ -13744,7 +13744,7 @@
 				)
 			)
 		)
-		(property "Value" "749020010A"
+		(property "Value" "749020310"
 			(at 267.97 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13754,7 +13754,7 @@
 				)
 			)
 		)
-		(property "Footprint" "dashdisplay:749020010A"
+		(property "Footprint" "dashdisplay:749020310"
 			(at 265.43 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13766,7 +13766,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/749020010A.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/749020310.pdf"
 			(at 265.43 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13790,7 +13790,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://www.we-online.com/components/products/datasheet/749020010A.pdf"
+		(property "DATASHEET_URL" "https://www.we-online.com/components/products/datasheet/749020310.pdf"
 			(at 265.43 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13814,7 +13814,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "749020010A"
+		(property "MPN" "749020310"
 			(at 265.43 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13826,7 +13826,7 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/749020010A/W%25C3%25BCrth+Elektronik+Midcom/view-part/"
+		(property "SOURCE_URL" "https://www.we-online.com/components/products/datasheet/749020310.pdf"
 			(at 265.43 162.56 0)
 			(hide yes)
 			(show_name no)

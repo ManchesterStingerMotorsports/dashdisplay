@@ -11610,7 +11610,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "dashdisplay:Samtec_TLW-102-06-T-S"
 			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11621,7 +11621,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.samtec.com/products/tlw-102-06-t-s"
 			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11632,7 +11632,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes., script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Low profile nRPIBOOT service header, 2.54 mm pitch, 2.67 mm mating post"
 			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11643,6 +11643,7 @@
 				)
 			)
 		)
+		(property "MPN" "TLW-102-06-T-S" (at 45.72 180.34 0)(hide yes)(effects(font(size 1.016 1.016))))
 		(pin "1"
 			(uuid "f0da5ffa-6b97-45a6-82a5-fbb0eb18a0e6")
 		)
