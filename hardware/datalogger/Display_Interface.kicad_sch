@@ -3687,28 +3687,6 @@
 		)
 		(uuid "0cdecac9-836b-4ac3-9b1c-4a35fa0c88f8")
 	)
-	(text "Latches off on thermal shutdown."
-		(exclude_from_sim no)
-		(at 23 97.79 0)
-		(effects
-			(font
-				(size 1.15 1.15)
-			)
-			(justify left)
-		)
-		(uuid "39d40166-bce5-4d45-9e17-2b10053e504b")
-	)
-	(text "1.24 A typical current limit. 5.7 V nominal clamp."
-		(exclude_from_sim no)
-		(at 23 92.71 0)
-		(effects
-			(font
-				(size 1.15 1.15)
-			)
-			(justify left)
-		)
-		(uuid "52217d08-306f-416d-ae6c-7a2525781051")
-	)
 	(text "Display eFuse"
 		(exclude_from_sim no)
 		(at 23 24.13 0)

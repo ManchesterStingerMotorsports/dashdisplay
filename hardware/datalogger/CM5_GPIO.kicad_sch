@@ -11643,7 +11643,17 @@
 				)
 			)
 		)
-		(property "MPN" "TLW-102-06-T-S" (at 45.72 180.34 0)(hide yes)(effects(font(size 1.016 1.016))))
+		(property "MPN" "TLW-102-06-T-S"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f0da5ffa-6b97-45a6-82a5-fbb0eb18a0e6")
 		)

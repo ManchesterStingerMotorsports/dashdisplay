@@ -4986,6 +4986,16 @@
 	)
 	(wire
 		(pts
+			(xy 445.77 231.14) (xy 466.09 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ef85d8d-b682-4ab7-9286-94b59b1ef057")
+	)
+	(wire
+		(pts
 			(xy 407.67 148.59) (xy 416.56 148.59)
 		)
 		(stroke
@@ -7416,6 +7426,16 @@
 	)
 	(wire
 		(pts
+			(xy 392.43 26.67) (xy 407.67 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef57f507-51c4-4aec-8717-121d0e9ca162")
+	)
+	(wire
+		(pts
 			(xy 144.78 87.63) (xy 135.89 87.63)
 		)
 		(stroke
@@ -8524,6 +8544,16 @@
 		)
 		(uuid "8e7eb01f-925d-4a45-ad82-b3c4ad666dbf")
 	)
+	(label "+5V"
+		(at 466.09 231.14 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ecad7e4-d5ac-4ec1-ac30-ce80191b8487")
+	)
 	(label "AIN3_RAW"
 		(at 193.04 181.61 0)
 		(effects
@@ -9253,6 +9283,17 @@
 			(justify right bottom)
 		)
 		(uuid "fdacb3ff-215d-4346-a9b4-46673382d27d")
+	)
+	(hierarchical_label "+5V"
+		(shape input)
+		(at 445.77 231.14 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "0b2a33a4-ddae-48a6-b853-712456fedc39")
 	)
 	(hierarchical_label "+3.3v"
 		(shape input)
@@ -29729,8 +29770,4 @@
 			)
 		)
 	)
-	(wire (pts (xy 392.43 26.67) (xy 407.67 26.67)) (stroke (width 0) (type default)) (uuid "ef57f507-51c4-4aec-8717-121d0e9ca162"))
-	(wire (pts (xy 445.77 231.14) (xy 466.09 231.14)) (stroke (width 0) (type default)) (uuid "4ef85d8d-b682-4ab7-9286-94b59b1ef057"))
-	(hierarchical_label "+5V" (shape input) (at 445.77 231.14 180) (effects (font (size 1.05 1.05)) (justify right)) (uuid "0b2a33a4-ddae-48a6-b853-712456fedc39"))
-	(label "+5V"  (at 466.09 231.14 180) (effects (font (size 1.05 1.05)) (justify right bottom)) (uuid "8ecad7e4-d5ac-4ec1-ac30-ce80191b8487"))
 )
