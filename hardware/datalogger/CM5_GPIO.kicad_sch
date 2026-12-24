@@ -5855,16 +5855,20 @@
 		(uuid "180eff81-bc6e-40c4-9389-73ad7a3732a5")
 	)
 	(no_connect
+		(at 80.01 123.19)
+		(uuid "18f38577-3b0f-4856-862e-53acea5e1d21")
+	)
+	(no_connect
+		(at 80.01 125.73)
+		(uuid "253a53b6-026a-4440-a49b-7c74027afb1f")
+	)
+	(no_connect
 		(at 80.01 41.91)
 		(uuid "2e7544e9-b097-451b-9a21-0e071eb34bcb")
 	)
 	(no_connect
 		(at 80.01 110.49)
 		(uuid "3561e74a-3b9b-4754-9c3b-0a6e0ad07bbe")
-	)
-	(no_connect
-		(at 140.97 59.69)
-		(uuid "38e8ebee-24a9-4e6b-a271-175a570040dc")
 	)
 	(no_connect
 		(at 140.97 115.57)
@@ -7104,16 +7108,6 @@
 		)
 		(uuid "914f23a0-6738-40b2-9019-e39db54ce954")
 	)
-	(wire
-		(pts
-			(xy 66.04 125.73) (xy 80.01 125.73)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "922bae2e-bcad-4760-a906-21dea416b5dc")
-	)
 	(bus
 		(pts
 			(xy 27.94 93.98) (xy 27.94 96.52)
@@ -7336,16 +7330,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 123.19) (xy 80.01 123.19)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "c10b2aa5-469e-4378-b2ef-2b9b8ace50be")
-	)
-	(wire
-		(pts
 			(xy 78.74 39.37) (xy 78.74 49.53)
 		)
 		(stroke
@@ -7373,6 +7357,16 @@
 			(type solid)
 		)
 		(uuid "c15f1642-2bad-485f-ac22-f9329a013e94")
+	)
+	(wire
+		(pts
+			(xy 140.97 59.69) (xy 148.59 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c21d9c0b-edf7-4ba3-8fe7-7942eb675a0c")
 	)
 	(bus
 		(pts
@@ -8696,17 +8690,6 @@
 		)
 		(uuid "1481dd0a-1a07-4001-950f-30f8553015c2")
 	)
-	(hierarchical_label "SDA0"
-		(shape output)
-		(at 66.04 125.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "188ae16b-4163-436c-8af9-1112c99f2627")
-	)
 	(hierarchical_label "CC2"
 		(shape output)
 		(at 66.04 143.51 180)
@@ -8739,17 +8722,6 @@
 			(justify right)
 		)
 		(uuid "2ca681a3-76e1-400e-9bd4-6097f1f0db55")
-	)
-	(hierarchical_label "SCL0"
-		(shape output)
-		(at 66.04 123.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4c3becc9-79e1-4d4a-a3fd-a6e8750302a2")
 	)
 	(hierarchical_label "{SPI1}"
 		(shape bidirectional)
@@ -8816,6 +8788,17 @@
 			(justify left)
 		)
 		(uuid "b1074f14-d9b1-488c-9ce1-52a2bed8b998")
+	)
+	(hierarchical_label "STATUS_LED_DATA"
+		(shape output)
+		(at 148.59 59.69 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "b2a482f3-b918-4630-a427-5a4eebdf80e5")
 	)
 	(hierarchical_label "{DIGITAL_GPIO}"
 		(shape input)

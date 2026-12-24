@@ -1265,6 +1265,17 @@
 		)
 		(uuid "70f50a0b-95a0-4a97-9c06-e1f569eef175")
 	)
+	(text "Face-to-face Type 1 FFC: J13 pin 1 mates VCU J5 pin 12."
+		(exclude_from_sim no)
+		(at 27.94 58.42 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "90c30aaa-40f6-41a0-8dca-954eadc5aeca")
+	)
 	(text "VCU fuse"
 		(exclude_from_sim no)
 		(at 167.64 55.88 0)
@@ -1310,10 +1321,6 @@
 	(no_connect
 		(at 119.38 104.14)
 		(uuid "32332b60-4a18-470c-b070-2c71a20ad390")
-	)
-	(no_connect
-		(at 113.03 99.06)
-		(uuid "56c15fa7-36eb-4acb-9711-4383a244d8ad")
 	)
 	(no_connect
 		(at 233.68 76.2)
@@ -1529,6 +1536,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 97.79) (xy 60.96 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c9474cc-2d5d-4cf7-aeed-49e911c390fa")
+	)
+	(wire
+		(pts
 			(xy 217.17 95.25) (xy 233.68 95.25)
 		)
 		(stroke
@@ -1606,6 +1623,16 @@
 			(type default)
 		)
 		(uuid "c7abd877-888c-478b-90a3-7c9b2f53e4a1")
+	)
+	(wire
+		(pts
+			(xy 113.03 99.06) (xy 86.36 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7ca3fc6-ab2b-443d-a07f-8dee7f70f229")
 	)
 	(wire
 		(pts
@@ -1727,6 +1754,16 @@
 		)
 		(uuid "ff48b68b-a124-443d-b8e0-4ea91b2d052e")
 	)
+	(label "VCU_LED_DATA"
+		(at 60.96 97.79 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b50d83f-7cfb-4f66-94ed-d92f09e011f8")
+	)
 	(label "VCU_24V_FUSED"
 		(at 86.36 73.66 0)
 		(effects
@@ -1816,6 +1853,16 @@
 			(justify left bottom)
 		)
 		(uuid "ad85bb61-b864-4006-b44f-743e1a061175")
+	)
+	(label "VCU_LED_DATA"
+		(at 86.36 99.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "af0be3c2-45bb-4b3d-88fd-d4666938b95a")
 	)
 	(label "VCU_24V_FUSED"
 		(at 86.36 71.12 0)
@@ -1910,6 +1957,17 @@
 			(justify right)
 		)
 		(uuid "697e0e7c-7f73-464d-ba9d-8322f62f0910")
+	)
+	(hierarchical_label "VCU_LED_DATA"
+		(shape output)
+		(at 43.18 97.79 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "94ccb92d-088f-4be5-be51-7f123ffeb880")
 	)
 	(hierarchical_label "PDM_24V"
 		(shape input)

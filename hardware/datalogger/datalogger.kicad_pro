@@ -75,6 +75,16 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.17
+        },
+        {
+          "gap": 0.18,
+          "via_gap": 0.25,
+          "width": 0.15
         }
       ],
       "drc_exclusions": [],
@@ -163,7 +173,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
-        "min_track_width": 0.1,
+        "min_track_width": 0.125,
         "min_via_annular_width": 0.1,
         "min_via_annulus": 0.049999999999999996,
         "min_via_diameter": 0.45,
@@ -219,16 +229,17 @@
       ],
       "track_widths": [
         0.0,
-        0.127,
-        0.13,
-        0.147,
-        0.2,
-        0.23,
+        0.125,
+        0.15,
+        0.17,
+        0.18,
+        0.19,
+        0.22,
         0.3,
-        0.5,
-        1.0,
-        2.0,
-        3.0
+        0.42,
+        0.65,
+        0.75,
+        1.2
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -264,6 +275,14 @@
         {
           "diameter": 0.45,
           "drill": 0.2
+        },
+        {
+          "diameter": 0.55,
+          "drill": 0.25
+        },
+        {
+          "diameter": 0.65,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false,
@@ -537,7 +556,7 @@
         "clearance": 0.125,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.13,
+        "diff_pair_width": 0.18,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -545,45 +564,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.13,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.2,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.13,
-        "diff_pair_gap": 0.253,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.127,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "100R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.127,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.2,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.13,
-        "diff_pair_gap": 0.253,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.147,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "90R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.147,
+        "track_width": 0.18,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2,
@@ -594,15 +575,53 @@
         "clearance": 0.25,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.75,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "Dash CAN",
+        "name": "24V main",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 9,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.75,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.23,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 1.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "5V main",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 8,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.2,
+        "tuning_profile": "",
+        "via_diameter": 0.65,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.18,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Analogue",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 15,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.18,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2,
@@ -610,37 +629,246 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.3,
-        "diff_pair_gap": 0.3,
-        "diff_pair_via_gap": 0.3,
-        "diff_pair_width": 1.0,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Main power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.0,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.2,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.2,
-        "diff_pair_width": 0.5,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.22,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "Peripheral power",
+        "name": "CAN",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
+        "track_width": 0.22,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.3,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "CAN return",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.3,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Chassis",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 13,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.125,
+        "diff_pair_gap": 0.18,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.15,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Ethernet 100 ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.3,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Ground",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 16,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.55,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.18,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.22,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Loom inputs",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 14,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.22,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.125,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.17,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PCIe 90 ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.17,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.18,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.42,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Peripheral supply",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 10,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.42,
+        "tuning_profile": "",
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.3,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "SD supply",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 11,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.125,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.19,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "SDIO",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.19,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.125,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.18,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "SPI",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.18,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.18,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.42,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Switch node",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 12,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.42,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.125,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.17,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB 90 ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.17,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2,
@@ -654,84 +882,360 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "100R",
-        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD*"
-      },
-      {
-        "netclass": "100R",
-        "pattern": "/ETH_LINE*"
-      },
-      {
-        "netclass": "100R",
-        "pattern": "/CM5_HighSpeed/DPHY*"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/CM5_HighSpeed/PCIE_*X_*"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/CM5_HighSpeed/PCIE_*CLK_*"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/USB2_P"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/USB2_N"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/DD_PROG_D+"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/DD_PROG_D-"
-      },
-      {
-        "netclass": "Dash CAN",
-        "pattern": "/DD_CANH"
-      },
-      {
-        "netclass": "Dash CAN",
-        "pattern": "/DD_CANL"
-      },
-      {
-        "netclass": "Dash CAN",
-        "pattern": "Net-(U22-CANH)"
-      },
-      {
-        "netclass": "Dash CAN",
-        "pattern": "Net-(U22-CANL)"
-      },
-      {
-        "netclass": "Main power",
-        "pattern": "/PDM_24V"
-      },
-      {
-        "netclass": "Main power",
-        "pattern": "/+5V"
-      },
-      {
-        "netclass": "Peripheral power",
+        "netclass": "Peripheral supply",
         "pattern": "/+3.3v"
       },
       {
-        "netclass": "Peripheral power",
-        "pattern": "/PCIe-M2/M2_3v3"
+        "netclass": "5V main",
+        "pattern": "/+5V"
       },
       {
-        "netclass": "Peripheral power",
+        "netclass": "Loom inputs",
+        "pattern": "/AIN1_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/AIN2_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/AIN3_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/AIN4_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/AIN5_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/AIN6_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/AIN7_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/AIN8_RAW"
+      },
+      {
+        "netclass": "Peripheral supply",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/+1.8v"
+      },
+      {
+        "netclass": "SDIO",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SD_CLK"
+      },
+      {
+        "netclass": "SDIO",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SD_CMD"
+      },
+      {
+        "netclass": "SDIO",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SD_DAT0"
+      },
+      {
+        "netclass": "SDIO",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SD_DAT1"
+      },
+      {
+        "netclass": "SDIO",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SD_DAT2"
+      },
+      {
+        "netclass": "SDIO",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SD_DAT3"
+      },
+      {
+        "netclass": "SD supply",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SD_PWR"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SPI3_MISO"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SPI3_MOSI"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SPI3_NCS"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/SPI3_SCLK"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD0_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD0_P"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD1_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD1_P"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD2_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD2_P"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD3_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/CM5_GPIO ( GPIO, SDCARD)/TRD3_P"
+      },
+      {
+        "netclass": "PCIe 90 ohm",
+        "pattern": "/CM5_HighSpeed/PCIE_CLK_N"
+      },
+      {
+        "netclass": "PCIe 90 ohm",
+        "pattern": "/CM5_HighSpeed/PCIE_CLK_P"
+      },
+      {
+        "netclass": "PCIe 90 ohm",
+        "pattern": "/CM5_HighSpeed/PCIE_RX_N"
+      },
+      {
+        "netclass": "PCIe 90 ohm",
+        "pattern": "/CM5_HighSpeed/PCIE_RX_P"
+      },
+      {
+        "netclass": "PCIe 90 ohm",
+        "pattern": "/CM5_HighSpeed/PCIE_TX_N"
+      },
+      {
+        "netclass": "PCIe 90 ohm",
+        "pattern": "/CM5_HighSpeed/PCIE_TX_P"
+      },
+      {
+        "netclass": "Peripheral supply",
         "pattern": "/DD_5V"
       },
       {
-        "netclass": "Peripheral power",
+        "netclass": "CAN return",
+        "pattern": "/DD_CANGND"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "/DD_CANH"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "/DD_CANL"
+      },
+      {
+        "netclass": "USB 90 ohm",
+        "pattern": "/DD_PROG_D+"
+      },
+      {
+        "netclass": "USB 90 ohm",
+        "pattern": "/DD_PROG_D-"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/DIN1_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/DIN2_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/DIN3_RAW"
+      },
+      {
+        "netclass": "Loom inputs",
+        "pattern": "/DIN4_RAW"
+      },
+      {
+        "netclass": "Peripheral supply",
+        "pattern": "/Display Driver (Power&CAN)/DASHCAN_ISO_5V"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE0_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE0_P"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE1_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE1_P"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE2_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE2_P"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE3_N"
+      },
+      {
+        "netclass": "Ethernet 100 ohm",
+        "pattern": "/ETH_LINE3_P"
+      },
+      {
+        "netclass": "Chassis",
+        "pattern": "/ETH_SHIELD"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN1"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN2"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN3"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN4"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN5"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN6"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN7"
+      },
+      {
+        "netclass": "Analogue",
+        "pattern": "/IO and DAQ/AIN8"
+      },
+      {
+        "netclass": "Peripheral supply",
+        "pattern": "/PCIe-M2/M2_3v3"
+      },
+      {
+        "netclass": "24V main",
+        "pattern": "/PDM Power Regulation/LOGGER_24V"
+      },
+      {
+        "netclass": "24V main",
+        "pattern": "/PDM_24V"
+      },
+      {
+        "netclass": "Peripheral supply",
         "pattern": "/SENS_5V_1"
       },
       {
-        "netclass": "Peripheral power",
+        "netclass": "Peripheral supply",
         "pattern": "/SENS_5V_2"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI0_DATA_READY"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI0_MISO"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI0_MOSI"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI0_NCS"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI0_SCLK"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI1_INT_N"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI1_MISO"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI1_MOSI"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI1_NCS"
+      },
+      {
+        "netclass": "SPI",
+        "pattern": "/SPI1_SCLK"
+      },
+      {
+        "netclass": "USB 90 ohm",
+        "pattern": "/USB2_N"
+      },
+      {
+        "netclass": "USB 90 ohm",
+        "pattern": "/USB2_P"
+      },
+      {
+        "netclass": "24V main",
+        "pattern": "/VCU flex/VCU_24V_FUSED"
+      },
+      {
+        "netclass": "CAN return",
+        "pattern": "/VCU flex/VCU_RTN"
+      },
+      {
+        "netclass": "Ground",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Chassis",
+        "pattern": "Net-(C24-Pad1)"
+      },
+      {
+        "netclass": "Switch node",
+        "pattern": "Net-(U12-SW)"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "Net-(U22-CANH)"
+      },
+      {
+        "netclass": "CAN",
+        "pattern": "Net-(U22-CANL)"
+      },
+      {
+        "netclass": "Switch node",
+        "pattern": "Net-(U8-LX)"
       }
     ]
   },
@@ -1213,6 +1717,10 @@
     [
       "ec19e99b-e40b-42ca-865b-5a6b760a363d",
       "VCU flex"
+    ],
+    [
+      "6e94def3-3291-4b64-98ee-b00943f5297c",
+      "Status LEDs"
     ]
   ],
   "text_variables": {},

@@ -5,3 +5,75 @@
 (rule "TPS22960 DCN VIN-to-ON pad clearance"
     (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U25') && B.memberOfFootprint('U25')) || (A.memberOfFootprint('U27') && B.memberOfFootprint('U27')) || (A.memberOfFootprint('U31') && B.memberOfFootprint('U31')) || (A.memberOfFootprint('U33') && B.memberOfFootprint('U33'))) && ((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1') || (A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3'))")
     (constraint clearance (min 0.20mm)))
+
+# Package-specific adjacent pad land gaps, maintaining the power-net clearance elsewhere.
+(rule "Module1 adjacent land clearance 0.200 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('Module1') && B.memberOfFootprint('Module1') && (((A.Pad_Number == '75' && B.Pad_Number == '77') || (A.Pad_Number == '77' && B.Pad_Number == '75')) || ((A.Pad_Number == '87' && B.Pad_Number == '89') || (A.Pad_Number == '89' && B.Pad_Number == '87')))")
+    (constraint clearance (min 0.200mm)))
+
+(rule "U29 adjacent land clearance 0.250 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U29') && B.memberOfFootprint('U29') && (((A.Pad_Number == '2' && B.Pad_Number == '3') || (A.Pad_Number == '3' && B.Pad_Number == '2')) || ((A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3')))")
+    (constraint clearance (min 0.250mm)))
+
+(rule "U35 adjacent land clearance 0.260 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U35') && B.memberOfFootprint('U35') && (((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1')) || ((A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3')) || ((A.Pad_Number == '4' && B.Pad_Number == '5') || (A.Pad_Number == '5' && B.Pad_Number == '4')))")
+    (constraint clearance (min 0.260mm)))
+
+(rule "U35 adjacent land clearance 0.270 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U35') && B.memberOfFootprint('U35') && (((A.Pad_Number == '1' && B.Pad_Number == '11') || (A.Pad_Number == '11' && B.Pad_Number == '1')) || ((A.Pad_Number == '11' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '11')))")
+    (constraint clearance (min 0.270mm)))
+
+(rule "U36 adjacent land clearance 0.260 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U36') && B.memberOfFootprint('U36') && (((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1')) || ((A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3')) || ((A.Pad_Number == '4' && B.Pad_Number == '5') || (A.Pad_Number == '5' && B.Pad_Number == '4')))")
+    (constraint clearance (min 0.260mm)))
+
+(rule "U36 adjacent land clearance 0.270 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U36') && B.memberOfFootprint('U36') && (((A.Pad_Number == '1' && B.Pad_Number == '11') || (A.Pad_Number == '11' && B.Pad_Number == '1')) || ((A.Pad_Number == '11' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '11')))")
+    (constraint clearance (min 0.270mm)))
+
+(rule "U37 adjacent land clearance 0.200 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U37') && B.memberOfFootprint('U37') && (((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1')) || ((A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3')))")
+    (constraint clearance (min 0.200mm)))
+
+(rule "U38 adjacent land clearance 0.200 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U38') && B.memberOfFootprint('U38') && (((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1')) || ((A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3')))")
+    (constraint clearance (min 0.200mm)))
+
+(rule "U40 adjacent land clearance 0.200 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U40') && B.memberOfFootprint('U40') && (((A.Pad_Number == '1' && B.Pad_Number == '25') || (A.Pad_Number == '25' && B.Pad_Number == '1')) || ((A.Pad_Number == '2' && B.Pad_Number == '25') || (A.Pad_Number == '25' && B.Pad_Number == '2')) || ((A.Pad_Number == '25' && B.Pad_Number == '5') || (A.Pad_Number == '5' && B.Pad_Number == '25')))")
+    (constraint clearance (min 0.200mm)))
+
+(rule "U40 adjacent land clearance 0.250 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U40') && B.memberOfFootprint('U40') && (((A.Pad_Number == '2' && B.Pad_Number == '3') || (A.Pad_Number == '3' && B.Pad_Number == '2')) || ((A.Pad_Number == '4' && B.Pad_Number == '5') || (A.Pad_Number == '5' && B.Pad_Number == '4')) || ((A.Pad_Number == '5' && B.Pad_Number == '6') || (A.Pad_Number == '6' && B.Pad_Number == '5')))")
+    (constraint clearance (min 0.250mm)))
+
+(rule "U40 adjacent land clearance 0.290 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U40') && B.memberOfFootprint('U40') && (((A.Pad_Number == '1' && B.Pad_Number == '24') || (A.Pad_Number == '24' && B.Pad_Number == '1')))")
+    (constraint clearance (min 0.290mm)))
+
+(rule "U41 adjacent land clearance 0.260 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U41') && B.memberOfFootprint('U41') && (((A.Pad_Number == '1' && B.Pad_Number == '2') || (A.Pad_Number == '2' && B.Pad_Number == '1')))")
+    (constraint clearance (min 0.260mm)))
+
+(rule "U41 adjacent land clearance 0.270 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U41') && B.memberOfFootprint('U41') && (((A.Pad_Number == '1' && B.Pad_Number == '11') || (A.Pad_Number == '11' && B.Pad_Number == '1')))")
+    (constraint clearance (min 0.270mm)))
+
+(rule "U8 adjacent land clearance 0.125 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U8') && B.memberOfFootprint('U8') && (((A.Pad_Number == '3' && B.Pad_Number == '9') || (A.Pad_Number == '9' && B.Pad_Number == '3')))")
+    (constraint clearance (min 0.125mm)))
+
+(rule "U8 adjacent land clearance 0.200 mm"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U8') && B.memberOfFootprint('U8') && (((A.Pad_Number == '2' && B.Pad_Number == '3') || (A.Pad_Number == '3' && B.Pad_Number == '2')) || ((A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3')))")
+    (constraint clearance (min 0.200mm)))
+
+
+# The new rail classes still use the manufacturer's fixed land spacing inside U8 and U40.
+(rule "U8 exposed pad to perimeter lands"
+ (condition "A.memberOfFootprint('U8') && B.memberOfFootprint('U8') && A.Type == 'Pad' && B.Type == 'Pad' && (A.Pad_Number == '9' || B.Pad_Number == '9')")
+ (constraint clearance (min 0.125mm)))
+(rule "U40 output and exposed land clearance"
+ (condition "A.memberOfFootprint('U40') && B.memberOfFootprint('U40') && A.Type == 'Pad' && B.Type == 'Pad' && ((A.Pad_Number == '25' && (B.Pad_Number == '17' || B.Pad_Number == '18')) || (B.Pad_Number == '25' && (A.Pad_Number == '17' || A.Pad_Number == '18')))")
+ (constraint clearance (min 0.20mm)))
+
+
