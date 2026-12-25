@@ -1,0 +1,71 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "446bb0e8-9281-4f7e-a6f7-b111512f3fff")
+	(paper "A4")
+	(lib_symbols)
+	(bus
+		(pts
+			(xy 25.4 25.4) (xy 50.8 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "329450ca-d4f5-47d4-b4a3-5d344b162f47")
+	)
+	(bus
+		(pts
+			(xy 25.4 40.64) (xy 50.8 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d5b467b-5959-4d99-9f01-5eb8607ce32e")
+	)
+	(bus
+		(pts
+			(xy 25.4 33.02) (xy 50.8 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c97fcbc5-8637-4eb2-a6ac-16a97a0bdcb7")
+	)
+	(hierarchical_label "{CAN2}"
+		(shape bidirectional)
+		(at 25.4 40.64 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "1a5edb96-bd23-4bc3-8f52-e629f28124a8")
+	)
+	(hierarchical_label "{CAN1}"
+		(shape bidirectional)
+		(at 25.4 33.02 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "23ec26da-4bbb-4732-a768-3eeb34f18fa9")
+	)
+	(hierarchical_label "{CAN0}"
+		(shape bidirectional)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "eb7573f9-2fb1-4d76-8f7d-3e2a2dc93b10")
+	)
+)

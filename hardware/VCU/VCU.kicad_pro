@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [],
@@ -156,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -167,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -178,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -501,8 +520,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -737,7 +756,66 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "CAN0": [
+        "CAN0_H",
+        "CAN0_L",
+        "CAN0_GND"
+      ],
+      "CAN1": [
+        "CAN1_H",
+        "CAN1_L",
+        "CAN1_GND"
+      ],
+      "CAN2": [
+        "CAN2_H",
+        "CAN2_L",
+        "CAN2_GND"
+      ],
+      "WHEEL_SPEED": [
+        "WSP_1_SIG",
+        "WSP_1_PWR",
+        "WSP_1_GND",
+        "WSP_2_SIG",
+        "WSP_2_PWR",
+        "WSP_2_GND",
+        "WSP_3_SIG",
+        "WSP_3_PWR",
+        "WSP_3_GND",
+        "WSP_4_SIG",
+        "WSP_4_PWR",
+        "WSP_4_GND"
+      ],
+      "PEDALS": [
+        "APPS_A_SIG",
+        "APPS_A_PWR",
+        "APPS_A_GND",
+        "APPS_B_SIG",
+        "APPS_B_PWR",
+        "APPS_B_GND",
+        "BPS_SIG",
+        "BPS_PWR",
+        "BPS_GND"
+      ],
+      "SPI0": [
+        "SPI0_SCLK",
+        "SPI0_NCS",
+        "SPI0_MOSI",
+        "SPI0_MISO",
+        "SPI0_DATA_READY"
+      ],
+      "R2D": [
+        "R2D_BUTTON_IN",
+        "R2D_BUTTON_OUT",
+        "R2D_LED_HIGHSIDE",
+        "R2D_LED_LOWSIDE"
+      ],
+      "BUTTONS": [
+        "R2D_STM32_IN",
+        "TS_STM32_IN",
+        "LC_STM32_IN"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -778,7 +856,7 @@
         "uuid": "da385e4d-07a3-497c-a169-949cdfc723ce"
       }
     ],
-    "used_designators": "#PWR1-13,#PWR16-19,R1-13,R16-19,C1-2,C4-5,SW2-3",
+    "used_designators": "#PWR1-13,#PWR16-19,C1-2,C4-5,R1-13,R16-19,SW2-3",
     "variants": []
   },
   "sheets": [
@@ -787,8 +865,32 @@
       "VCU"
     ],
     [
-      "40be07f5-a656-40af-a62f-76fc4d2f650f",
-      "SCS"
+      "daf3ab6f-e891-4a91-892b-19fdaf8d897d",
+      "Power & Sensor Supplies"
+    ],
+    [
+      "4e9c7435-b9fa-4e38-9c41-3fdc6caddb1d",
+      "MCU & Debug"
+    ],
+    [
+      "368b6997-dc98-4721-ab5a-8774d4f5b658",
+      "CAN 0-2"
+    ],
+    [
+      "fdcd0bf3-d609-49ea-84ff-5e0fa326c657",
+      "Pedal Inputs & SCS"
+    ],
+    [
+      "e21b6e78-35e3-484d-8a48-1897d5628694",
+      "Wheel Speed"
+    ],
+    [
+      "6b32188e-6466-436d-b761-6b7a326c2ae8",
+      "Driver Controls & R2D"
+    ],
+    [
+      "7b776463-f03a-4070-8144-e3cfb6a1ebe4",
+      "Datalogger Interface"
     ]
   ],
   "text_variables": {},
@@ -799,4 +901,3 @@
     "tuning_profiles_impedance_geometric": []
   }
 }
-

@@ -1,0 +1,29 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d9c595b4-e10f-415b-bc44-45ff0d6243bb")
+	(paper "A4")
+	(lib_symbols)
+	(bus
+		(pts
+			(xy 25.4 25.4) (xy 50.8 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c437b690-7044-4439-8379-882a6fee0594")
+	)
+	(hierarchical_label "{WHEEL_SPEED}"
+		(shape bidirectional)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "b1554816-4b93-4a75-ad26-3317cec59a33")
+	)
+)

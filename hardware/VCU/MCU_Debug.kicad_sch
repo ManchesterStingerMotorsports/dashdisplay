@@ -1,0 +1,92 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3b779387-8e6f-4b38-b5e1-71716e6d0fb8")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 25.4 33.02) (xy 50.8 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11c64781-66ad-4c20-b7d1-68849e675f82")
+	)
+	(bus
+		(pts
+			(xy 25.4 25.4) (xy 50.8 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18bc1aa2-8ba2-41a6-ae94-e3706f083ffd")
+	)
+	(bus
+		(pts
+			(xy 25.4 48.26) (xy 50.8 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3fd5292-5983-46ff-b321-ba777359bfdf")
+	)
+	(wire
+		(pts
+			(xy 25.4 40.64) (xy 50.8 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7584575-70b2-42d0-9f51-0b0f8b64a1fc")
+	)
+	(hierarchical_label "SCS"
+		(shape input)
+		(at 25.4 40.64 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "37efbc93-0b74-4233-9955-aa493d4e80de")
+	)
+	(hierarchical_label "VCU_LED_DATA"
+		(shape output)
+		(at 25.4 33.02 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "4590cf51-423d-466a-8aff-f03c73ae8516")
+	)
+	(hierarchical_label "{SPI0}"
+		(shape bidirectional)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "6556d551-c2e2-48d5-afd9-79c053adf66b")
+	)
+	(hierarchical_label "{BUTTONS}"
+		(shape input)
+		(at 25.4 48.26 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "e4f0f0a7-0bcb-4358-ab3d-85e23af91467")
+	)
+)

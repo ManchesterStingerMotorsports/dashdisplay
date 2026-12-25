@@ -4479,7 +4479,7 @@
 	)
 	(text "CM5 recovery USB-C "
 		(exclude_from_sim no)
-		(at 240.538 98.298 0)
+		(at 237.998 107.188 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4577,22 +4577,10 @@
 		(uuid "f934e8b3-f19e-4300-8cf1-0e4953bf69c2")
 	)
 	(junction
-		(at 247.65 147.32)
+		(at 245.11 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "142b7f56-c655-4950-851f-d858f1ecc883")
-	)
-	(junction
-		(at 266.7 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce5a657b-9f1b-4488-bdee-ed66eee88b0d")
-	)
-	(junction
-		(at 266.7 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e9a93848-fc03-40da-b466-f87e36dc9526")
 	)
 	(no_connect
 		(at 43.18 99.06)
@@ -4607,7 +4595,7 @@
 		(uuid "15126ba7-079b-4364-a3c7-0eb152cde5c6")
 	)
 	(no_connect
-		(at 266.7 109.22)
+		(at 264.16 118.11)
 		(uuid "58e55f06-4cea-43a3-9837-e0cab29af7ef")
 	)
 	(no_connect
@@ -4635,7 +4623,7 @@
 		(uuid "c3a29876-624a-4bbb-bb5e-c3256db96b24")
 	)
 	(no_connect
-		(at 266.7 139.7)
+		(at 264.16 148.59)
 		(uuid "c919a6fc-ea93-4c0f-a4d2-e46e6b4eb69c")
 	)
 	(no_connect
@@ -4643,7 +4631,7 @@
 		(uuid "cb5da681-1f20-4d44-9cfe-93cc0347373a")
 	)
 	(no_connect
-		(at 266.7 137.16)
+		(at 264.16 146.05)
 		(uuid "db067a41-77e1-4f0d-ad47-4dd0df5ef7e1")
 	)
 	(no_connect
@@ -4849,16 +4837,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 127) (xy 266.7 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0454897f-d8c7-498e-a5ec-d98f54a0373c")
-	)
-	(wire
-		(pts
 			(xy 30.48 99.06) (xy 27.94 99.06)
 		)
 		(stroke
@@ -4956,16 +4934,6 @@
 			(type default)
 		)
 		(uuid "11432ece-f1a0-4707-9652-16b6488b7143")
-	)
-	(wire
-		(pts
-			(xy 279.4 124.46) (xy 279.4 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "120c8053-0c08-4586-b8c9-76afe993f555")
 	)
 	(wire
 		(pts
@@ -5099,7 +5067,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 148.59) (xy 247.65 147.32)
+			(xy 245.11 157.48) (xy 245.11 156.21)
 		)
 		(stroke
 			(width 0)
@@ -5136,16 +5104,6 @@
 			(type default)
 		)
 		(uuid "2e4e3770-f6ef-45a3-afec-e3f39812a7dd")
-	)
-	(wire
-		(pts
-			(xy 294.64 124.46) (xy 294.64 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30cc313c-ac6c-4ffa-88d0-470fde1cb166")
 	)
 	(wire
 		(pts
@@ -5499,7 +5457,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 114.3) (xy 294.64 116.84)
+			(xy 281.94 123.19) (xy 281.94 137.16)
 		)
 		(stroke
 			(width 0)
@@ -5639,7 +5597,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 127) (xy 266.7 129.54)
+			(xy 264.16 135.89) (xy 264.16 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5779,23 +5737,13 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 116.84) (xy 279.4 116.84)
+			(xy 264.16 125.73) (xy 273.05 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a8749446-0b47-40dc-8e30-1253281f3c27")
-	)
-	(wire
-		(pts
-			(xy 271.78 121.92) (xy 266.7 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9db2d69-47e8-48ca-9c8d-8f8a92417160")
 	)
 	(wire
 		(pts
@@ -5839,7 +5787,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 147.32) (xy 251.46 147.32)
+			(xy 245.11 156.21) (xy 248.92 156.21)
 		)
 		(stroke
 			(width 0)
@@ -5869,7 +5817,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 147.32) (xy 247.65 147.32)
+			(xy 241.3 156.21) (xy 245.11 156.21)
 		)
 		(stroke
 			(width 0)
@@ -6149,7 +6097,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 121.92) (xy 266.7 124.46)
+			(xy 264.16 130.81) (xy 264.16 133.35)
 		)
 		(stroke
 			(width 0)
@@ -6159,7 +6107,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 114.3) (xy 294.64 114.3)
+			(xy 264.16 123.19) (xy 281.94 123.19)
 		)
 		(stroke
 			(width 0)
@@ -6658,7 +6606,7 @@
 		(uuid "7220f429-ef81-4f78-871b-7d63520605e0")
 	)
 	(label "USB2_P"
-		(at 271.78 127 0)
+		(at 264.16 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6668,7 +6616,7 @@
 		(uuid "78e172c5-2c2b-4fcb-8b42-831736ce03f0")
 	)
 	(label "CC1"
-		(at 269.24 114.3 0)
+		(at 266.7 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6758,7 +6706,7 @@
 		(uuid "8d9044c3-a682-468e-b30c-8d64be14a29d")
 	)
 	(label "USB2_N"
-		(at 271.78 121.92 0)
+		(at 264.16 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6888,7 +6836,7 @@
 		(uuid "cd93354e-e764-405b-bf72-603ecf09ae28")
 	)
 	(label "CC2"
-		(at 269.24 116.84 0)
+		(at 266.7 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7143,7 +7091,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 279.4 120.65 0)
+		(at 273.05 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7153,7 +7101,7 @@
 		(dnp no)
 		(uuid "253dab5c-02d1-4535-bcb1-b64324ecf748")
 		(property "Reference" "R125"
-			(at 281.178 119.4816 0)
+			(at 274.574 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7163,8 +7111,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k 1%"
-			(at 281.178 121.793 0)
+		(property "Value" "5.1k"
+			(at 274.574 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7175,7 +7123,7 @@
 			)
 		)
 		(property "Footprint" "dashdisplay:R_0402_1005Metric"
-			(at 277.622 120.65 90)
+			(at 271.272 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7186,7 +7134,7 @@
 			)
 		)
 		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
-			(at 279.4 120.65 0)
+			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7197,7 +7145,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 279.4 120.65 0)
+			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7208,7 +7156,7 @@
 			)
 		)
 		(property "Field4" "Farnell"
-			(at 279.4 120.65 0)
+			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7219,7 +7167,7 @@
 			)
 		)
 		(property "Field5" ""
-			(at 279.4 120.65 0)
+			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7230,7 +7178,7 @@
 			)
 		)
 		(property "Field7" "Rohm"
-			(at 279.4 120.65 0)
+			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7241,7 +7189,7 @@
 			)
 		)
 		(property "Field6" "MCR01MZPF5101"
-			(at 279.4 120.65 0)
+			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7252,7 +7200,7 @@
 			)
 		)
 		(property "Part Description" "Resistor 5.1k M1005 1% 63mW"
-			(at 279.4 120.65 0)
+			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7646,7 +7594,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 279.4 127 0)
+		(at 273.05 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7656,7 +7604,7 @@
 		(dnp no)
 		(uuid "495c7a66-adb0-4519-a3c4-f039b5bd0df2")
 		(property "Reference" "#PWR0999"
-			(at 279.4 133.35 0)
+			(at 273.05 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7667,7 +7615,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 279.527 131.3942 0)
+			(at 273.177 137.7442 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7677,7 +7625,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 279.4 127 0)
+			(at 273.05 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7688,7 +7636,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 127 0)
+			(at 273.05 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7699,7 +7647,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 279.4 127 0)
+			(at 273.05 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8312,7 +8260,7 @@
 	)
 	(symbol
 		(lib_id "datalogger:USB_C_Receptacle_USB2.0_16P_Datalogger")
-		(at 251.46 124.46 0)
+		(at 248.92 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8323,7 +8271,7 @@
 		(fields_autoplaced yes)
 		(uuid "97d07611-189f-4c78-a601-68743dc1d983")
 		(property "Reference" "J11"
-			(at 251.46 101.6 0)
+			(at 248.92 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8333,7 +8281,7 @@
 			)
 		)
 		(property "Value" "DX07S016JA1R1500"
-			(at 251.46 104.14 0)
+			(at 248.92 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8343,7 +8291,7 @@
 			)
 		)
 		(property "Footprint" "dashdisplay:USB_C_Receptacle_JAE_DX07S016JA1R1500"
-			(at 255.27 124.46 0)
+			(at 252.73 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8354,7 +8302,7 @@
 			)
 		)
 		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8440/MB-0350E_DX07_16-POS_RECEPTACLE.pdf"
-			(at 255.27 124.46 0)
+			(at 252.73 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8365,7 +8313,7 @@
 			)
 		)
 		(property "Description" "JAE USB-C USB 2.0 right-angle receptacle for CM5 recovery"
-			(at 251.46 124.46 0)
+			(at 248.92 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8376,7 +8324,7 @@
 			)
 		)
 		(property "MPN" "DX07S016JA1R1500"
-			(at 251.46 124.46 0)
+			(at 248.92 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8387,7 +8335,7 @@
 			)
 		)
 		(property "Part Description" "USBC USB2 data and power connector"
-			(at 251.46 124.46 0)
+			(at 248.92 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8607,7 +8555,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 294.64 127 0)
+		(at 281.94 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8617,7 +8565,7 @@
 		(dnp no)
 		(uuid "bdc86453-595f-4af5-949a-7d861e021391")
 		(property "Reference" "#PWR0998"
-			(at 294.64 133.35 0)
+			(at 281.94 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8628,7 +8576,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 294.767 131.3942 0)
+			(at 282.067 149.1742 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8638,7 +8586,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 294.64 127 0)
+			(at 281.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8649,7 +8597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 127 0)
+			(at 281.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8660,7 +8608,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 294.64 127 0)
+			(at 281.94 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8758,7 +8706,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 148.59 0)
+		(at 245.11 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8768,7 +8716,7 @@
 		(dnp no)
 		(uuid "d6b70213-377b-49d4-af00-2b8f315d1786")
 		(property "Reference" "#PWR02"
-			(at 247.65 154.94 0)
+			(at 245.11 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8779,7 +8727,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 247.777 152.9842 0)
+			(at 245.237 161.8742 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8789,7 +8737,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 148.59 0)
+			(at 245.11 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8800,7 +8748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 148.59 0)
+			(at 245.11 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8811,7 +8759,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 148.59 0)
+			(at 245.11 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8835,7 +8783,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 294.64 120.65 0)
+		(at 281.94 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8845,7 +8793,7 @@
 		(dnp no)
 		(uuid "dc89903d-4cbc-4f63-8f87-9b2b64d33f54")
 		(property "Reference" "R124"
-			(at 296.418 119.4816 0)
+			(at 275.59 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8855,8 +8803,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k 1%"
-			(at 296.418 121.793 0)
+		(property "Value" "5.1k"
+			(at 276.352 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8867,7 +8815,7 @@
 			)
 		)
 		(property "Footprint" "dashdisplay:R_0402_1005Metric"
-			(at 292.862 120.65 90)
+			(at 280.162 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8878,7 +8826,7 @@
 			)
 		)
 		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
-			(at 294.64 120.65 0)
+			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8889,7 +8837,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 294.64 120.65 0)
+			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8900,7 +8848,7 @@
 			)
 		)
 		(property "Field4" "Farnell"
-			(at 294.64 120.65 0)
+			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8911,7 +8859,7 @@
 			)
 		)
 		(property "Field5" ""
-			(at 294.64 120.65 0)
+			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8922,7 +8870,7 @@
 			)
 		)
 		(property "Field7" "Rohm"
-			(at 294.64 120.65 0)
+			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,7 +8881,7 @@
 			)
 		)
 		(property "Field6" "MCR01MZPF5101"
-			(at 294.64 120.65 0)
+			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8944,7 +8892,7 @@
 			)
 		)
 		(property "Part Description" "Resistor 5.1k M1005 1% 63mW"
-			(at 294.64 120.65 0)
+			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
