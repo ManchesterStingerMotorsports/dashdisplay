@@ -77,3 +77,24 @@
  (constraint clearance (min 0.20mm)))
 
 
+
+(rule "J8 to T2 Ethernet pair skew"
+    (condition "A.NetName == '/ETH_LINE*'")
+    (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+(rule "T2 to CM5 Ethernet pair skew"
+    (condition "A.NetName == '*/TRD*'")
+    (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+(rule "CM5 to M.2 PCIe skew"
+    (condition "A.hasNetclass('PCIe 90 ohm')")
+    (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+(rule "CM5 to display USB skew"
+    (condition "A.NetName == '/DD_PROG_D*'")
+    (constraint skew (max 0.15mm)))
+
+(rule "J11 USB-C contact balance"
+ (condition "A.NetName == '/USB2_*'")
+ (constraint skew (opt -1.1724mm) (max 1.3224mm) (within_diff_pairs)))
+

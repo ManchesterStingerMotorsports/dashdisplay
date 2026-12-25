@@ -1,5 +1,5 @@
 "Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
-1;"BT1";"BatteryHolder_Keystone_3034_1x20mm";1;"Battery_Cell";;;
+1;"BT1";"BatteryHolder_Keystone_3000_1x12mm";1;"CR1220 3V";"DigiKey 36-3000-ND";;
 2;"SW1";"SW_Tactile_SPST_Angled_PTS645Vx39-2LFS";1;"Right angle Tact button";;;
 3;"C1,C12,C13,C10,C18,C9,C19";"C_0402_1005Metric";7;"100n";;;
 4;"C5,C6,C16,C8,C2,C17,C7,C15,C14,C4";"C_0805_2012Metric";10;"10u";;;

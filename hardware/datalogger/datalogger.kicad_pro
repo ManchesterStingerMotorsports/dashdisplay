@@ -245,18 +245,18 @@
         "diff_pair_defaults": {
           "corner_radius_percentage": 100,
           "corner_style": 1,
-          "max_amplitude": 1.0,
-          "min_amplitude": 0.1,
-          "single_sided": false,
-          "spacing": 0.6
+          "max_amplitude": 0.55,
+          "min_amplitude": 0.12,
+          "single_sided": true,
+          "spacing": 0.42
         },
         "diff_pair_skew_defaults": {
           "corner_radius_percentage": 100,
           "corner_style": 1,
-          "max_amplitude": 1.0,
-          "min_amplitude": 0.1,
-          "single_sided": false,
-          "spacing": 0.6
+          "max_amplitude": 0.55,
+          "min_amplitude": 0.12,
+          "single_sided": true,
+          "spacing": 0.42
         },
         "single_track_defaults": {
           "corner_radius_percentage": 100,
@@ -1034,6 +1034,10 @@
         "pattern": "/DD_CANGND"
       },
       {
+        "netclass": "CAN return",
+        "pattern": "/Display Driver (Power&CAN)/ISO_GND_RAW"
+      },
+      {
         "netclass": "CAN",
         "pattern": "/DD_CANH"
       },
@@ -1068,6 +1072,10 @@
       {
         "netclass": "Peripheral supply",
         "pattern": "/Display Driver (Power&CAN)/DASHCAN_ISO_5V"
+      },
+      {
+        "netclass": "Peripheral supply",
+        "pattern": "/Display Driver (Power&CAN)/ISO_5V_RAW"
       },
       {
         "netclass": "Ethernet 100 ohm",

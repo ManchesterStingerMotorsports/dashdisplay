@@ -311,7 +311,7 @@
           )
         )
         (pin power_out line
-          (at 15.24 -43.18 180)
+          (at 15.24 -38.1 180)
           (length 2.54)
           (name "GND2"
             (effects
@@ -386,7 +386,7 @@
         (pin passive line
           (at 15.24 -43.18 180)
           (length 2.54)
-          (hide yes)
+          
           (name "GISOIN"
             (effects
               (font

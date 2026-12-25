@@ -5883,6 +5883,10 @@
 		(uuid "54c6d4b8-4162-4507-b5ce-7b637553ee73")
 	)
 	(no_connect
+		(at 80.01 140.97)
+		(uuid "62d8b439-b5ce-4d84-bae3-f7acd751df9f")
+	)
+	(no_connect
 		(at 80.01 102.87)
 		(uuid "6489fbbd-1bc4-4ea3-ab88-9e537d0c503b")
 	)
@@ -5905,6 +5909,10 @@
 	(no_connect
 		(at 232.41 138.43)
 		(uuid "793c6cf0-0833-430e-b463-bfef764c514d")
+	)
+	(no_connect
+		(at 80.01 143.51)
+		(uuid "7d69f849-52e4-42d1-a557-a873f22e1b46")
 	)
 	(no_connect
 		(at 140.97 143.51)
@@ -6540,16 +6548,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 140.97) (xy 80.01 140.97)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "3af941ac-2cea-46a8-8535-299207a910e4")
-	)
-	(wire
-		(pts
 			(xy 142.24 97.79) (xy 142.24 105.41)
 		)
 		(stroke
@@ -6617,16 +6615,6 @@
 			(type default)
 		)
 		(uuid "451be8ff-066c-4999-b07b-f6415de06bfb")
-	)
-	(wire
-		(pts
-			(xy 66.04 143.51) (xy 80.01 143.51)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "45dc6788-a6ca-4954-b773-6fcc3cd9a485")
 	)
 	(wire
 		(pts
@@ -8018,16 +8006,6 @@
 		)
 		(uuid "31630ee5-08ce-40a9-8dec-15c145f8893c")
 	)
-	(label "CC1"
-		(at 68.58 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "32af351e-30db-43fd-8004-85c42f0661d4")
-	)
 	(label "SPI0_SCLK"
 		(at 80.01 69.85 180)
 		(effects
@@ -8538,16 +8516,6 @@
 		)
 		(uuid "ce37ae11-86d3-468a-ba31-3f1b310766e8")
 	)
-	(label "CC2"
-		(at 68.58 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cf03ad8f-66ef-45f9-8345-2635d0d3edd5")
-	)
 	(label "+5V"
 		(at 147.32 120.65 180)
 		(effects
@@ -8668,17 +8636,6 @@
 		)
 		(uuid "fe309def-0b73-445d-81fc-4e4dd66b1128")
 	)
-	(hierarchical_label "CC1"
-		(shape output)
-		(at 66.04 140.97 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "12151d38-7ee1-4271-9f80-ce62a0fa661b")
-	)
 	(hierarchical_label "DASHCAN_GND_EN"
 		(shape output)
 		(at 252.73 93.98 180)
@@ -8689,17 +8646,6 @@
 			(justify right)
 		)
 		(uuid "1481dd0a-1a07-4001-950f-30f8553015c2")
-	)
-	(hierarchical_label "CC2"
-		(shape output)
-		(at 66.04 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1d32a3a2-931e-4061-9909-454f851a337d")
 	)
 	(hierarchical_label "+3.3v"
 		(shape output)
@@ -10869,7 +10815,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Battery_Cell"
+		(property "Value" "CR1220 3V"
 			(at 102.0572 180.213 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10880,7 +10826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "dashdisplay:BatteryHolder_Keystone_3034_1x20mm"
+		(property "Footprint" "dashdisplay:BatteryHolder_Keystone_3000_1x12mm"
 			(at 99.06 178.816 90)
 			(hide yes)
 			(show_name no)
@@ -10891,7 +10837,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.keyelco.com/userAssets/file/M65p9.pdf"
+		(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=777"
 			(at 99.06 178.816 90)
 			(hide yes)
 			(show_name no)
@@ -10924,7 +10870,7 @@
 				)
 			)
 		)
-		(property "Field5" "36-3034-ND"
+		(property "Field5" "36-3000-ND"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10935,7 +10881,7 @@
 				)
 			)
 		)
-		(property "Field6" "3034"
+		(property "Field6" "3000"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10957,7 +10903,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	Battery Retainer Coin, 20.0mm 1 Cell SMD (SMT) Tab"
+		(property "Part Description" "	Keystone 3000, 12 mm SMD coin cell retainer for CR1220"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
