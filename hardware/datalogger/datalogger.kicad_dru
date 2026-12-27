@@ -96,5 +96,16 @@
 
 (rule "J11 USB-C contact balance"
  (condition "A.NetName == '/USB2_*'")
- (constraint skew (opt -1.1724mm) (max 1.3224mm) (within_diff_pairs)))
+ (constraint skew (opt -1.232843mm) (max 1.382843mm) (within_diff_pairs)))
 
+
+(rule "JLC plated connector to copper"
+ (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'")
+ (constraint hole_clearance (min 0.28mm)))
+(rule "JLC plated pads to inner layer copper"
+ (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Layer == 'In*.Cu'")
+ (constraint hole_clearance (min 0.30mm)))
+
+(rule "Q2 manufacturer land spacing"
+ (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('Q2') && B.memberOfFootprint('Q2') && ((A.Pad_Number == '3' && B.Pad_Number == '4') || (A.Pad_Number == '4' && B.Pad_Number == '3'))")
+ (constraint clearance (min 0.230mm)))

@@ -953,4 +953,12 @@
 		(uuid "0de29bcf-c9a9-44b5-9d1c-df4c3575585e")
 	)
 	(embedded_fonts no)
+	(fp_rect
+		(start -7.3 -2.84)
+		(end 7.3 2.84)
+		(stroke (width 0.05) (type solid))
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "feee50b1-9fa3-480b-8e18-8b2cd4a1a426")
+	)
 )

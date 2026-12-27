@@ -8,6 +8,30 @@
 		(title "VCU flex interface")
 	)
 	(lib_symbols
+(symbol "datalogger:686612050001"
+ (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no)
+ (duplicate_pin_numbers_are_jumpers no)
+ (property "Reference" "W" (at 0 3.81 0) (effects (font (size 1.27 1.27))))
+(property "Value" "686612050001" (at 0 -3.81 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "VCU J13 to J5, WR-FFC Type 1, 12-way, 1 mm pitch, 50 mm, same-side contacts" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.we-online.com/components/products/datasheet/686612050001.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MFN" "Würth Elektronik" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MFP" "686612050001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PC" "2.45" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/686612050001?qs=E2PpAYvlWVvC%252Bt0p7z%252BnFA%3D%3D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PN" "710-686612050001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PC" "2.4" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/686612050001/2811331" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PN" "732-3609-ND" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "OrderStatus" "Request from Würth" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Sourced" "Würth team allocation pending" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "UnitsPerRef" "1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (symbol "686612050001_0_1"
+  (rectangle (start -6.35 1.27) (end 6.35 -1.27) (stroke (width 0.254) (type default)) (fill (type none)))
+  (polyline (pts (xy -4.445 1.27) (xy -4.445 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
+  (polyline (pts (xy 4.445 1.27) (xy 4.445 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))))
+ (embedded_fonts no))
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2132,6 +2156,127 @@
 				)
 			)
 		)
+		(property "MFN" "Texas Instruments"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFP" "TPS26624DRCR"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PC" "2.27"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Texas-Instruments/TPS26624DRCR?qs=w%2Fv1CP2dgqratXMgbwl%252BdQ%3D%3D"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PN" "595-TPS26624DRCR"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PC" "2.76"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/texas-instruments/TPS26624DRCR/9692672"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PN" "296-TPS26624DRCRCT-ND"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Sourced" ""
+			(at 220.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
 		(property "MPN" "TPS26624DRCR"
 			(at 220.98 77.47 0)
 			(hide yes)
@@ -2323,6 +2468,127 @@
 				)
 			)
 		)
+		(property "MFN" "Würth Elektronik"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "MFP" "68611214422"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "S1PC" "1.23"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/68611214422?qs=ZtY9WdtwX56HwjEUFv3QRQ%3D%3D"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "S1PN" "710-68611214422"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "S2PC" "1.26"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/68611214422/2060493"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "S2PN" "732-1997-1-ND"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
+			(at 119.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
 		(property "MPN" "68611214422"
 			(at 119.38 85.09 0)
 			(hide yes)
@@ -2429,7 +2695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206091.pdf"
 			(at 247.65 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2440,7 +2706,128 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic X7R"
+		(property "Description" "Capacitor, X7R 50 V"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFP" "885012206091"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PC" "0.082"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206091?qs=0KOYDY2FL2%252B%2F9ptx5hrnlw%3D%3D"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PN" "710-885012206091"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206091/5453864"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PN" "732-8009-1-ND"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 247.65 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2510,7 +2897,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012208093.pdf"
 			(at 181.61 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2521,7 +2908,128 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic X7R"
+		(property "Description" "Capacitor, X7R 50 V"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFP" "885012208093"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PC" "0.179"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012208093?qs=0KOYDY2FL283k4oU5Sr7Ow%3D%3D"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PN" "710-885012208093"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PC" "0.18"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012208093/5453432"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PN" "732-7577-1-ND"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 181.61 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2591,7 +3099,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 195.58 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2602,7 +3110,128 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Chip resistor 1%"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFN" "YAGEO"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFP" "RC0603FR-071ML"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-071ML?qs=VU8sRB4EgwDPceeQKB324w%3D%3D"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PN" "603-RC0603FR-071ML"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-071ML/726844"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PN" "311-1.00MHRCT-ND"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 195.58 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2900,7 +3529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 233.68 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2911,7 +3540,128 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Chip resistor 1%"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFN" "YAGEO"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFP" "RC0603FR-078K87L"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-078K87L?qs=2cAdsCoAWRGaDRcZs%2Fp6nA%3D%3D"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PN" "603-RC0603FR-078K87L"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-078K87L/727394"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PN" "311-8.87KHRCT-ND"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 233.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 233.68 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2981,7 +3731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012208093.pdf"
 			(at 262.89 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2992,7 +3742,128 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic X7R"
+		(property "Description" "Capacitor, X7R 50 V"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "MFP" "885012208093"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PC" "0.179"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012208093?qs=0KOYDY2FL283k4oU5Sr7Ow%3D%3D"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S1PN" "710-885012208093"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PC" "0.18"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012208093/5453432"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "S2PN" "732-7577-1-ND"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 262.89 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 262.89 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3166,4 +4037,25 @@
 			)
 		)
 	)
+(symbol
+ (lib_id "datalogger:686612050001") (at 40.64 66.04 0)
+ (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
+ (uuid "eeeadb2e-d29f-463c-9949-d6e781032d18")
+ (property "Reference" "W1" (at 40.64 62.23 0) (effects (font (size 1.27 1.27))))
+(property "Value" "686612050001" (at 40.64 69.85 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "VCU J13 to J5, WR-FFC Type 1, 12-way, 1 mm pitch, 50 mm, same-side contacts" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.we-online.com/components/products/datasheet/686612050001.pdf" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MFN" "Würth Elektronik" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MFP" "686612050001" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PC" "2.45" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/686612050001?qs=E2PpAYvlWVvC%252Bt0p7z%252BnFA%3D%3D" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PN" "710-686612050001" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PC" "2.4" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/686612050001/2811331" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PN" "732-3609-ND" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "OrderStatus" "Request from Würth" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Sourced" "Würth team allocation pending" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "UnitsPerRef" "1" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/ec19e99b-e40b-42ca-865b-5a6b760a363d" (reference "W1") (unit 1)))))
 )

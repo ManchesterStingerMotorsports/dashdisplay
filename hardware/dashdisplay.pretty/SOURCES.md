@@ -35,3 +35,9 @@ The shared Souriau footprints were exported from the current Sidewall layout and
 ### Sidewall STEP models
 
 The WR-MM 18- and 26-pin STEP files are from [Würth Elektronik eiSos](https://github.com/WurthElektronik/KiCad-Library/tree/master/3dmodels/Connector_SMD_Wurth.3dshapes). The 8STA shell STEP files are the manufacturer downloads listed for Eaton's [8STA21235PN](https://www.eaton.com/us/en-us/skuPage.8STA21235PN.html) and [8STA21435PN](https://www.eaton.com/us/en-us/skuPage.8STA21435PN.html). Eaton's files contain the shell, flange, and bayonet lugs. The supplier files omit the contact insert and PCB tails. The KiCad footprints rotate the Eaton shells so their rear faces seat at the PCB surface.
+
+### Datalogger footprints
+
+The ADM3057E footprint uses KiCad's [SOIC-20W_7.5x12.8mm_P1.27mm](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.0/Package_SO.pretty/SOIC-20W_7.5x12.8mm_P1.27mm.kicad_mod) under LICENSE.KiCad.md. Its silkscreen ends were shortened for the board edge. The pads and courtyard follow the original package.
+
+The CM5 footprint uses two Amphenol 10164227-1001A1RLF receptacles for a 1.5 mm stack. It references the local 10164227-1001a1rlf.stp and CM5R5-3dsteps.step models. Check mounting height and the zero-clearance underside against the [Amphenol drawing](https://docs.rs-online.com/6965/A700000009552059.pdf) and [CM5 datasheet](https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf).

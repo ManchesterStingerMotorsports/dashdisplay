@@ -8,6 +8,173 @@
 		(title "DART Display")
 	)
 	(lib_symbols
+		(symbol "Device:FerriteBead_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at 1.905 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "FerriteBead_Small"
+				(at 1.905 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.8288 0.2794) (xy -1.1176 1.4986) (xy 1.8288 -0.2032) (xy 1.1176 -1.4224) (xy -1.8288 0.2794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.889) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -0.7874)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -5150,7 +5317,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:ISOW1044DFMR"
+		(symbol "display:ADM3057EBRWZ-RL"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5166,7 +5333,7 @@
 					)
 				)
 			)
-			(property "Value" "ISOW1044DFMR"
+			(property "Value" "ADM3057EBRWZ-RL"
 				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5187,7 +5354,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/isow1044.pdf"
+			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf"
 				(at 0 30.48 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5198,7 +5365,7 @@
 					)
 				)
 			)
-			(property "Description" "Isolated CAN FD Transceiver, Integrated DC-DC Converter, 5Mbps, Reinforced Isolation,  SOIC-20W"
+			(property "Description" "Isolated CAN FD transceiver with integrated DC-DC, 3 kV RMS, SOIC-20W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5231,7 +5398,7 @@
 					)
 				)
 			)
-			(symbol "ISOW1044DFMR_0_1"
+			(symbol "ADM3057EBRWZ-RL_0_1"
 				(rectangle
 					(start -12.7 0)
 					(end 12.7 -45.72)
@@ -5268,7 +5435,7 @@
 					)
 				)
 			)
-			(symbol "ISOW1044DFMR_1_1"
+			(symbol "ADM3057EBRWZ-RL_1_1"
 				(text "Isolation"
 					(at 0 -22.86 900)
 					(effects
@@ -5280,9 +5447,9 @@
 					)
 				)
 				(pin power_in line
-					(at -15.24 -5.08 0)
+					(at -15.24 -43.18 0)
 					(length 2.54)
-					(name "VIO"
+					(name "GND1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5297,10 +5464,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -15.24 -27.94 0)
+				(pin passive line
+					(at -15.24 -43.18 0)
 					(length 2.54)
-					(name "IN"
+					 (hide yes) (name "GND1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5315,10 +5482,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -15.24 -33.02 0)
+				(pin power_in line
+					(at -15.24 -2.54 0)
 					(length 2.54)
-					(name "TXD"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5333,10 +5500,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -15.24 -35.56 0)
+				(pin power_in line
+					(at -15.24 -5.08 0)
 					(length 2.54)
-					(name "STB"
+					(name "VIO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5369,11 +5536,11 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -15.24 -43.18 0)
+				(pin input line
+					(at -15.24 -40.64 0)
 					(length 2.54)
-					(hide yes)
-					(name "GNDIO"
+
+					(name "SILENT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5388,11 +5555,11 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -15.24 -40.64 0)
+				(pin input line
+					(at -15.24 -33.02 0)
 					(length 2.54)
-					(hide yes)
-					(name "NC"
+
+					(name "TXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5408,9 +5575,9 @@
 					)
 				)
 				(pin input line
-					(at -15.24 -15.24 0)
+					(at -15.24 -35.56 0)
 					(length 2.54)
-					(name "EN/FLT"
+					(name "STBY"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5425,10 +5592,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -15.24 -2.54 0)
+				(pin input line
+					(at -15.24 -27.94 0)
 					(length 2.54)
-					(name "VDD"
+					(name "AUXIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5443,10 +5610,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -15.24 -43.18 0)
 					(length 2.54)
-					(name "GND1"
+					 (hide yes) (name "GND1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5461,7 +5628,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at 15.24 -43.18 180)
 					(length 2.54)
 					(name "GND2"
@@ -5479,10 +5646,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 15.24 -2.54 180)
+				(pin input line
+					(at 15.24 -40.64 180)
 					(length 2.54)
-					(name "VISOOUT"
+					(name "RS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5497,103 +5664,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 15.24 -2.54 180)
-					(length 2.54)
-					(hide yes)
-					(name "VSIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -33.02 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -43.18 180)
-					(length 2.54)
-					(hide yes)
-					(name "GISOIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -43.18 180)
-					(length 2.54)
-					(hide yes)
-					(name "GISOIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -43.18 180)
-					(length 2.54)
-					(hide yes)
-					(name "GISOIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin bidirectional line
 					(at 15.24 -27.94 180)
 					(length 2.54)
+
 					(name "CANL"
 						(effects
 							(font
@@ -5601,7 +5675,7 @@
 							)
 						)
 					)
-					(number "18"
+					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5619,7 +5693,26 @@
 							)
 						)
 					)
-					(number "19"
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -43.18 180)
+					(length 2.54)
+
+					 (hide yes) (name "GND2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5630,7 +5723,81 @@
 				(pin power_in line
 					(at 15.24 -5.08 180)
 					(length 2.54)
+
 					(name "VISOIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -33.02 180)
+					(length 2.54)
+
+					(name "AUXOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -38.1 180)
+					(length 2.54)
+					(name "GNDISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "VISOOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -38.1 180)
+					(length 2.54)
+					 (hide yes) (name "GNDISO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6755,22 +6922,22 @@
 		(uuid "f062f316-baaf-542c-9138-a2f7b2064f02")
 	)
 	(junction
-		(at 116.84 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "00d554d4-1907-4719-9b6f-34f092cd1cb5")
+		(at 116.84 208.28) (diameter 0) (color 0 0 0 0) (uuid "49a4465d-7551-414b-b84f-13cd408ee0a5")
+	)
+	(junction
+		(at 116.84 198.12) (diameter 0) (color 0 0 0 0) (uuid "9a9162ed-1d76-43a1-bc35-2166b48233e2")
+	)
+	(junction
+		(at 106.68 233.68) (diameter 0) (color 0 0 0 0) (uuid "df7dfe83-e236-4224-b793-ac6554b308ab")
+	)
+	(junction
+		(at 71.12 233.68) (diameter 0) (color 0 0 0 0) (uuid "5f53db36-cf86-4d15-91a1-33cca4718b09")
 	)
 	(junction
 		(at 223.52 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0161ea23-750c-4616-bb95-19564afff2fc")
-	)
-	(junction
-		(at 137.16 195.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "03273898-d408-46ba-995f-bef7e56f08c4")
 	)
 	(junction
 		(at 106.68 236.22)
@@ -6845,22 +7012,10 @@
 		(uuid "40dc85d6-afe5-49e7-900d-0c9c5027b917")
 	)
 	(junction
-		(at 71.12 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4f0a3ff6-3732-454d-a25f-bf4902164434")
-	)
-	(junction
 		(at 173.99 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fde4fab-eb89-49f9-8a13-bdb3a8a65bda")
-	)
-	(junction
-		(at 147.32 195.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e4d5e0b-0201-4c08-b13f-a238ef77d759")
 	)
 	(junction
 		(at 66.04 236.22)
@@ -6891,18 +7046,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80e3d8ff-c264-4d7e-b88a-4e0102e0dd77")
-	)
-	(junction
-		(at 50.8 195.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91546205-d2ed-40af-a531-d6a8ea19abaf")
-	)
-	(junction
-		(at 147.32 208.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "97d95647-91fa-4d35-ab72-cb3a3f1ec935")
 	)
 	(junction
 		(at 167.64 49.53)
@@ -6941,28 +7084,10 @@
 		(uuid "bcaa104a-62a3-4c6e-bc4d-24d3bb87f45c")
 	)
 	(junction
-		(at 137.16 208.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bfbc6e97-c18e-42eb-b69f-fd5b11757264")
-	)
-	(junction
-		(at 127 195.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bff24a71-cc87-431f-92fa-f43cf8ca1db8")
-	)
-	(junction
 		(at 40.64 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c02c0893-9098-49c4-9db5-b933637702e7")
-	)
-	(junction
-		(at 116.84 208.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3692bb2-c231-4b02-a2f2-f76b9f8b535c")
 	)
 	(junction
 		(at 292.1 34.29)
@@ -7017,12 +7142,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f457de50-9f22-4006-925e-d6f9a58e1435")
-	)
-	(junction
-		(at 106.68 226.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f8ce098a-5067-4c32-962f-df1a2bf41ef1")
 	)
 	(junction
 		(at 195.58 34.29)
@@ -7267,6 +7386,186 @@
 		(uuid "feb6a0c6-3d55-5d02-92b2-8af1549b149e")
 	)
 	(wire
+		(pts (xy 147.32 195.58) (xy 147.32 193.04))
+		(stroke (width 0) (type default))
+		(uuid "478a1219-4399-4cfa-b977-d16897d9b33f")
+	)
+	(wire
+		(pts (xy 116.84 208.28) (xy 127 208.28))
+		(stroke (width 0) (type default))
+		(uuid "475510ea-c2fc-4d5c-bca7-65dcf6fd71d5")
+	)
+	(wire
+		(pts (xy 116.84 198.12) (xy 127 198.12))
+		(stroke (width 0) (type default))
+		(uuid "b1e52fb0-e230-463b-9db5-7780fbfd9f3d")
+	)
+	(wire
+		(pts (xy 127 198.12) (xy 127 193.04))
+		(stroke (width 0) (type default))
+		(uuid "4a3526a4-cee8-4e6d-84b5-4203d7a45b52")
+	)
+	(wire
+		(pts (xy 116.84 198.12) (xy 116.84 193.04))
+		(stroke (width 0) (type default))
+		(uuid "efa4a0a3-8a89-481c-ba4e-2aa69494efa7")
+	)
+	(wire
+		(pts (xy 116.84 208.28) (xy 116.84 213.36))
+		(stroke (width 0) (type default))
+		(uuid "164cbfd4-785d-4f15-896b-b3d6ac7b1772")
+	)
+	(wire
+		(pts (xy 157.48 208.28) (xy 157.48 213.36))
+		(stroke (width 0) (type default))
+		(uuid "03a1df34-b2ce-48cf-9603-ef88ab904de9")
+	)
+	(wire
+		(pts (xy 147.32 208.28) (xy 157.48 208.28))
+		(stroke (width 0) (type default))
+		(uuid "a5647542-633e-474c-b7a7-a810ec1a8a94")
+	)
+	(wire
+		(pts (xy 106.68 233.68) (xy 106.68 236.22))
+		(stroke (width 0) (type default))
+		(uuid "418d84bd-3dc5-4f5e-aa73-5c9911872be9")
+	)
+	(wire
+		(pts (xy 104.14 233.68) (xy 106.68 233.68))
+		(stroke (width 0) (type default))
+		(uuid "7097973e-204b-41b5-9c0a-bf8276aacd8a")
+	)
+	(wire
+		(pts (xy 121.92 233.68) (xy 121.92 238.76))
+		(stroke (width 0) (type default))
+		(uuid "ab9198c0-9934-47ec-940e-d402388f9bb4")
+	)
+	(wire
+		(pts (xy 121.92 226.06) (xy 121.92 228.6))
+		(stroke (width 0) (type default))
+		(uuid "da964aa3-7eab-4b19-abed-afd0f55563c1")
+	)
+	(wire
+		(pts (xy 106.68 208.28) (xy 116.84 208.28))
+		(stroke (width 0) (type default))
+		(uuid "e36a0ace-e176-46ef-ae65-a98df8856cc1")
+	)
+	(wire
+		(pts (xy 137.16 208.28) (xy 147.32 208.28))
+		(stroke (width 0) (type default))
+		(uuid "3f632f67-2827-4405-b9b9-995df764253e")
+	)
+	(wire
+		(pts (xy 147.32 205.74) (xy 147.32 208.28))
+		(stroke (width 0) (type default))
+		(uuid "f69116bf-72dd-492a-8c5c-0735c4cbbfab")
+	)
+	(wire
+		(pts (xy 137.16 205.74) (xy 137.16 208.28))
+		(stroke (width 0) (type default))
+		(uuid "f52dc876-3ecd-4532-aded-6829714affc3")
+	)
+	(wire
+		(pts (xy 147.32 195.58) (xy 147.32 200.66))
+		(stroke (width 0) (type default))
+		(uuid "2cfcd090-d398-4b73-8df8-e7d52f832290")
+	)
+	(wire
+		(pts (xy 137.16 195.58) (xy 137.16 200.66))
+		(stroke (width 0) (type default))
+		(uuid "34892f0e-3abc-4ffa-ac13-a91371fd1a82")
+	)
+	(wire
+		(pts (xy 137.16 195.58) (xy 147.32 195.58))
+		(stroke (width 0) (type default))
+		(uuid "b9197dfc-53e4-4537-8298-93dee6bb095d")
+	)
+	(wire
+		(pts (xy 104.14 231.14) (xy 106.68 231.14))
+		(stroke (width 0) (type default))
+		(uuid "1c028121-2ed7-42b5-ba47-98837ae1719b")
+	)
+	(wire
+		(pts (xy 104.14 195.58) (xy 106.68 195.58))
+		(stroke (width 0) (type default))
+		(uuid "51836954-76b0-4615-9ebb-ee7bfd96552b")
+	)
+	(wire
+		(pts (xy 127 205.74) (xy 127 208.28))
+		(stroke (width 0) (type default))
+		(uuid "d39414dd-1833-49b1-8463-b5fa5353192e")
+	)
+	(wire
+		(pts (xy 127 198.12) (xy 127 200.66))
+		(stroke (width 0) (type default))
+		(uuid "fe295d06-fb2b-479a-8761-ebe56ce0eff6")
+	)
+	(wire
+		(pts (xy 106.68 198.12) (xy 116.84 198.12))
+		(stroke (width 0) (type default))
+		(uuid "cc969f11-23d7-43f5-860e-74018b024885")
+	)
+	(wire
+		(pts (xy 106.68 236.22) (xy 106.68 238.76))
+		(stroke (width 0) (type default))
+		(uuid "e5c66266-4d70-4d5c-b896-482ef638c1b1")
+	)
+	(wire
+		(pts (xy 104.14 236.22) (xy 106.68 236.22))
+		(stroke (width 0) (type default))
+		(uuid "bb7dd1e7-2cce-4f40-bb7c-d55ee5ec4cff")
+	)
+	(wire
+		(pts (xy 71.12 236.22) (xy 71.12 238.76))
+		(stroke (width 0) (type default))
+		(uuid "32daebdf-383d-4ab9-a653-24d9100b9490")
+	)
+	(wire
+		(pts (xy 71.12 236.22) (xy 73.66 236.22))
+		(stroke (width 0) (type default))
+		(uuid "e720d451-d5cf-45f1-a17a-075e517f24c8")
+	)
+	(wire
+		(pts (xy 71.12 233.68) (xy 71.12 236.22))
+		(stroke (width 0) (type default))
+		(uuid "97dbf785-e0f1-48ff-b1a0-5853d78045c8")
+	)
+	(wire
+		(pts (xy 71.12 233.68) (xy 73.66 233.68))
+		(stroke (width 0) (type default))
+		(uuid "050d7bcf-2319-4662-a9eb-cb56437367f8")
+	)
+	(wire
+		(pts (xy 71.12 228.6) (xy 71.12 233.68))
+		(stroke (width 0) (type default))
+		(uuid "f60cdae1-2ce1-41d7-86b4-85810639d6f3")
+	)
+	(wire
+		(pts (xy 71.12 228.6) (xy 73.66 228.6))
+		(stroke (width 0) (type default))
+		(uuid "42a71623-a9a5-4610-9679-a2253176fd68")
+	)
+	(wire
+		(pts (xy 60.96 198.12) (xy 73.66 198.12))
+		(stroke (width 0) (type default))
+		(uuid "e4a55202-f22d-40d2-83f2-e1e4acea05a7")
+	)
+	(wire
+		(pts (xy 50.8 198.12) (xy 60.96 198.12))
+		(stroke (width 0) (type default))
+		(uuid "149bb680-efc2-4948-95c9-953db333caf4")
+	)
+	(wire
+		(pts (xy 50.8 198.12) (xy 50.8 200.66))
+		(stroke (width 0) (type default))
+		(uuid "66938314-a5d3-4d94-ac17-8d7b25c75a6b")
+	)
+	(wire
+		(pts (xy 40.64 195.58) (xy 73.66 195.58))
+		(stroke (width 0) (type default))
+		(uuid "c2599161-9ac4-4760-9443-32d7f93c31d8")
+	)
+	(wire
 		(pts
 			(xy 50.8 205.74) (xy 50.8 208.28)
 		)
@@ -7308,16 +7607,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 193.04) (xy 116.84 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04680310-55fb-4a71-b16a-a930aa92388d")
-	)
-	(wire
-		(pts
 			(xy 54.61 96.52) (xy 36.83 96.52)
 		)
 		(stroke
@@ -7335,16 +7624,6 @@
 			(type default)
 		)
 		(uuid "0b2050c8-0d17-4322-99bd-3446b8bbc188")
-	)
-	(wire
-		(pts
-			(xy 147.32 193.04) (xy 147.32 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b88dcfe-fcb1-44de-83d3-bc19a4ed20c0")
 	)
 	(wire
 		(pts
@@ -7408,26 +7687,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 198.12) (xy 71.12 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f561c7b-4565-4aca-8b6d-07f162f14c1c")
-	)
-	(wire
-		(pts
-			(xy 40.64 195.58) (xy 50.8 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10f0d30b-5ba5-4dd6-816b-30b211f01851")
-	)
-	(wire
-		(pts
 			(xy 167.64 49.53) (xy 173.99 49.53)
 		)
 		(stroke
@@ -7448,7 +7707,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 226.06) (xy 106.68 226.06)
+			(xy 104.14 226.06) (xy 121.92 226.06)
 		)
 		(stroke
 			(width 0)
@@ -7465,26 +7724,6 @@
 			(type default)
 		)
 		(uuid "162105c2-9bac-4bb2-b405-e609fba4e4fb")
-	)
-	(wire
-		(pts
-			(xy 116.84 208.28) (xy 116.84 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1673e6df-b567-48d4-a5fe-3ad6d9740d28")
-	)
-	(wire
-		(pts
-			(xy 71.12 238.76) (xy 71.12 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b310c6c-7962-4bb1-ad35-a4d62ce279d1")
 	)
 	(wire
 		(pts
@@ -7568,16 +7807,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 205.74) (xy 147.32 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26f69f22-0717-4ea0-9634-f7d02ce00bdd")
-	)
-	(wire
-		(pts
 			(xy 173.99 34.29) (xy 173.99 36.83)
 		)
 		(stroke
@@ -7625,16 +7854,6 @@
 			(type default)
 		)
 		(uuid "2de47338-fda8-496e-be3b-bb5d344c5716")
-	)
-	(wire
-		(pts
-			(xy 147.32 200.66) (xy 147.32 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e328242-82e8-4c03-9364-f4255b1e9341")
 	)
 	(wire
 		(pts
@@ -7705,16 +7924,6 @@
 			(type default)
 		)
 		(uuid "33c7b1c7-74e9-4ae8-8269-9331d19f24e8")
-	)
-	(wire
-		(pts
-			(xy 106.68 233.68) (xy 106.68 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34040eef-3074-4145-a253-b75c790e7ec5")
 	)
 	(wire
 		(pts
@@ -7808,16 +8017,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 195.58) (xy 73.66 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d8ca14d-f612-4548-8b52-e3cf64ca6887")
-	)
-	(wire
-		(pts
 			(xy 209.55 44.45) (xy 208.28 44.45)
 		)
 		(stroke
@@ -7835,16 +8034,6 @@
 			(type default)
 		)
 		(uuid "3e53df4f-7263-4d98-b97a-f94b80a77c4e")
-	)
-	(wire
-		(pts
-			(xy 116.84 198.12) (xy 116.84 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f66c717-0b5e-4d24-ad28-7ba0ea6649d6")
 	)
 	(wire
 		(pts
@@ -7875,16 +8064,6 @@
 			(type default)
 		)
 		(uuid "4355c7d3-9a65-4796-859b-7288379779ef")
-	)
-	(wire
-		(pts
-			(xy 137.16 195.58) (xy 127 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44e78876-9cf6-4df0-bf75-fe8a73765ead")
 	)
 	(wire
 		(pts
@@ -7968,16 +8147,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 208.28) (xy 147.32 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f82f0c2-3c70-475a-9783-65c0acd0665f")
-	)
-	(wire
-		(pts
 			(xy 153.67 113.03) (xy 180.34 113.03)
 		)
 		(stroke
@@ -7985,16 +8154,6 @@
 			(type default)
 		)
 		(uuid "51c1bca1-eac1-47f8-860b-f6d843e9cb80")
-	)
-	(wire
-		(pts
-			(xy 71.12 228.6) (xy 73.66 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52681547-baf9-4eea-9bc5-5866a82f7d7f")
 	)
 	(wire
 		(pts
@@ -8118,16 +8277,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 198.12) (xy 116.84 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60cd2213-1eb8-491c-a79e-dc1522cf3a3f")
-	)
-	(wire
-		(pts
 			(xy 36.83 76.2) (xy 54.61 76.2)
 		)
 		(stroke
@@ -8155,16 +8304,6 @@
 			(type default)
 		)
 		(uuid "642df93d-076c-4fbb-bd64-88ebdd240c37")
-	)
-	(wire
-		(pts
-			(xy 106.68 208.28) (xy 116.84 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64ed670b-1496-4b2f-b77a-a9366249ac80")
 	)
 	(wire
 		(pts
@@ -8215,16 +8354,6 @@
 			(type default)
 		)
 		(uuid "69db9119-4f29-46b3-9c5d-4aac56b2c1ca")
-	)
-	(wire
-		(pts
-			(xy 147.32 208.28) (xy 147.32 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a05fcfe-b2bf-4fd4-9cc7-f0c8a79c57e4")
 	)
 	(wire
 		(pts
@@ -8308,16 +8437,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 195.58) (xy 137.16 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7805f8a7-001c-45c3-98ba-7882f0ccb2c7")
-	)
-	(wire
-		(pts
 			(xy 205.74 39.37) (xy 209.55 39.37)
 		)
 		(stroke
@@ -8325,16 +8444,6 @@
 			(type default)
 		)
 		(uuid "784beb4c-6868-41b5-94a6-d8f4d926868c")
-	)
-	(wire
-		(pts
-			(xy 147.32 195.58) (xy 137.16 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7897cfec-e231-46ad-9fe2-657053519f05")
 	)
 	(wire
 		(pts
@@ -8388,16 +8497,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 195.58) (xy 127 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80392057-f3eb-450f-a5a6-2341ad6bb43f")
-	)
-	(wire
-		(pts
 			(xy 266.7 34.29) (xy 278.13 34.29)
 		)
 		(stroke
@@ -8425,16 +8524,6 @@
 			(type default)
 		)
 		(uuid "82cdd541-546b-4f36-97cc-be07aee4c159")
-	)
-	(wire
-		(pts
-			(xy 73.66 198.12) (xy 71.12 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "832e7f48-a214-410a-8600-95158091a4df")
 	)
 	(wire
 		(pts
@@ -8475,16 +8564,6 @@
 			(type default)
 		)
 		(uuid "877ddf24-0c2d-5936-a0c2-62636a48d1df")
-	)
-	(wire
-		(pts
-			(xy 71.12 236.22) (xy 71.12 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87be6580-9326-4f0e-94dc-f12bc8032666")
 	)
 	(wire
 		(pts
@@ -8558,16 +8637,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 228.6) (xy 106.68 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fe8173b-0d13-4461-b1a1-2be14982307f")
-	)
-	(wire
-		(pts
 			(xy 337.82 201.93) (xy 337.82 196.85)
 		)
 		(stroke
@@ -8575,26 +8644,6 @@
 			(type default)
 		)
 		(uuid "91248709-a055-5482-9fd1-af878558e4a4")
-	)
-	(wire
-		(pts
-			(xy 137.16 205.74) (xy 137.16 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94eb4e0e-9d87-49cb-9bd2-2bedc2050603")
-	)
-	(wire
-		(pts
-			(xy 71.12 205.74) (xy 71.12 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97e8f1a6-6292-4c72-85f0-f2c5dace9716")
 	)
 	(wire
 		(pts
@@ -8625,26 +8674,6 @@
 			(type default)
 		)
 		(uuid "9a0cc1cf-933f-5887-a6c3-8a5bcc2a94d2")
-	)
-	(wire
-		(pts
-			(xy 116.84 205.74) (xy 116.84 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b347234-7eb1-44c1-8f85-11903ba4569d")
-	)
-	(wire
-		(pts
-			(xy 71.12 198.12) (xy 60.96 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bbb3959-5f21-49c9-9df6-242dca22183a")
 	)
 	(wire
 		(pts
@@ -8695,16 +8724,6 @@
 			(type default)
 		)
 		(uuid "a373e176-f0a6-51b2-9acb-52463733c2e9")
-	)
-	(wire
-		(pts
-			(xy 50.8 195.58) (xy 50.8 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a410d024-882e-415b-a3a7-368e9da59030")
 	)
 	(wire
 		(pts
@@ -8765,16 +8784,6 @@
 			(type default)
 		)
 		(uuid "ab2e63e2-15e4-450d-bebf-f022807b1a09")
-	)
-	(wire
-		(pts
-			(xy 127 195.58) (xy 104.14 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab567115-30fa-4212-9dda-b2f8a5e00c32")
 	)
 	(wire
 		(pts
@@ -9108,16 +9117,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 236.22) (xy 104.14 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db1840f7-e039-484c-b451-2d4603e1de87")
-	)
-	(wire
-		(pts
 			(xy 240.03 34.29) (xy 246.38 34.29)
 		)
 		(stroke
@@ -9258,16 +9257,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 236.22) (xy 73.66 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eab7aff1-4ffe-430d-9318-bc9f8ced676c")
-	)
-	(wire
-		(pts
 			(xy 254 34.29) (xy 261.62 34.29)
 		)
 		(stroke
@@ -9338,16 +9327,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 205.74) (xy 127 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f65778c3-7e85-48cd-995a-ea81f42e0b24")
-	)
-	(wire
-		(pts
 			(xy 232.41 121.92) (xy 232.41 129.54)
 		)
 		(stroke
@@ -9368,16 +9347,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 226.06) (xy 114.3 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9f60ef0-6591-4e36-a317-696a93a76fab")
-	)
-	(wire
-		(pts
 			(xy 110.49 119.38) (xy 128.27 119.38)
 		)
 		(stroke
@@ -9395,16 +9364,6 @@
 			(type default)
 		)
 		(uuid "fb4d8432-bd68-50e6-9ca0-f19e9b825ed4")
-	)
-	(wire
-		(pts
-			(xy 71.12 208.28) (xy 73.66 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbd1ef34-76fd-4dae-9aed-d4505d75e6b9")
 	)
 	(wire
 		(pts
@@ -9448,16 +9407,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 208.28) (xy 137.16 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff8c0914-7325-4ff0-b62b-0effd02d77e4")
-	)
-	(wire
-		(pts
 			(xy 180.34 138.43) (xy 161.29 138.43)
 		)
 		(stroke
@@ -9476,6 +9425,17 @@
 		)
 		(uuid "ffa31a34-7a1b-47e1-882d-1e43a238a778")
 	)
+	(label "CANGND" (at 121.92 238.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e1361d14-9e8c-45ae-bc89-7d20703a5ac0"))
+	(label "ISO_GND_RAW" (at 185.42 208.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c391be7a-bdcc-40ac-992f-15385e9abf1a"))
+	(label "CANGND" (at 180.34 208.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fc9dd56c-3a94-4413-8d3a-ab27c64cc0de"))
+	(label "ISO_5V_RAW" (at 185.42 195.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c7f98adf-82cc-4f81-9078-64930568c266"))
+	(label "CAN_ISO_5V" (at 180.34 195.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d9d10318-aeb3-43ce-becf-6f2680997b40"))
+	(label "CAN_ISO_5V" (at 127 193.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1c9646d9-7974-48b0-a912-38c24227e90b"))
+	(label "CANGND" (at 116.84 213.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a480babf-55fa-46a9-9757-c2ce8cd56bd8"))
+	(label "ISO_GND_RAW" (at 157.48 208.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2d9fe327-7e55-4e9f-b5c6-52bbfd3e040d"))
+	(label "ISO_5V_RAW" (at 147.32 193.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a448bc87-570d-45af-a539-9d29ae77f0db"))
+	(label "ISO_GND_RAW" (at 106.68 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ece8a50e-447f-4b9e-aef8-3b83f6124e54"))
+	(label "ISO_5V_RAW" (at 106.68 195.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "28086c74-db53-4c79-b6bd-760f5ef3af20"))
 	(label "USB_FS_P"
 		(at 311.15 111.76 0)
 		(effects
@@ -9525,16 +9485,6 @@
 			(justify right bottom)
 		)
 		(uuid "1bf453a0-9339-5f0a-94ad-7571e73315e0")
-	)
-	(label "CAN_ISO_5V"
-		(at 116.84 193.04 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "2b0eba12-8613-58fe-ab53-26e0885c8221")
 	)
 	(label "DSI_I2C_SCL"
 		(at 161.29 138.43 0)
@@ -9665,16 +9615,6 @@
 			(justify left bottom)
 		)
 		(uuid "5fbb0a11-1926-428b-8575-a8bb1ca147cb")
-	)
-	(label "CANGND"
-		(at 116.84 210.82 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "621a439c-e6ba-5004-8a7b-274dd8f7f4fc")
 	)
 	(label "USB_FS_N"
 		(at 311.15 123.19 0)
@@ -9856,16 +9796,6 @@
 		)
 		(uuid "a6298acc-5307-48a3-9f2d-1ea2b7f3aba8")
 	)
-	(label "CAN_ISO_5V"
-		(at 147.32 193.04 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "a8b7c68e-e663-5242-8d3c-ce4addd93dbe")
-	)
 	(label "PROG_D+"
 		(at 350.52 111.76 0)
 		(effects
@@ -9885,16 +9815,6 @@
 			(justify left bottom)
 		)
 		(uuid "abe860c0-6c61-5827-b490-5a209acd9cfe")
-	)
-	(label "CANGND"
-		(at 147.32 210.82 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "aeb72931-e3c6-55f5-b4c0-76b4107f07d0")
 	)
 	(label "TWAI_RX"
 		(at 36.83 71.12 0)
@@ -10045,6 +9965,640 @@
 			(justify left bottom)
 		)
 		(uuid "ff125ff7-2356-416d-be77-a3ffba36d93f")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 116.84 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3044061-2b83-463c-8618-94c08db73467")
+		(property "Reference" "#FLG07"
+			(at 121.92 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 121.92 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8dd6c07e-f4fa-46ea-b893-9df15ad3590d")
+		)
+		(instances
+			(project "display"
+				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 116.84 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7496b01b-ff4a-4cab-97d0-9d52b83f0514")
+		(property "Reference" "#FLG06"
+			(at 121.92 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 121.92 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef5a2a68-a889-4624-9735-4c7e95deb08a")
+		)
+		(instances
+			(project "display"
+				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 157.48 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c70ebc6c-6b8e-4e40-8341-c418c88f8519")
+		(property "Reference" "#FLG05"
+			(at 162.56 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 162.56 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ceb9809b-3b42-4ec8-9b35-51f60e64102c")
+		)
+		(instances
+			(project "display"
+				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead_Small")
+		(at 182.88 208.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b9984c6-1a5e-499f-bc1f-620845fb6585")
+		(property "Reference" "FB2"
+			(at 182.88 205.232 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.8kΩ@100MHz"
+			(at 182.88 211.074 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 182.88 210.058 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=BLM15HD182SN1D"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 1.8 kohm at 100 MHz"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.172"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Murata-Electronics/BLM15HD182SN1D"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "81-BLM15HD182SN1D"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.14"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/murata-electronics/BLM15HD182SN1D/1948302"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "490-5196-1-ND"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Confirm price and stock"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "UK indexed prices at qty 1"
+			(at 182.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Murata"
+			(at 182.88 208.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "BLM15HD182SN1D"
+			(at 182.88 208.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6827e8e0-de2f-48dd-ae84-e20276b3527d")
+		)
+		(pin "2"
+			(uuid "4b503dad-d70d-46e2-ad3a-717cdc3df6fb")
+		)
+		(instances
+			(project "display"
+				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
+					(reference "FB2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead_Small")
+		(at 182.88 195.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d3027a5-c1c2-4447-9cba-21270c8be6f7")
+		(property "Reference" "FB1"
+			(at 182.88 192.532 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.8kΩ@100MHz"
+			(at 182.88 198.374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 182.88 197.358 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=BLM15HD182SN1D"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 1.8 kohm at 100 MHz"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.172"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Murata-Electronics/BLM15HD182SN1D"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "81-BLM15HD182SN1D"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.14"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/murata-electronics/BLM15HD182SN1D/1948302"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "490-5196-1-ND"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Confirm price and stock"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "UK indexed prices at qty 1"
+			(at 182.88 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Murata"
+			(at 182.88 195.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "BLM15HD182SN1D"
+			(at 182.88 195.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c071261f-5a01-4e8b-9b8d-5a4a6d9eab0f")
+		)
+		(pin "2"
+			(uuid "721e8960-4841-450f-9ac3-a8bb64d5f5b5")
+		)
+		(instances
+			(project "display"
+				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
+					(reference "FB1")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -10204,95 +10758,13 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 71.12 203.2 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "09f83808-9282-487f-b157-3996b111dfb4")
-		(property "Reference" "R49"
-			(at 68.58 201.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 68.58 204.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 71.12 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 71.12 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6277ee83-041e-45cd-befd-a2fe83aa428c")
-		)
-		(pin "2"
-			(uuid "7221a6b5-d1f6-46cf-b41a-aae0fdccd13a")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint_Small")
 		(at 60.96 231.14 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10672,7 +11144,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 106.68 231.14 0)
+		(at 121.92 231.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10682,7 +11154,7 @@
 		(dnp no)
 		(uuid "14ba8bd7-10ca-4afa-8434-b14c36ebb3c8")
 		(property "Reference" "R50"
-			(at 109.22 229.87 0)
+			(at 124.46 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10693,7 +11165,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 109.22 232.41 0)
+			(at 124.46 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10704,7 +11176,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 106.68 231.14 0)
+			(at 121.92 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10715,7 +11187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 231.14 0)
+			(at 121.92 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10726,7 +11198,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 106.68 231.14 0)
+			(at 121.92 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11927,7 +12399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 50.8 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -11938,7 +12410,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012205031.pdf"
 			(at 50.8 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -11949,7 +12421,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 16 V"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012205031"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012205031"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012205031"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.07"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012205031/5453381"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-7526-1-ND"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 50.8 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12082,7 +12675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 127 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12093,7 +12686,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012205031.pdf"
 			(at 127 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12104,7 +12697,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 16 V"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012205031"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012205031"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012205031"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.07"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012205031/5453381"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-7526-1-ND"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 127 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12216,7 +12930,7 @@
 		(dnp no)
 		(uuid "4fb47153-041e-4ea4-90eb-831d8d3f5139")
 		(property "Reference" "FL1"
-			(at 132.08 210.82 0)
+			(at 132.08 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12226,7 +12940,7 @@
 			)
 		)
 		(property "Value" "744242510"
-			(at 132.08 213.36 0)
+			(at 132.08 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12994,7 +13708,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13293,7 +14007,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13409,7 +14123,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -13420,7 +14134,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 10 V"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012207026"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.278"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012207026"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.28"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012207026/5453513"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-7658-1-ND"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 147.32 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 147.32 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14403,7 +15238,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 30.48 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14414,7 +15249,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 10 V"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012207026"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.278"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012207026"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.28"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012207026/5453513"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-7658-1-ND"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 30.48 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 30.48 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14827,7 +15783,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -15868,87 +16824,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 116.84 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bab32d30-6152-47a1-a038-88d4e3eb64f2")
-		(property "Reference" "C50"
-			(at 119.38 201.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 119.38 204.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 116.84 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 116.84 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "042770bb-9ff3-4e8d-bb6a-050870462b84")
-		)
-		(pin "1"
-			(uuid "78181d66-8a0e-4cfd-945d-666123d05357")
-		)
-		(instances
-			(project "display"
-				(path "/138528cf-966a-3dce-c3d5-b8918178fdb7"
-					(reference "C50")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 267.97 154.94 0)
 		(unit 1)
@@ -16376,7 +17251,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "220n"
 			(at 139.7 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16398,7 +17273,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206073.pdf"
 			(at 137.16 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -16409,7 +17284,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 25 V"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012206073"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.08"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012206073/5454618"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "732-7991-1-ND"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" ""
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" ""
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" ""
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 137.16 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 137.16 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17041,7 +18037,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:ISOW1044DFMR")
+		(lib_id "display:ADM3057EBRWZ-RL")
 		(at 88.9 193.04 0)
 		(unit 1)
 		(body_style 1)
@@ -17062,7 +18058,7 @@
 				)
 			)
 		)
-		(property "Value" "ISOW1044DFMR"
+		(property "Value" "ADM3057EBRWZ-RL"
 			(at 88.9 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17083,7 +18079,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/isow1044.pdf"
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf"
 			(at 88.9 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -17094,7 +18090,7 @@
 				)
 			)
 		)
-		(property "Description" "Isolated CAN FD Transceiver, Integrated DC-DC Converter, 5Mbps, Reinforced Isolation,  SOIC-20W"
+		(property "Description" "Isolated CAN FD transceiver with integrated DC-DC, 3 kV RMS, SOIC-20W"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17105,7 +18101,7 @@
 				)
 			)
 		)
-		(property "MFN" ""
+		(property "MFN" "Analog Devices"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17116,7 +18112,7 @@
 				)
 			)
 		)
-		(property "MFP" ""
+		(property "MFP" "ADM3057EBRWZ-RL"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17127,7 +18123,7 @@
 				)
 			)
 		)
-		(property "S1PN" ""
+		(property "S1PN" "505-ADM3057EBRWZ-RLCT-ND"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17138,7 +18134,7 @@
 				)
 			)
 		)
-		(property "S1PL" ""
+		(property "S1PL" "https://www.digikey.co.uk/en/products/detail/analog-devices-inc/ADM3057EBRWZ-RL/9806040"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17149,7 +18145,7 @@
 				)
 			)
 		)
-		(property "S1PC" ""
+		(property "S1PC" "13.91"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17204,7 +18200,73 @@
 				)
 			)
 		)
-		(property "Sourced" ""
+		(property "Sourced" "DigiKey UK cut tape for logger U22 and display U3."
+			(at 88.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltSupplier" "Farnell UK"
+			(at 88.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltPN" "4031582"
+			(at 88.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltLink" "https://uk.farnell.com/analog-devices/adm3057ebrwz/transceiver-12mbps-1tx-rx-5v-wsoic/dp/4031582"
+			(at 88.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "DigiKey UK cut tape"
+			(at 88.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ADM3057EBRWZ-RL"
+			(at 88.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17307,7 +18369,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 38.1 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17329,7 +18391,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206095.pdf"
 			(at 40.64 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17340,7 +18402,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 50 V"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012206095"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012206095"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.07"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012206095/5453868"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-8013-1-ND"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 40.64 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 40.64 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17490,7 +18673,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206095.pdf"
 			(at 60.96 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17501,7 +18684,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 50 V"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012206095"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012206095"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.07"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012206095/5453868"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-8013-1-ND"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 60.96 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 60.96 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17734,7 +19038,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206095.pdf"
 			(at 106.68 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17745,7 +19049,128 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor, X7R 50 V"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012206095"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012206095"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.07"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/w%C3%BCrth-elektronik/885012206095/5453868"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-8013-1-ND"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 106.68 203.2 0)
 			(hide yes)
 			(show_name no)

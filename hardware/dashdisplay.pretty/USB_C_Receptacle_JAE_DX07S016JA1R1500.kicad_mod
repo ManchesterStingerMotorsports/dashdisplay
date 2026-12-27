@@ -239,10 +239,10 @@
 		(roundrect_rratio 0.25)
 		(uuid "fc60b0e0-e674-4f94-ab94-6681887551bb")
 	)
-	(pad "" np_thru_hole oval
-		(at 3 -1.95)
-		(size 0.85 0.6)
-		(drill oval 0.85 0.6)
+	(pad "" np_thru_hole circle
+		(at 3 -1.90)
+		(size 0.85 0.85)
+		(drill 0.85)
 		(layers "*.Cu" "*.Mask")
 		(uuid "5cc8c04e-d512-42fc-9213-f558c7883421")
 	)

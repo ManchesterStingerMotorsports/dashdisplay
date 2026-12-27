@@ -2628,6 +2628,78 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "datalogger:M.2_Washer"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at -0.254 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "M.2 Washer"
+				(at 0.254 -8.636 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M.2_Washer_0_1"
+				(circle (center 0 0) (radius 3.81) (stroke (width 0.254) (type default)) (fill (type none)))
+				(circle (center 0 0) (radius 1.6764) (stroke (width 0.254) (type default)) (fill (type none)))
+			)
+			(embedded_fonts no)
+		)
 		(symbol "datalogger:SolderNut"
 			(pin_numbers
 				(hide yes)
@@ -4366,6 +4438,170 @@
 		(uuid "f6662114-e94f-4466-8b01-5f4d76363a86")
 	)
 	(symbol
+		(lib_id "datalogger:M.2_Washer")
+		(at 260.35 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e8ce173-2ab1-4e58-aecb-55af0ea0d93b")
+		(property "Reference" "M3"
+			(at 267.97 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M.2 Washer"
+			(at 267.97 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vital-parts.co.uk/stainless-steel-2xd-form-a-flat-washers-din-125a/28929-wa125-m2-a2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M2 Form A flat washer, 2.2 mm ID, 5 mm OD, 0.30 mm thick, A2 stainless steel"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Assembly hardware"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Install between the M1 screw head and the SSD mounting tab."
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "WA125-M2-A2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Vital Parts"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltSupplier" "Vital Parts"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltPN" "WA125-M2-A2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltLink" "https://www.vital-parts.co.uk/stainless-steel-2xd-form-a-flat-washers-din-125a/28929-wa125-m2-a2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
+					(reference "M3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "datalogger:LED_Datalogger")
 		(at 201.93 68.58 90)
 		(unit 1)
@@ -4409,7 +4645,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://optoelectronics.liteon.com/upload/download/DS22-2000-226/LTST-S270KGKT.pdf"
+		(property "Datasheet" "https://www.liteon.com/upload/download/DS22-2000-226/LTST-C190KGKT.pdf"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4420,7 +4656,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Green top-emitting LED, 0603"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4431,7 +4667,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey "
+		(property "MFN" "Lite-On"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4442,7 +4678,7 @@
 				)
 			)
 		)
-		(property "Field5" "LTST-S270KGKT"
+		(property "MFP" "LTST-C190KGKT"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4453,7 +4689,7 @@
 				)
 			)
 		)
-		(property "Field6" "SML-A12M8TT86N"
+		(property "S1PC" "0.112"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4464,7 +4700,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/LITEON/LTST-C190KGKT?qs=205qCy6M2Q%252BAdcgwUZktqw%3D%3D"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4475,7 +4711,7 @@
 				)
 			)
 		)
-		(property "Field8" "650263301"
+		(property "S1PN" "859-LTST-C190KGKT"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4486,7 +4722,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	Green 572nm LED Indication - Discrete 2.2V 2-SMD, No Lead"
+		(property "S2PC" "0.12"
+			(at 201.93 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/liteon/LTST-C190KGKT/386815"
+			(at 201.93 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "160-1435-1-ND"
+			(at 201.93 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 201.93 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 201.93 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4556,7 +4847,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4567,7 +4858,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4578,7 +4869,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFN" "Würth Elektronik"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4589,7 +4880,7 @@
 				)
 			)
 		)
-		(property "Field5" "490-14381-1-ND"
+		(property "MFP" "885012207026"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4600,7 +4891,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "S1PC" "0.167"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4611,7 +4902,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026?qs=0KOYDY2FL2%252BbyjoefDRBPw%3D%3D"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4622,7 +4913,7 @@
 				)
 			)
 		)
-		(property "Field8" "111893011"
+		(property "S1PN" "710-885012207026"
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4633,7 +4924,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "S2PC" "0.696"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/885012207026/cap-mlcc-10uf-10v-0805/dp/4261503"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4261503"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 152.4 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending Farnell UK minimum order 5."
 			(at 152.4 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4780,7 +5126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4791,7 +5137,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4802,7 +5148,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFN" "Würth Elektronik"
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4813,7 +5159,7 @@
 				)
 			)
 		)
-		(property "Field5" "490-14381-1-ND"
+		(property "MFP" "885012207026"
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4824,7 +5170,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "S1PC" "0.167"
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4835,7 +5181,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026?qs=0KOYDY2FL2%252BbyjoefDRBPw%3D%3D"
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4846,7 +5192,7 @@
 				)
 			)
 		)
-		(property "Field8" "111893011"
+		(property "S1PN" "710-885012207026"
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4857,7 +5203,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "S2PC" "0.696"
+			(at 46.99 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/885012207026/cap-mlcc-10uf-10v-0805/dp/4261503"
+			(at 46.99 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4261503"
+			(at 46.99 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 46.99 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 46.99 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending Farnell UK minimum order 5."
 			(at 46.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4938,7 +5339,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Test point"
 			(at 208.28 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4949,7 +5350,7 @@
 				)
 			)
 		)
-		(property "Field4" "nf"
+		(property "UnitsPerRef" "0"
 			(at 208.28 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4960,40 +5361,7 @@
 				)
 			)
 		)
-		(property "Field5" "nf"
-			(at 208.28 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "nf"
-			(at 208.28 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "nf"
-			(at 208.28 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "Test point"
+		(property "Sourced" "PCB test pad"
 			(at 208.28 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5291,7 +5659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5302,7 +5670,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5313,7 +5681,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5324,7 +5692,7 @@
 				)
 			)
 		)
-		(property "Field5" "9239235"
+		(property "MFP" "RC0402FR-071KL"
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5335,7 +5703,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA EUROPE GMBH"
+		(property "S1PC" "0.075"
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5346,7 +5714,7 @@
 				)
 			)
 		)
-		(property "Field6" "RK73H1ETTP1001F"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-071KL?qs=V1yeUXFNrknDEmWLmm5v6g%3D%3D"
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5357,7 +5725,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 1K M1005 1% 63mW"
+		(property "S1PN" "603-RC0402FR-071KL"
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5368,7 +5736,62 @@
 				)
 			)
 		)
-		(property "Field8" "125049511"
+		(property "S2PC" "0.08"
+			(at 201.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-071KL/726513"
+			(at 201.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-1.00KLRCT-ND"
+			(at 201.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 201.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 201.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 201.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5447,7 +5870,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Shielded power inductor, 2.2 µH"
 			(at 101.6 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5458,7 +5881,7 @@
 				)
 			)
 		)
-		(property "Field6" "SRP5030CC-2R2M"
+		(property "MFN" "Bourns"
 			(at 101.6 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5469,7 +5892,7 @@
 				)
 			)
 		)
-		(property "Field7" "Bourns"
+		(property "MFP" "SRP5030CC-2R2M"
 			(at 101.6 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5480,7 +5903,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Inductor, SMT, 2520, 2u2, IRMS=7A, ISAT=8A, DCR=0.032R"
+		(property "S1PC" "0.56"
 			(at 101.6 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5491,7 +5914,84 @@
 				)
 			)
 		)
-		(property "Field5" "SRP5030CC-2R2M"
+		(property "S1PL" "https://www.digikey.co.uk/en/products/detail/bourns-inc/SRP5030CC-2R2M/21263784"
+			(at 101.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "118-SRP5030CC-2R2MCT-ND"
+			(at 101.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.548"
+			(at 101.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/bourns/srp5030cc-2r2m/power-inductor-smd-2-2uh-7a/dp/4242169"
+			(at 101.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4242169"
+			(at 101.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 101.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "DigiKey UK"
+			(at 101.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Farnell UK minimum order 5."
 			(at 101.6 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5638,7 +6138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 119.38 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5649,7 +6149,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 119.38 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5660,7 +6160,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 119.38 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5671,7 +6171,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
+		(property "MFP" "RC0402FR-0710KL"
 			(at 119.38 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5682,7 +6182,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PC" "0.075"
 			(at 119.38 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5693,7 +6193,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR01MZPF1002"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-0710KL?qs=I1mnnYJTTsxUoNwrUsQExA%3D%3D"
 			(at 119.38 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5704,7 +6204,73 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 10K M1005 1% 63mW"
+		(property "S1PN" "603-RC0402FR-0710KL"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-0710KL/726523"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-10.0KLRCT-ND"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 119.38 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5774,7 +6340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012205018.pdf"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5785,7 +6351,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5796,7 +6362,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "Würth Elektronik"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5807,7 +6373,7 @@
 				)
 			)
 		)
-		(property "Field5" "2611911"
+		(property "MFP" "885012205018"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5818,7 +6384,7 @@
 				)
 			)
 		)
-		(property "Field6" "RM EMK105 B7104KV-F"
+		(property "S1PC" "0.075"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5829,7 +6395,7 @@
 				)
 			)
 		)
-		(property "Field7" "TAIYO YUDEN EUROPE GMBH"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012205018?qs=0KOYDY2FL2%2Fs8Er6njybdg%3D%3D"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5840,7 +6406,7 @@
 				)
 			)
 		)
-		(property "Field8" "110091611"
+		(property "S1PN" "710-885012205018"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5851,7 +6417,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	0.1uF 10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "S2PC" "0.08"
+			(at 233.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012205018/5453368"
+			(at 233.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-7513-1-ND"
+			(at 233.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 233.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 233.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5921,7 +6542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -5932,7 +6553,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -5943,7 +6564,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -5954,7 +6575,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
+		(property "MFP" "RC0402FR-07100KL"
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -5965,7 +6586,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR01MZPF1003"
+		(property "S1PC" "0.075"
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -5976,7 +6597,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-07100KL?qs=mnq%2FyloZIXzTlUn7JAHSWg%3D%3D"
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -5987,7 +6608,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 100K M1005 1% 63mW"
+		(property "S1PN" "603-RC0402FR-07100KL"
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -5998,7 +6619,62 @@
 				)
 			)
 		)
-		(property "Field8" ""
+		(property "S2PC" "0.08"
+			(at 88.9 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-07100KL/726526"
+			(at 88.9 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-100KLRCT-ND"
+			(at 88.9 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 88.9 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 88.9 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 88.9 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -6068,7 +6744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6079,7 +6755,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6090,7 +6766,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6101,7 +6777,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "MFP" "RC0402FR-072K2L"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6112,7 +6788,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "S1PC" "0.082"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6123,7 +6799,84 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 2.2K M1005 1% 63mW"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-072K2L?qs=YUgVZYePFqCtk4LkRUkHoA%3D%3D"
+			(at 119.38 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "603-RC0402FR-072K2L"
+			(at 119.38 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 119.38 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-072K2L/726553"
+			(at 119.38 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-2.20KLRCT-ND"
+			(at 119.38 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 119.38 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 119.38 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6203,7 +6956,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "32.768 kHz oscillator"
 			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6214,7 +6967,7 @@
 				)
 			)
 		)
-		(property "Field5" "ASEK-32.768KHZ-L-R-T"
+		(property "MFN" "Abracon"
 			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6225,7 +6978,7 @@
 				)
 			)
 		)
-		(property "Field6" "ASEK-32.768KHZ-L-R-T"
+		(property "MFP" "ASEK-32.768KHZ-L-R-T"
 			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6236,7 +6989,7 @@
 				)
 			)
 		)
-		(property "Field7" "abracon"
+		(property "S1PC" "1.4"
 			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6247,7 +7000,117 @@
 				)
 			)
 		)
-		(property "Part Description" "32KHz Xtal oscilator"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/ABRACON/ASEK-32.768KHz-LRT?qs=iFuT%252BolKbR5DTDRr%2F%2FFdRg%3D%3D"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "815-ASEK-32.7K-LRT"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.56"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/abracon-llc/ASEK-32-768KHZ-L-R-T/2001365"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "535-ASEK-32.768KHZ-L-R-TCT-ND"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Mouser lists ASEK-32.768KHz-LRT. DigiKey lists the same part as ASEK-32.768KHZ-L-R-T."
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltSupplier" "Farnell UK"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltPN" "2467903"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltLink" "https://uk.farnell.com/abracon/asek-32-768khz-l-r-t/osc-32-768khz-3-2-x-2-5mm-lvcmos/dp/2467903"
 			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6323,7 +7186,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6334,7 +7197,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6345,7 +7208,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFN" "Würth Elektronik"
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6356,7 +7219,7 @@
 				)
 			)
 		)
-		(property "Field5" "490-14381-1-ND"
+		(property "MFP" "885012207026"
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6367,7 +7230,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "S1PC" "0.167"
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6378,7 +7241,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026?qs=0KOYDY2FL2%252BbyjoefDRBPw%3D%3D"
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6389,7 +7252,7 @@
 				)
 			)
 		)
-		(property "Field8" "111893011"
+		(property "S1PN" "710-885012207026"
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6400,7 +7263,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "S2PC" "0.696"
+			(at 38.1 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/885012207026/cap-mlcc-10uf-10v-0805/dp/4261503"
+			(at 38.1 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4261503"
+			(at 38.1 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 38.1 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 38.1 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending Farnell UK minimum order 5."
 			(at 38.1 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6469,7 +7387,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP3441-L.pdf"
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/AP3441.pdf"
 			(at 73.66 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6480,7 +7398,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "3 A synchronous buck converter"
 			(at 73.66 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6491,7 +7409,7 @@
 				)
 			)
 		)
-		(property "Field5" "AP3441SHE-7B"
+		(property "MFN" "Diodes Incorporated"
 			(at 73.66 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6502,7 +7420,7 @@
 				)
 			)
 		)
-		(property "Field6" "AP3441SHE-7B"
+		(property "MFP" "AP3441SHE-7B"
 			(at 73.66 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6513,7 +7431,7 @@
 				)
 			)
 		)
-		(property "Field7" "Diodes"
+		(property "S1PC" "0.314"
 			(at 73.66 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6524,7 +7442,84 @@
 				)
 			)
 		)
-		(property "Part Description" "3A DC-DC converter"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Diodes-Incorporated/AP3441SHE-7B?qs=wUXugUrL1qwsM8sMU6r4Ag%3D%3D"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "621-AP3441SHE-7B"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.32"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/diodes-incorporated/AP3441SHE-7B/9765636"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "AP3441SHE-7BDICT-ND"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Mouser UK cut tape. DigiKey UK cut tape also available."
 			(at 73.66 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6615,7 +7610,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012205018.pdf"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6626,7 +7621,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6637,7 +7632,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "Würth Elektronik"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6648,7 +7643,7 @@
 				)
 			)
 		)
-		(property "Field5" "2611911"
+		(property "MFP" "885012205018"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6659,7 +7654,7 @@
 				)
 			)
 		)
-		(property "Field6" "RM EMK105 B7104KV-F"
+		(property "S1PC" "0.075"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6670,7 +7665,7 @@
 				)
 			)
 		)
-		(property "Field7" "TAIYO YUDEN EUROPE GMBH"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012205018?qs=0KOYDY2FL2%2Fs8Er6njybdg%3D%3D"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6681,7 +7676,7 @@
 				)
 			)
 		)
-		(property "Field8" "110091611"
+		(property "S1PN" "710-885012205018"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6692,7 +7687,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	0.1uF 10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "S2PC" "0.08"
+			(at 55.88 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012205018/5453368"
+			(at 55.88 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-7513-1-ND"
+			(at 55.88 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 55.88 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 55.88 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
 			(at 55.88 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6762,7 +7812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6773,7 +7823,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6784,7 +7834,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFN" "Würth Elektronik"
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6795,7 +7845,7 @@
 				)
 			)
 		)
-		(property "Field5" "490-14381-1-ND"
+		(property "MFP" "885012207026"
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6806,7 +7856,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "S1PC" "0.167"
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6817,7 +7867,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026?qs=0KOYDY2FL2%252BbyjoefDRBPw%3D%3D"
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6828,7 +7878,7 @@
 				)
 			)
 		)
-		(property "Field8" "111893011"
+		(property "S1PN" "710-885012207026"
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6839,7 +7889,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "S2PC" "0.696"
+			(at 132.08 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/885012207026/cap-mlcc-10uf-10v-0805/dp/4261503"
+			(at 132.08 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4261503"
+			(at 132.08 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 132.08 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 132.08 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending Farnell UK minimum order 5."
 			(at 132.08 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7102,7 +8207,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
@@ -7141,7 +8246,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vital-parts.co.uk/flanged-torx-socket-button-screws-iso-7380-2/6061-ftbs73802-m2-3-a2"
 			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7152,7 +8257,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "M2 x 3 mm, 0.4 mm pitch, flanged Torx button head, A2 stainless steel"
 			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7163,7 +8268,84 @@
 				)
 			)
 		)
-		(property "Part Description" "M.2 Screw"
+		(property "UnitsPerRef" "1"
+			(at 260.35 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Assembly hardware"
+			(at 260.35 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Fit with M3 washer under the head."
+			(at 260.35 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "FTBS73802-M2-3-A2"
+			(at 260.35 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Vital Parts"
+			(at 260.35 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltSupplier" "Vital Parts"
+			(at 260.35 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltPN" "FTBS73802-M2-3-A2"
+			(at 260.35 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltLink" "https://www.vital-parts.co.uk/flanged-torx-socket-button-screws-iso-7380-2/6061-ftbs73802-m2-3-a2"
 			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7282,7 +8464,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7nF"
+		(property "Value" "470pF"
 			(at 112.141 172.593 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7304,7 +8486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012205059.pdf"
 			(at 109.22 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -7315,7 +8497,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "SSD buck feed-forward, X7R 50 V"
 			(at 109.22 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -7326,7 +8508,117 @@
 				)
 			)
 		)
-		(property "Part Description" "4.7nF capacitor 0402"
+		(property "MFN" "Würth Elektronik"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "885012205059"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.075"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012205059?qs=0KOYDY2FL28ibAFin8dGAg%3D%3D"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-885012205059"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012205059/5453409"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-7554-1-ND"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 109.22 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending. DigiKey UK single-piece cut tape price."
 			(at 109.22 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -7550,7 +8842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7561,7 +8853,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7572,7 +8864,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFN" "Würth Elektronik"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7583,7 +8875,7 @@
 				)
 			)
 		)
-		(property "Field5" "490-14381-1-ND"
+		(property "MFP" "885012207026"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7594,7 +8886,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "S1PC" "0.167"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7605,7 +8897,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026?qs=0KOYDY2FL2%252BbyjoefDRBPw%3D%3D"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7616,7 +8908,7 @@
 				)
 			)
 		)
-		(property "Field8" "111893011"
+		(property "S1PN" "710-885012207026"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7627,7 +8919,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "S2PC" "0.696"
+			(at 142.24 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/885012207026/cap-mlcc-10uf-10v-0805/dp/4261503"
+			(at 142.24 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4261503"
+			(at 142.24 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 142.24 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 142.24 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending Farnell UK minimum order 5."
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7774,7 +9121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1-2199119-5.html"
 			(at 161.29 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7785,7 +9132,7 @@
 				)
 			)
 		)
-		(property "Description" "M.2 Socket 3 Mechanical Key M"
+		(property "Description" "M.2 Socket 3 Key M, 67 contacts, 3.2 mm height, 15 µin gold"
 			(at 161.29 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7796,7 +9143,7 @@
 				)
 			)
 		)
-		(property "Field5" "MTSSD03-67MSW337"
+		(property "MFN" "TE Connectivity"
 			(at 161.29 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7807,7 +9154,7 @@
 				)
 			)
 		)
-		(property "Field6" "MTSSD03-67MSW337"
+		(property "MFP" "1-2199119-5"
 			(at 161.29 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7818,7 +9165,7 @@
 				)
 			)
 		)
-		(property "Field7" "MTCONN"
+		(property "S1PC" "1.61"
 			(at 161.29 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7829,7 +9176,117 @@
 				)
 			)
 		)
-		(property "Part Description" "M.2 M Key connector"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TE-Connectivity/1-2199119-5?qs=I%252B29QTDM1GP0ILu4VIo%252BOQ%3D%3D"
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "571-1-2199119-5"
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.65"
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/te-connectivity-amp-connectors/1-2199119-5/4208909"
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "A115902CT-ND"
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Mouser UK listed 13443. DigiKey UK listed cut tape."
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltSupplier" ""
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltPN" ""
+			(at 161.29 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltLink" ""
 			(at 161.29 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8142,7 +9599,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
@@ -8181,7 +9638,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/7d98e7542ab5d48c53e30579bc76ef79.pdf?productCode=C5301777"
 			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8192,7 +9649,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "M2 x 0.4 threaded SMT standoff, 1.5 mm support height, 5.56 mm OD, 1.53 mm pilot"
 			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8203,7 +9660,84 @@
 				)
 			)
 		)
-		(property "Part Description" "Solder nut for M.2 slot"
+		(property "UnitsPerRef" "1"
+			(at 259.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Assembly hardware"
+			(at 259.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Finished PCB thickness at least 1.53 mm and finished hole 3.73 to 3.81 mm."
+			(at 259.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltLink" "https://www.lcsc.com/product-detail/C5301777.html"
+			(at 259.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltPN" "C5301777"
+			(at 259.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltSupplier" "LCSC"
+			(at 259.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "SMTSOM215BTR"
+			(at 259.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "YIYUAN"
 			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8267,7 +9801,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8278,7 +9812,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8289,7 +9823,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFN" "Würth Elektronik"
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8300,7 +9834,7 @@
 				)
 			)
 		)
-		(property "Field5" "490-14381-1-ND"
+		(property "MFP" "885012207026"
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8311,7 +9845,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "S1PC" "0.167"
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8322,7 +9856,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026?qs=0KOYDY2FL2%252BbyjoefDRBPw%3D%3D"
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8333,7 +9867,7 @@
 				)
 			)
 		)
-		(property "Field8" "111893011"
+		(property "S1PN" "710-885012207026"
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8344,7 +9878,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "S2PC" "0.696"
+			(at 162.56 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/885012207026/cap-mlcc-10uf-10v-0805/dp/4261503"
+			(at 162.56 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4261503"
+			(at 162.56 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 162.56 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 162.56 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending Farnell UK minimum order 5."
 			(at 162.56 172.72 0)
 			(hide yes)
 			(show_name no)

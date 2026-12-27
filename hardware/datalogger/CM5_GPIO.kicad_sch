@@ -134,7 +134,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_02x01"
+		(symbol "datalogger:Samtec_TLW_102_06_T_S"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -208,7 +208,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(property "ki_fp_filters" "Connector*:*_2x??_* Samtec_TLW-102-06-T-S"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -219,7 +219,7 @@
 					)
 				)
 			)
-			(symbol "Conn_02x01_1_1"
+			(symbol "Samtec_TLW_102_06_T_S_1_1"
 				(rectangle
 					(start -1.27 1.27)
 					(end 3.81 -1.27)
@@ -837,7 +837,7 @@
 					)
 				)
 			)
-			(property "Field4" "Amphenol"
+			(property "MFN" "Amphenol FCI"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -847,7 +847,7 @@
 					)
 				)
 			)
-			(property "Field5" "2x 10164227-1001A1RLF"
+			(property "Receptacles" "2x 10164227-1001A1RLF"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4773,7 +4773,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.hirose.com/en/product/document?clcode=&productname=&series=DM3&documenttype=Catalog&lang=en&documentid=D49662_en"
+			(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5033981892"
 				(at 2.54 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4806,7 +4806,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "microSD*"
+			(property "ki_fp_filters" "microSD* SDCARD_MOLEX_503398-1892"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8821,7 +8821,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power Switch/Driver 1:1 N-Channel 1A TSOT-23-5"
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8832,7 +8832,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "Richtek"
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8843,7 +8843,7 @@
 				)
 			)
 		)
-		(property "Field5" "	2545875"
+		(property "MFP" "RT9742GGJ5"
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8854,7 +8854,7 @@
 				)
 			)
 		)
-		(property "Field6" "RT9742GGJ5"
+		(property "S1PC" "0.343"
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8865,7 +8865,7 @@
 				)
 			)
 		)
-		(property "Field7" "RichTek"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Richtek/RT9742GGJ5?qs=amGC7iS6iy%2FZU2tAnLZxIA%3D%3D"
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8876,7 +8876,7 @@
 				)
 			)
 		)
-		(property "Field8" "USWI00166"
+		(property "S1PN" "835-RT9742GGJ5"
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8887,7 +8887,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	Power Switch/Driver 1:1 N-Channel 1A TSOT-23-5"
+		(property "S2PC" "0.35"
+			(at 240.03 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/richtek-usa-inc/RT9742GGJ5/5880519"
+			(at 240.03 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "1028-1436-1-ND"
+			(at 240.03 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 240.03 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 240.03 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 240.03 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -9041,7 +9096,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://docs.rs-online.com/6965/A700000009552059.pdf"
 			(at 255.27 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -9052,7 +9107,7 @@
 				)
 			)
 		)
-		(property "Description" "RaspberryPi Compute module 5"
+		(property "Description" "CM5 carrier receptacle, 100 contacts, 1.5 mm stack"
 			(at 113.03 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9063,8 +9118,9 @@
 				)
 			)
 		)
-		(property "Field4" "Amphenol"
+		(property "MFN" "Amphenol FCI"
 			(at 113.03 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9073,41 +9129,118 @@
 				)
 			)
 		)
-		(property "Field5" "2x 10164227-1001A1RLF"
+		(property "MFP" "10164227-1001A1RLF"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "1.4"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Amphenol-FCI/10164227-1001A1RLF?qs=MyNHzdoqoQIc%2Fqhi8q%2FTOw%3D%3D"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "649-01642271001A1RLF"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.57"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/amphenol-communications-solutions/10164227-1001a1rlf/mezzanine-conn-rcpt-100pos-2row/dp/4137104"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4137104"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "2"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Two per carrier. Select CM5 variant and standoffs separately."
+			(at 113.03 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Receptacles" "2x 10164227-1001A1RLF"
 			(at 113.03 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "2x 10164227-1001A1RLF"
-			(at 113.03 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "Hirose"
-			(at 113.03 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "	100 Position Connector Receptacle, Center Strip Contacts Surface Mount Gold"
-			(at 113.03 80.01 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9769,7 +9902,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012207026.pdf"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9780,7 +9913,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, X7R 10 V"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9791,7 +9924,7 @@
 				)
 			)
 		)
-		(property "Field5" "490-14381-1-ND"
+		(property "MFN" "Würth Elektronik"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9802,7 +9935,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFP" "885012207026"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9813,7 +9946,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "S1PC" "0.167"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9824,7 +9957,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012207026?qs=0KOYDY2FL2%252BbyjoefDRBPw%3D%3D"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9835,7 +9968,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "S1PN" "710-885012207026"
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9846,7 +9979,62 @@
 				)
 			)
 		)
-		(property "Field8" "111893011"
+		(property "S2PC" "0.696"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/885012207026/cap-mlcc-10uf-10v-0805/dp/4261503"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "4261503"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending Farnell UK minimum order 5."
 			(at 210.82 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10070,7 +10258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://optoelectronics.liteon.com/upload/download/DS22-2000-226/LTST-S270KGKT.pdf"
+		(property "Datasheet" "https://www.liteon.com/upload/download/DS22-2000-226/LTST-C190KGKT.pdf"
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10081,7 +10269,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Green top-emitting LED, 0603"
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10092,7 +10280,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey "
+		(property "MFN" "Lite-On"
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10103,7 +10291,7 @@
 				)
 			)
 		)
-		(property "Field5" "LTST-S270KGKT"
+		(property "MFP" "LTST-C190KGKT"
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10114,7 +10302,7 @@
 				)
 			)
 		)
-		(property "Field6" "SML-A12M8TT86N"
+		(property "S1PC" "0.112"
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10125,7 +10313,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/LITEON/LTST-C190KGKT?qs=205qCy6M2Q%252BAdcgwUZktqw%3D%3D"
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10136,7 +10324,7 @@
 				)
 			)
 		)
-		(property "Field8" "650263301"
+		(property "S1PN" "859-LTST-C190KGKT"
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10147,7 +10335,62 @@
 				)
 			)
 		)
-		(property "Part Description" "	Green 572nm LED Indication - Discrete 2.2V 2-SMD, No Lead"
+		(property "S2PC" "0.12"
+			(at 157.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/liteon/LTST-C190KGKT/386815"
+			(at 157.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "160-1435-1-ND"
+			(at 157.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 157.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 157.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 157.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10217,7 +10460,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10228,7 +10471,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10239,7 +10482,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10250,7 +10493,7 @@
 				)
 			)
 		)
-		(property "Field5" "9239235"
+		(property "MFP" "RC0402FR-071KL"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10261,7 +10504,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA EUROPE GMBH"
+		(property "S1PC" "0.075"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10272,7 +10515,7 @@
 				)
 			)
 		)
-		(property "Field6" "RK73H1ETTP1001F"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-071KL?qs=V1yeUXFNrknDEmWLmm5v6g%3D%3D"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10283,7 +10526,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 1K M1005 1% 63mW"
+		(property "S1PN" "603-RC0402FR-071KL"
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10294,7 +10537,62 @@
 				)
 			)
 		)
-		(property "Field8" "125049511"
+		(property "S2PC" "0.08"
+			(at 157.48 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-071KL/726513"
+			(at 157.48 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-1.00KLRCT-ND"
+			(at 157.48 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 157.48 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 157.48 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10364,7 +10662,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10375,7 +10673,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Zero-ohm link"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10386,7 +10684,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10397,7 +10695,7 @@
 				)
 			)
 		)
-		(property "Field5" "9233750"
+		(property "MFP" "RC0805JR-070RL"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10408,7 +10706,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PC" "0.075"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10419,7 +10717,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR10EZPJ000"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0805JR-070RL?qs=3ldFlDWnkKyEhdaPjQHEFA%3D%3D"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10430,7 +10728,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 0R M2012 5% "
+		(property "S1PN" "603-RC0805JR-070RL"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10441,7 +10739,62 @@
 				)
 			)
 		)
-		(property "Field8" "121629591"
+		(property "S2PC" "0.08"
+			(at 149.86 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0805JR-070RL/728216"
+			(at 149.86 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-0.0ARCT-ND"
+			(at 149.86 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 149.86 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 149.86 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10509,7 +10862,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&item_id=195&is_series=1"
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5033981892"
 			(at 255.27 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10520,7 +10873,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "microSD socket with card detect"
 			(at 255.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10531,7 +10884,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "Molex"
 			(at 255.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10542,7 +10895,7 @@
 				)
 			)
 		)
-		(property "Field5" "2358234"
+		(property "MFP" "503398-1892"
 			(at 255.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10553,7 +10906,7 @@
 				)
 			)
 		)
-		(property "Field6" "503398-1892"
+		(property "S1PC" "1.91"
 			(at 255.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10564,7 +10917,7 @@
 				)
 			)
 		)
-		(property "Field7" "Molex"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Molex/503398-1892?qs=b0v8CoHHvSMxV%252BW12iKaSg%3D%3D"
 			(at 255.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10575,7 +10928,7 @@
 				)
 			)
 		)
-		(property "Part Description" "9 (8 + 1) Position Card Connector microSD™ Surface Mount, Right Angle Gold"
+		(property "S1PN" "538-503398-1892"
 			(at 255.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10586,7 +10939,62 @@
 				)
 			)
 		)
-		(property "Field8" "UCON00512"
+		(property "S2PC" "2.24"
+			(at 255.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/molex/5033981892/4555393"
+			(at 255.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "WM11190CT-ND"
+			(at 255.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 255.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 255.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Mouser UK and DigiKey UK cut tape."
 			(at 255.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10848,7 +11256,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CR1220 battery holder, cell separate"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10859,7 +11267,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
+		(property "MFN" "Keystone Electronics"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10870,7 +11278,7 @@
 				)
 			)
 		)
-		(property "Field5" "36-3000-ND"
+		(property "MFP" "3000"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10881,7 +11289,7 @@
 				)
 			)
 		)
-		(property "Field6" "3000"
+		(property "S1PC" "0.338"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10892,7 +11300,7 @@
 				)
 			)
 		)
-		(property "Field7" "Keystone"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Keystone-Electronics/3000?qs=Mn60vILZNNbcLh3ZnzbtUw%3D%3D"
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10903,7 +11311,73 @@
 				)
 			)
 		)
-		(property "Part Description" "	Keystone 3000, 12 mm SMD coin cell retainer for CR1220"
+		(property "S1PN" "534-3000"
+			(at 99.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.35"
+			(at 99.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/keystone-electronics/3000/227440"
+			(at 99.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "36-3000-ND"
+			(at 99.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 99.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 99.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 99.06 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11127,7 +11601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 250.19 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11138,7 +11612,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 250.19 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11149,7 +11623,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 250.19 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11160,7 +11634,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
+		(property "MFP" "RC0402FR-0710KL"
 			(at 250.19 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11171,7 +11645,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PC" "0.075"
 			(at 250.19 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11182,7 +11656,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR01MZPF1002"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-0710KL?qs=I1mnnYJTTsxUoNwrUsQExA%3D%3D"
 			(at 250.19 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11193,7 +11667,73 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 10K M1005 1% 63mW"
+		(property "S1PN" "603-RC0402FR-0710KL"
+			(at 250.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 250.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-0710KL/726523"
+			(at 250.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-10.0KLRCT-ND"
+			(at 250.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 250.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 250.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 250.19 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11274,7 +11814,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Test point"
 			(at 163.83 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11285,7 +11825,7 @@
 				)
 			)
 		)
-		(property "Field4" "nf"
+		(property "UnitsPerRef" "0"
 			(at 163.83 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11296,40 +11836,7 @@
 				)
 			)
 		)
-		(property "Field5" "nf"
-			(at 163.83 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "nf"
-			(at 163.83 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "nf"
-			(at 163.83 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "Test point"
+		(property "Sourced" "PCB test pad"
 			(at 163.83 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11358,7 +11865,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -11408,6 +11915,39 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 148.59 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "0"
+			(at 148.59 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "PCB test pad"
+			(at 148.59 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "PCB test pad"
 			(at 148.59 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -11508,7 +12048,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x01")
+		(lib_id "datalogger:Samtec_TLW_102_06_T_S")
 		(at 45.72 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -11562,6 +12102,127 @@
 			)
 		)
 		(property "Description" "Low profile nRPIBOOT service header, 2.54 mm pitch, 2.67 mm mating post"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Samtec"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "TLW-102-06-T-S"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.231"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Samtec/TLW-102-06-T-S?qs=0lQeLiL1qybBu4gNmMXGNg%3D%3D"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "200-TLW10206TS"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.28"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/samtec-inc/TLW-102-06-T-S/1105139"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "612-TLW-102-06-T-S-ND"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)

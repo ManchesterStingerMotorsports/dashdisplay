@@ -11,7 +11,394 @@
 		(comment 1 "www.raspberrypi.com")
 	)
 	(lib_symbols
-		(symbol "Device:C"
+		(symbol "datalogger:TPD2E2U06QDBZRQ1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -3.81 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPD2E2U06QDBZRQ1"
+				(at 0.508 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at -20.32 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf"
+				(at -5.08 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual-channel high-speed USB ESD protection, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TVS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPD2E2U06QDBZRQ1_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -3.556 4.318)
+					(end 0 -4.318)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 3.81) (xy -4.064 3.048) (xy -3.048 3.048) (xy -3.556 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.556 2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 2.54) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 2.032) (xy -4.064 1.27) (xy -3.048 1.27) (xy -3.556 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 3.81) (xy -4.064 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 2.032) (xy -4.064 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.54 -2.032) (xy -1.524 -2.032) (xy -2.032 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -2.54) (xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.048) (xy -2.54 -3.81) (xy -1.524 -3.81) (xy -2.032 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -4.318) (xy -2.032 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -3.048) (xy -2.54 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.016) (xy 1.016 -1.016) (xy -1.016 -1.016) (xy 0 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.318) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy -1.016 1.016) (xy -1.016 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPD2E2U06QDBZRQ1_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+			(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4402,6 +4789,793 @@
 			)
 			(embedded_fonts no)
 		)
+	(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	(symbol "datalogger:DMPH6050SFGQ"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DMPH6050SFGQ-13"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "dashdisplay:Diodes_PowerDI3333-8_DART"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-MOSFET transistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PMOS P-MOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DMPH6050SFGQ_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DMPH6050SFGQ_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "Mates sidewall J6"
 		(exclude_from_sim no)
@@ -6435,7 +7609,7 @@
 		)
 		(uuid "4c786de3-ef06-4763-af78-9e5c879cb0a7")
 	)
-	(label "PDM_24V"
+	(label "PDM_24V_PROTECTED"
 		(at 119.38 175.26 180)
 		(effects
 			(font
@@ -7111,7 +8285,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "5.1k 1%"
 			(at 274.574 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7133,7 +8307,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7144,7 +8318,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7155,7 +8329,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7166,7 +8340,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
+		(property "MFP" "RC0402FR-075K1L"
 			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7177,7 +8351,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PC" "0.075"
 			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7188,7 +8362,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR01MZPF5101"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-075K1L?qs=YUgVZYePFqCSmQuaha43RA%3D%3D"
 			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7199,7 +8373,73 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 5.1k M1005 1% 63mW"
+		(property "S1PN" "603-RC0402FR-075K1L"
+			(at 273.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 273.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-075K1L/726624"
+			(at 273.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-5.10KLRCT-ND"
+			(at 273.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 273.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 273.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 273.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7280,6 +8520,127 @@
 			)
 		)
 		(property "Description" "Wurth WR-MM right-angle female through-hole connector, unkeyed, non-latching"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MFP" "690368181872"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PC" "1.38"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/690368181872?qs=3RJ0PdSuLVlxXjC4gNQFcw%3D%3D"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PN" "710-690368181872"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PC" "1.18"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/690368181872/conn-r-a-rcpt-18pos-2row-2-54mm/dp/3818006"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PN" "3818006"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 36.83 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending."
 			(at 36.83 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7882,6 +9243,127 @@
 				)
 			)
 		)
+		(property "MFN" "Würth Elektronik"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MFP" "690368181872"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PC" "1.38"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/690368181872?qs=3RJ0PdSuLVlxXjC4gNQFcw%3D%3D"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PN" "710-690368181872"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PC" "1.18"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/690368181872/conn-r-a-rcpt-18pos-2row-2-54mm/dp/3818006"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PN" "3818006"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending."
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
 		(property "Manufacturer URL" "https://www.we-online.com"
 			(at 36.83 63.5 0)
 			(hide yes)
@@ -8323,7 +9805,7 @@
 				)
 			)
 		)
-		(property "MPN" "DX07S016JA1R1500"
+		(property "MFN" "JAE"
 			(at 248.92 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8334,7 +9816,117 @@
 				)
 			)
 		)
-		(property "Part Description" "USBC USB2 data and power connector"
+		(property "MFP" "DX07S016JA1R1500"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "1.3"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/JAE-Electronics/DX07S016JA1R1500?qs=GBLSl2Akirucb2YMMGCxCQ%3D%3D"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "656-DX07S016JA1R1500"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "1.31"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/jae-electronics/DX07S016JA1R1500/11585731"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "670-DX07S016JA1R1500CT-ND"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
+			(at 248.92 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DX07S016JA1R1500"
 			(at 248.92 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8803,7 +10395,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "5.1k 1%"
 			(at 276.352 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8825,7 +10417,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8836,7 +10428,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Chip resistor 1%"
 			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8847,7 +10439,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "MFN" "YAGEO"
 			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8858,7 +10450,7 @@
 				)
 			)
 		)
-		(property "Field5" ""
+		(property "MFP" "RC0402FR-075K1L"
 			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8869,7 +10461,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "S1PC" "0.075"
 			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8880,7 +10472,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR01MZPF5101"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0402FR-075K1L?qs=YUgVZYePFqCSmQuaha43RA%3D%3D"
 			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8891,7 +10483,73 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 5.1k M1005 1% 63mW"
+		(property "S1PN" "603-RC0402FR-075K1L"
+			(at 281.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 281.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0402FR-075K1L/726624"
+			(at 281.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-5.10KLRCT-ND"
+			(at 281.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 281.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 281.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
 			(at 281.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8972,6 +10630,127 @@
 			)
 		)
 		(property "Description" "Wurth WR-MM right-angle female through-hole connector, unkeyed, non-latching"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MFP" "690368181872"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PC" "1.38"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/690368181872?qs=3RJ0PdSuLVlxXjC4gNQFcw%3D%3D"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PN" "710-690368181872"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PC" "1.18"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PL" "https://uk.farnell.com/wurth-elektronik/690368181872/conn-r-a-rcpt-18pos-2row-2-54mm/dp/3818006"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PN" "3818006"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 36.83 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending."
 			(at 36.83 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10265,6 +12044,903 @@
 			)
 		)
 	)
+	(label "USB2_P"
+		(at 236.22 170.18 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "3f657034-e420-4176-aa97-22d03a8ca26d")
+	)
+	(wire
+		(pts
+			(xy 236.22 170.18) (xy 247.65 170.18)
+		)
+		(stroke (width 0) (type default))
+		(uuid "10179ce8-646e-4387-924a-023fda087f6d")
+	)
+	(label "USB2_N"
+		(at 236.22 175.26 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "ebcad795-38bc-4db8-828d-5736f91cb49a")
+	)
+	(wire
+		(pts
+			(xy 236.22 175.26) (xy 247.65 175.26)
+		)
+		(stroke (width 0) (type default))
+		(uuid "01c024e5-82c2-4891-8f10-d9c1ad677e6d")
+	)
+	(symbol
+		(lib_id "datalogger:TPD2E2U06QDBZRQ1")
+		(at 255.2700 172.7200 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdb57e61-f93b-4203-8cf8-f3d50ab31f44")
+		(property "Reference" "D35"
+			(at 255.2700 163.1950 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "TPD2E2U06QDBZRQ1"
+			(at 255.2700 165.7350 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "Dual-channel high-speed USB ESD protection, SOT-23"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MFN" "Texas Instruments"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MFP" "TPD2E2U06QDBZRQ1"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PC" "0.553"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Texas-Instruments/TPD2E2U06QDBZRQ1?qs=ADSrZYdIRCdCCkTjX0u0BA%3D%3D"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S1PN" "595-TPD2E2U06QDBZRQ1"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PC" "0.68"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/texas-instruments/TPD2E2U06QDBZRQ1/5056067"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "S2PN" "296-40695-1-ND"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Sourced" "Mouser UK and DigiKey UK cut tape."
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "AltSupplier" ""
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "AltPN" ""
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "AltLink" ""
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MPN" "TPD2E2U06QDBZRQ1"
+			(at 255.2700 172.7200 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32f1aa75-8493-4df1-a497-fc9ad7ab9cd1")
+		)
+		(pin "2"
+			(uuid "f2e531b3-1bbc-4a7e-bbc1-cf3851538196")
+		)
+		(pin "3"
+			(uuid "dde844ce-a041-46e1-be9d-c935cd5bcc57")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "D35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 255.27 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48a67515-fcd8-48c7-b0d7-95fdab4cec18")
+		(property "Reference" "#PWR1500"
+			(at 255.27 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 255.397 184.7342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 255.27 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a80fd171-257f-486f-a844-a18d24b1ea55")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR1500")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "datalogger:DMPH6050SFGQ")
+		(at 86.36 27.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1302d9a-5039-4add-821d-efa2fe4f0e34")
+		(property "Reference" "Q2"
+			(at 86.36 19.05 90)
+			(effects (font (size 1.016 1.016)))
+		)
+		(property "Value" "DMPH6050SFGQ-13"
+			(at 86.36 20.95 90)
+			(effects (font (size 1.016 1.016)))
+		)
+		(property "Footprint" "dashdisplay:Diodes_PowerDI3333-8_DART"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/DMPH6050SFGQ.pdf"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Description" "P-channel 60 V MOSFET, reverse supply protection"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFN" "Diodes Incorporated"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFP" "DMPH6050SFGQ-13"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PC" "1.05"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PL" "https://www.digikey.co.uk/en/products/detail/diodes-incorporated/DMPH6050SFGQ-13/8556291"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PN" "31-DMPH6050SFGQ-13CT-ND"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PC" "2.03"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PL" "https://www.lcsc.com/product-detail/C5374775.html"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PN" "C5374775"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "UnitsPerRef" "1"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "OrderStatus" "DigiKey UK"
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Sourced" "DigiKey UK cut tape. Check Q2 temperature under full load. LCSC minimum order 1. S2PC estimated in GBP from USD using ECB rates for 24 December 2026."
+			(at 86.36 27.94 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "1" (uuid "91a9d695-37ae-4c50-84d0-36902fac39fd"))
+		(pin "2" (uuid "1c8f473c-3927-45aa-8dbb-cb030f94a9fd"))
+		(pin "3" (uuid "9c816f17-b705-4fe2-aa15-1088886a0983"))
+		(pin "4" (uuid "78f65bc7-2d79-4f6e-a8fd-51ffb2847629"))
+		(pin "5" (uuid "e599b929-3260-4f33-ae44-adb580798d8c"))
+		(instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55" (reference "Q2") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 73.66 34.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4dfb6c7-905d-4865-b3e8-b60ff15062b7")
+		(property "Reference" "D36"
+			(at 70.485 33.02 90)
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(property "Value" "1.5SMBJ26CA-H"
+			(at 70.485 34.92 90)
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(property "Footprint" "Diode_SMD:D_SMB"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/1-5smbj.pdf"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Description" "26 V bidirectional input TVS, 1500 W, SMB"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFN" "Bourns"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFP" "1.5SMBJ26CA-H"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PC" "0.841"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Bourns/1.5SMBJ26CA-H?qs=Wj%2FVkw3K%252BMBR0LSEgU%2FRvw%3D%3D"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PN" "652-1.5SMBJ26CA-H"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PC" "0.87"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/bourns-inc/1-5SMBJ26CA-H/15211442"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PN" "118-1.5SMBJ26CA-HCT-ND"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "UnitsPerRef" "1"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Sourced" ""
+			(at 73.66 34.29 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "1" (uuid "78caf032-d9f6-47d6-af69-d43682b4405e"))
+		(pin "2" (uuid "13a45e2f-24bb-4f80-8a25-19cecd77853b"))
+		(instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55" (reference "D36") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 97.79 30.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c3e333a3-01ad-4db2-9448-5a241477b046")
+		(property "Reference" "D37"
+			(at 100.33 29.21 90)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Value" "BZT52H-C8V2"
+			(at 100.33 31.11 90)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Description" "8.2 V gate-source clamp"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFN" "Nexperia"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFP" "BZT52H-C8V2,115"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PC" "0.16"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PL" "https://www.digikey.co.uk/en/products/detail/nexperia-usa-inc/BZT52H-C8V2-115/1162873"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PN" "1727-BZT52H-C8V2,115CT-ND"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PC" "0.0168"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PL" "https://www.lcsc.com/product-detail/C550355.html"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PN" "C550355"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "UnitsPerRef" "1"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "OrderStatus" "DigiKey UK cut tape"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Sourced" "DigiKey UK cut tape covers all nine clamps. LCSC minimum order 20. S2PC estimated in GBP from USD using ECB rates for 24 December 2026."
+			(at 97.79 30.48 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "1" (uuid "692aadf0-da92-4c01-adff-c8a98b6dee35"))
+		(pin "2" (uuid "f675ffde-e6f9-4c57-9d0c-a3f777439197"))
+		(instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55" (reference "D37") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 86.36 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a2147e5-0a7d-41ae-b213-7c1d51b80bcc")
+		(property "Reference" "R126"
+			(at 88.9 38.1 0)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Value" "10k 1%"
+			(at 88.9 40 0)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Description" "10 kΩ gate pull-down, 1%"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFN" "YAGEO"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "MFP" "RC0603FR-0710KL"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PC" "0.013"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-0710KL?qs=grNVn54RoB%252B3GtjbJj3wJQ%3D%3D"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S1PN" "603-RC0603FR-0710KL"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PC" "0.022"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "S2PN" "311-10.0KHRCT-ND"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "UnitsPerRef" "1"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "OrderStatus" "Mouser UK"
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Sourced" ""
+			(at 86.36 39.37 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "1" (uuid "186b21da-567e-4b32-8023-f8461f0c899b"))
+		(pin "2" (uuid "21a71fab-cd08-4d23-bb52-61de8a907dd2"))
+		(instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55" (reference "R126") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3bb85b0a-6046-4e3d-9183-dcf02ec6e09e")
+		(property "Reference" "#PWR1601"
+			(at 73.66 43.18 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Value" "GND"
+			(at 73.66 45.08 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 73.66 43.18 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Datasheet" ""
+			(at 73.66 43.18 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Description" ""
+			(at 73.66 43.18 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "1" (uuid "7e3e84ad-aa10-4678-a225-3fc9301f9f9b"))
+		(instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55" (reference "#PWR1601") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "903db84c-3bdd-46b8-8ad0-4ae4881d022e")
+		(property "Reference" "#PWR1602"
+			(at 86.36 44.45 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Value" "GND"
+			(at 86.36 46.35 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 86.36 44.45 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Datasheet" ""
+			(at 86.36 44.45 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(property "Description" ""
+			(at 86.36 44.45 0)
+			(hide yes)
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "1" (uuid "a10c5389-1447-4440-8600-58bb5c54c50c"))
+		(instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55" (reference "#PWR1602") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 66.04 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "facc10dd-505b-4e86-984a-0bf205c02287")
+		(property "Reference" "#FLG1601"
+			(at 66.04 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 66.04 25.4 0)
+			(hide yes)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 66.04 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "566d401a-7bc1-468d-a396-4ea846d86d5a")
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#FLG1601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "PDM_24V" (at 55.88 25.4 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "8ca86c14-cf5f-4f81-ba38-cad829eea215"))
+	(label "PDM_24V_PROTECTED" (at 114.3 25.4 180) (effects (font (size 1.016 1.016)) (justify right bottom)) (uuid "7d722bf9-3b83-4028-8bd0-b4abd7cc3fff"))
+	(wire (pts (xy 55.88 25.4) (xy 66.04 25.4)) (stroke (width 0) (type default)) (uuid "42452bb6-d1bb-4f8c-a53a-ee3f69760889"))
+	(wire (pts (xy 66.04 25.4) (xy 73.66 25.4)) (stroke (width 0) (type default)) (uuid "18c13e03-5a8e-4ce9-b672-a135a0d12bbd"))
+	(wire (pts (xy 73.66 25.4) (xy 81.28 25.4)) (stroke (width 0) (type default)) (uuid "e252f5cf-d9f7-4dc4-81b3-a98d3135e7dc"))
+	(wire (pts (xy 73.66 25.4) (xy 73.66 30.48)) (stroke (width 0) (type default)) (uuid "12dd0200-5952-4166-a208-91ec7b473125"))
+	(wire (pts (xy 73.66 38.1) (xy 73.66 43.18)) (stroke (width 0) (type default)) (uuid "ef63f1c5-7cb9-499d-b4d4-fdc7a77b3bc0"))
+	(wire (pts (xy 91.44 25.4) (xy 97.79 25.4)) (stroke (width 0) (type default)) (uuid "fffe7d22-560a-49de-a9ed-b16c296b0d99"))
+	(wire (pts (xy 97.79 25.4) (xy 114.3 25.4)) (stroke (width 0) (type default)) (uuid "5785ded9-68c7-42ba-9ec9-1648b6b1c30d"))
+	(wire (pts (xy 97.79 25.4) (xy 97.79 26.67)) (stroke (width 0) (type default)) (uuid "d60dc212-a34a-4796-84c6-6cb20b0eacad"))
+	(wire (pts (xy 97.79 34.29) (xy 86.36 34.29)) (stroke (width 0) (type default)) (uuid "e80ad053-9101-4e15-8d6d-a85cf6c0e99d"))
+	(wire (pts (xy 86.36 33.02) (xy 86.36 34.29)) (stroke (width 0) (type default)) (uuid "48254f6b-f02c-4e4b-b0d3-9bde6ab27486"))
+	(wire (pts (xy 86.36 34.29) (xy 86.36 35.56)) (stroke (width 0) (type default)) (uuid "b14bc43e-61fb-4f5d-8a96-0505569efeba"))
+	(wire (pts (xy 86.36 43.18) (xy 86.36 44.45)) (stroke (width 0) (type default)) (uuid "9880609e-0472-4413-9f69-b4840a268ef1"))
+	(junction (at 66.04 25.4) (diameter 0) (color 0 0 0 0) (uuid "da11815a-ab05-44b1-87ef-5903ef93f99c"))
+	(junction (at 73.66 25.4) (diameter 0) (color 0 0 0 0) (uuid "666339d4-2b39-47ce-a0f2-6536c68fe871"))
+	(junction (at 97.79 25.4) (diameter 0) (color 0 0 0 0) (uuid "0a3515ce-7ea1-4316-a325-fb88c526e668"))
+	(junction (at 86.36 34.29) (diameter 0) (color 0 0 0 0) (uuid "6cd3ea5d-b424-490a-8aff-a09d0b0134cb"))
 	(sheet_instances
 		(path "/"
 			(page "1")

@@ -120,6 +120,9 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
+!hardware/datalogger/dataloggerBOM.csv
+!hardware/display/displayBOM.csv
+!hardware/Sidewall_Connector_Board/Sidewall_Connector_BoardBOM.csv
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip

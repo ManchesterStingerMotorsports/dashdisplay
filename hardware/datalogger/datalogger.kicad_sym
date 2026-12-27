@@ -1,5 +1,5 @@
 (kicad_symbol_lib (version 20241209) (generator kicad_symbol_editor)
-(symbol "ISOW1044DFMR"
+(symbol "ADM3057EBRWZ-RL"
       (exclude_from_sim no)
       (in_bom yes)
       (on_board yes)
@@ -15,7 +15,7 @@
           )
         )
       )
-      (property "Value" "ISOW1044DFMR"
+      (property "Value" "ADM3057EBRWZ-RL"
         (at 0 2.54 0)
         (show_name no)
         (do_not_autoplace no)
@@ -25,7 +25,7 @@
           )
         )
       )
-      (property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+      (property "Footprint" "dashdisplay:SOIC-20W_7.5x12.8mm_P1.27mm_ADM3057E"
         (at 0 -29.21 0)
         (show_name no)
         (do_not_autoplace no)
@@ -36,7 +36,7 @@
           )
         )
       )
-      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/isow1044.pdf"
+      (property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/adm3055e-adm3057e.pdf"
         (at 0 30.48 0)
         (show_name no)
         (do_not_autoplace no)
@@ -47,7 +47,7 @@
           )
         )
       )
-      (property "Description" "Isolated CAN FD Transceiver, Integrated DC-DC Converter, 5Mbps, Reinforced Isolation,  SOIC-20W"
+      (property "Description" "Isolated CAN FD transceiver with integrated DC-DC, 3 kV RMS, SOIC-20W"
         (at 0 0 0)
         (show_name no)
         (do_not_autoplace no)
@@ -80,7 +80,7 @@
           )
         )
       )
-      (symbol "ISOW1044DFMR_0_1"
+      (symbol "ADM3057EBRWZ-RL_0_1"
         (rectangle
           (start -12.7 0)
           (end 12.7 -45.72)
@@ -117,7 +117,7 @@
           )
         )
       )
-      (symbol "ISOW1044DFMR_1_1"
+      (symbol "ADM3057EBRWZ-RL_1_1"
         (text "Isolation"
           (at 0 -22.86 900)
           (effects
@@ -129,9 +129,9 @@
           )
         )
         (pin power_in line
-          (at -15.24 -5.08 0)
+          (at -15.24 -43.18 0)
           (length 2.54)
-          (name "VIO"
+          (name "GND1"
             (effects
               (font
                 (size 1.27 1.27)
@@ -146,10 +146,10 @@
             )
           )
         )
-        (pin input line
-          (at -15.24 -27.94 0)
+        (pin passive line
+          (at -15.24 -43.18 0)
           (length 2.54)
-          (name "IN"
+           (hide yes) (name "GND1"
             (effects
               (font
                 (size 1.27 1.27)
@@ -164,10 +164,10 @@
             )
           )
         )
-        (pin input line
-          (at -15.24 -33.02 0)
+        (pin power_in line
+          (at -15.24 -2.54 0)
           (length 2.54)
-          (name "TXD"
+          (name "VCC"
             (effects
               (font
                 (size 1.27 1.27)
@@ -182,10 +182,10 @@
             )
           )
         )
-        (pin input line
-          (at -15.24 -35.56 0)
+        (pin power_in line
+          (at -15.24 -5.08 0)
           (length 2.54)
-          (name "STB"
+          (name "VIO"
             (effects
               (font
                 (size 1.27 1.27)
@@ -218,11 +218,11 @@
             )
           )
         )
-        (pin passive line
-          (at -15.24 -43.18 0)
+        (pin input line
+          (at -15.24 -40.64 0)
           (length 2.54)
-          (hide yes)
-          (name "GNDIO"
+
+          (name "SILENT"
             (effects
               (font
                 (size 1.27 1.27)
@@ -237,11 +237,11 @@
             )
           )
         )
-        (pin no_connect line
-          (at -15.24 -40.64 0)
+        (pin input line
+          (at -15.24 -33.02 0)
           (length 2.54)
-          (hide yes)
-          (name "NC"
+
+          (name "TXD"
             (effects
               (font
                 (size 1.27 1.27)
@@ -257,9 +257,9 @@
           )
         )
         (pin input line
-          (at -15.24 -15.24 0)
+          (at -15.24 -35.56 0)
           (length 2.54)
-          (name "EN/FLT"
+          (name "STBY"
             (effects
               (font
                 (size 1.27 1.27)
@@ -274,10 +274,10 @@
             )
           )
         )
-        (pin power_in line
-          (at -15.24 -2.54 0)
+        (pin input line
+          (at -15.24 -27.94 0)
           (length 2.54)
-          (name "VDD"
+          (name "AUXIN"
             (effects
               (font
                 (size 1.27 1.27)
@@ -292,10 +292,10 @@
             )
           )
         )
-        (pin power_in line
+        (pin passive line
           (at -15.24 -43.18 0)
           (length 2.54)
-          (name "GND1"
+           (hide yes) (name "GND1"
             (effects
               (font
                 (size 1.27 1.27)
@@ -310,8 +310,8 @@
             )
           )
         )
-        (pin power_out line
-          (at 15.24 -38.1 180)
+        (pin power_in line
+          (at 15.24 -43.18 180)
           (length 2.54)
           (name "GND2"
             (effects
@@ -328,10 +328,10 @@
             )
           )
         )
-        (pin power_out line
-          (at 15.24 -2.54 180)
+        (pin input line
+          (at 15.24 -40.64 180)
           (length 2.54)
-          (name "VISOOUT"
+          (name "RS"
             (effects
               (font
                 (size 1.27 1.27)
@@ -346,103 +346,10 @@
             )
           )
         )
-        (pin passive line
-          (at 15.24 -2.54 180)
-          (length 2.54)
-          (hide yes)
-          (name "VSIN"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "13"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
-        (pin output line
-          (at 15.24 -33.02 180)
-          (length 2.54)
-          (name "OUT"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "14"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 -43.18 180)
-          (length 2.54)
-          
-          (name "GISOIN"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "15"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 -43.18 180)
-          (length 2.54)
-          (hide yes)
-          (name "GISOIN"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "16"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at 15.24 -43.18 180)
-          (length 2.54)
-          (hide yes)
-          (name "GISOIN"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-          (number "17"
-            (effects
-              (font
-                (size 1.27 1.27)
-              )
-            )
-          )
-        )
         (pin bidirectional line
           (at 15.24 -27.94 180)
           (length 2.54)
+
           (name "CANL"
             (effects
               (font
@@ -450,7 +357,7 @@
               )
             )
           )
-          (number "18"
+          (number "13"
             (effects
               (font
                 (size 1.27 1.27)
@@ -468,7 +375,26 @@
               )
             )
           )
-          (number "19"
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 15.24 -43.18 180)
+          (length 2.54)
+
+           (hide yes) (name "GND2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "15"
             (effects
               (font
                 (size 1.27 1.27)
@@ -479,7 +405,81 @@
         (pin power_in line
           (at 15.24 -5.08 180)
           (length 2.54)
+
           (name "VISOIN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin output line
+          (at 15.24 -33.02 180)
+          (length 2.54)
+
+          (name "AUXOUT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 15.24 -38.1 180)
+          (length 2.54)
+          (name "GNDISO"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "18"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_out line
+          (at 15.24 -2.54 180)
+          (length 2.54)
+          (name "VISOOUT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "19"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 15.24 -38.1 180)
+          (length 2.54)
+           (hide yes) (name "GNDISO"
             (effects
               (font
                 (size 1.27 1.27)
@@ -572,7 +572,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "SO*4.4x3.9mm*P2.54mm*"
+		(property "ki_fp_filters" "SO*4.4x3.9mm*P2.54mm* Omron_G3VM-61VY_SOP-4_4.55x3.7mm_P2.54mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2468,7 +2468,7 @@
 			)
 		)
 	)
-	(property "Field4" "Amphenol"
+	(property "MFN" "Amphenol FCI"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -2478,7 +2478,7 @@
 			)
 		)
 	)
-	(property "Field5" "2x 10164227-1001A1RLF"
+	(property "Receptacles" "2x 10164227-1001A1RLF"
 		(at 0 -2.54 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -6380,7 +6380,7 @@
 			)
 		)
 	)
-	(property "Datasheet" "https://www.hirose.com/en/product/document?clcode=&productname=&series=DM3&documenttype=Catalog&lang=en&documentid=D49662_en"
+	(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/5033981892"
 		(at 2.54 2.54 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -6413,7 +6413,7 @@
 			)
 		)
 	)
-	(property "ki_fp_filters" "microSD*"
+	(property "ki_fp_filters" "microSD* SDCARD_MOLEX_503398-1892"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -8286,7 +8286,7 @@
 			)
 		)
 	)
-	(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf"
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4eusb30.pdf"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -11615,7 +11615,7 @@
 (pin passive line (at -6.35 -30.48 90) (length 3.81) (hide yes) (name "AGND" (effects (font (size 1.02 1.02)))) (number "32" (effects (font (size 1.02 1.02)))))
 (pin power_in line (at 0 -30.48 90) (length 3.81) (name "REFGND" (effects (font (size 1.02 1.02)))) (number "6" (effects (font (size 1.02 1.02)))))
 (pin power_in line (at 6.35 -30.48 90) (length 3.81) (name "DGND" (effects (font (size 1.02 1.02)))) (number "33" (effects (font (size 1.02 1.02)))))))
-	
+
 	(symbol "MCP2515-xSO"
 	(exclude_from_sim no)
 	(in_bom yes)
@@ -12835,4 +12835,987 @@
 			)
 			(embedded_fonts no)
 		)
+
+	(symbol "Samtec_TLW_102_06_T_S"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x01"
+			(at 1.27 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes., script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_* Samtec_TLW-102-06-T-S"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Samtec_TLW_102_06_T_S_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 3.81 -1.27)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "DMPH6050SFGQ"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DMPH6050SFGQ-13"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "dashdisplay:Diodes_PowerDI3333-8_DART"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-MOSFET transistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PMOS P-MOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DMPH6050SFGQ_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DMPH6050SFGQ_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "686612050001"
+ (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no)
+ (duplicate_pin_numbers_are_jumpers no)
+ (property "Reference" "W" (at 0 3.81 0) (effects (font (size 1.27 1.27))))
+(property "Value" "686612050001" (at 0 -3.81 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "VCU J13 to J5, WR-FFC Type 1, 12-way, 1 mm pitch, 50 mm, same-side contacts" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.we-online.com/components/products/datasheet/686612050001.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MFN" "Würth Elektronik" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "MFP" "686612050001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PC" "2.45" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/686612050001?qs=E2PpAYvlWVvC%252Bt0p7z%252BnFA%3D%3D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S1PN" "710-686612050001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PC" "2.4" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/686612050001/2811331" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "S2PN" "732-3609-ND" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "OrderStatus" "Request from Würth" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Sourced" "Würth team allocation pending" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "UnitsPerRef" "1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (symbol "686612050001_0_1"
+  (rectangle (start -6.35 1.27) (end 6.35 -1.27) (stroke (width 0.254) (type default)) (fill (type none)))
+  (polyline (pts (xy -4.445 1.27) (xy -4.445 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
+  (polyline (pts (xy 4.445 1.27) (xy 4.445 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))))
+ (embedded_fonts no))
+		(symbol "M.2_Washer"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at -0.254 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "M.2 Washer"
+				(at 0.254 -8.636 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M.2_Washer_0_1"
+				(circle (center 0 0) (radius 3.81) (stroke (width 0.254) (type default)) (fill (type none)))
+				(circle (center 0 0) (radius 1.6764) (stroke (width 0.254) (type default)) (fill (type none)))
+			)
+			(embedded_fonts no)
+		)
+(symbol "IN-PI15TAT5R5G5B" (pin_names (offset .508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0.000 10.000 0) (effects (font (size 1 1)) )) (property "Value" "IN-PI15TAT5R5G5B" (at 0.000 -10.000 0) (effects (font (size 1 1)) )) (property "Footprint" "dashdisplay:LED_SK6805_EC15_1.5x1.5mm" (at 0.000 0.000 0) (effects (font (size 1 1)) (hide yes))) (property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.2.pdf" (at 0.000 0.000 0) (effects (font (size 1 1)) (hide yes))) (symbol "IN-PI15TAT5R5G5B_0_1" (rectangle (start -5.080 5.080) (end 5.080 -5.080) (stroke (width .15) (type default)) (fill (type background))) (polyline (pts (xy -1.270 -1.270) (xy -1.270 1.270) (xy 1.270 0.000) (xy -1.270 -1.270)) (stroke (width .18) (type default)) (fill (type none))) (polyline (pts (xy 1.270 -1.270) (xy 1.270 1.270)) (stroke (width .18) (type default)) (fill (type none))) (polyline (pts (xy 0.000 1.800) (xy 1.270 3.070) (xy 0.500 3.070)) (stroke (width .18) (type default)) (fill (type none))) (polyline (pts (xy 1.550 1.800) (xy 2.820 3.070) (xy 2.050 3.070)) (stroke (width .18) (type default)) (fill (type none)))) (symbol "IN-PI15TAT5R5G5B_1_1" (pin input line (at -7.620 0.000 0) (length 2.54) (name "DIN" (effects (font (size 0.95 0.95)) )) (number "1" (effects (font (size 0.95 0.95)) ))) (pin power_in line (at 0.000 7.620 270) (length 2.54) (name "VDD" (effects (font (size 0.95 0.95)) )) (number "2" (effects (font (size 0.95 0.95)) ))) (pin output line (at 7.620 0.000 180) (length 2.54) (name "DOUT" (effects (font (size 0.95 0.95)) )) (number "3" (effects (font (size 0.95 0.95)) ))) (pin power_in line (at 0.000 -7.620 90) (length 2.54) (name "GND" (effects (font (size 0.95 0.95)) )) (number "4" (effects (font (size 0.95 0.95)) )))))
+	(symbol "TPD2E2U06QDBZRQ1"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at -3.81 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD2E2U06QDBZRQ1"
+			(at 0.508 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at -20.32 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf"
+			(at -5.08 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual-channel high-speed USB ESD protection, SOT-23"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "TVS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TPD2E2U06QDBZRQ1_0_1"
+			(rectangle
+				(start -5.08 5.08)
+				(end 2.54 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -3.556 4.318)
+				(end 0 -4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.556 3.81) (xy -4.064 3.048) (xy -3.048 3.048) (xy -3.556 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -3.556 2.54)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.556 2.54) (xy -5.08 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.556 2.032) (xy -4.064 1.27) (xy -3.048 1.27) (xy -3.556 2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.048 3.81) (xy -4.064 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.048 2.032) (xy -4.064 2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -2.032 4.318)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -1.27) (xy -2.54 -2.032) (xy -1.524 -2.032) (xy -2.032 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -2.032 -2.54)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -2.54) (xy -5.08 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -3.048) (xy -2.54 -3.81) (xy -1.524 -3.81) (xy -2.032 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -2.032 -4.318)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -4.318) (xy -2.032 4.318)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -1.27) (xy -2.54 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -3.048) (xy -2.54 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.016) (xy 1.016 -1.016) (xy -1.016 -1.016) (xy 0 1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -4.318) (xy 0 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -4.318)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 1.016) (xy -1.016 1.016) (xy -1.016 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TPD2E2U06QDBZRQ1_1_1"
+			(pin passive line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 )

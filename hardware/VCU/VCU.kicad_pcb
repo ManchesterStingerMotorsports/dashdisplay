@@ -261,7 +261,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "48d33553-6b64-4682-ae72-6841be2dea32")
-		(at 84 73 -90)
+		(at 92 73 -90)
 		(descr "Zero Insertion Force Connectors - 1.00mm, body 19x5.4x3mm, https://www.we-online.com/en/components/products/datasheet/68611214422?ki")
 		(tags "SMT Horizontal")
 		(property "Reference" "J5"
