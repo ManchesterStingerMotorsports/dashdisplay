@@ -1,17 +1,17 @@
 get_filename_component(DASH_REPO "${CMAKE_CURRENT_LIST_DIR}/../../.." ABSOLUTE)
 set(DASH_UI "${DASH_REPO}/ui")
+set(DASHBOARD "${DASH_REPO}/squareline/dashboard")
 
-# The existing desktop build consumes SquareLine's source manifest in its own
-# build. Read the same manifest here without creating a second LVGL library.
+# Compile the SquareLine export with the firmware's own LVGL component.
 file(STRINGS "${DASH_UI}/filelist.txt" UI_FILES REGEX "\\.c$")
 list(TRANSFORM UI_FILES PREPEND "${DASH_UI}/")
 
 idf_component_register(
     SRCS "main.cpp" "telemetry.cpp" "display.cpp" ${UI_FILES}
-         "${DASH_REPO}/src/dashboard_values.cpp"
-         "${DASH_REPO}/src/preview_demo.cpp"
+         "${DASHBOARD}/dashboard_values.cpp"
+         "${DASHBOARD}/preview_demo.cpp"
     INCLUDE_DIRS "." "compat"
-    PRIV_INCLUDE_DIRS "${DASH_UI}" "${DASH_REPO}/include"
+    PRIV_INCLUDE_DIRS "${DASH_UI}" "${DASHBOARD}"
     PRIV_REQUIRES esp_driver_gpio esp_driver_i2c esp_driver_twai esp_hw_support
                   esp_lcd esp_timer
 )
