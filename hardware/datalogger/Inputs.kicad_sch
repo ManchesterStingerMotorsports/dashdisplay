@@ -3633,6 +3633,18 @@
 		(uuid "1a5b033e-38cc-458f-bb63-9534bf95b2b0")
 	)
 	(junction
+		(at 407.67 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c075662-7af4-4b4f-b23e-1f59aa153903")
+	)
+	(junction
+		(at 407.67 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21383398-708b-4d0b-a746-c7abd0a9af84")
+	)
+	(junction
 		(at 254 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3693,6 +3705,12 @@
 		(uuid "4bbf4c51-ecbf-453f-b000-c8582268b6d5")
 	)
 	(junction
+		(at 255.27 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d2853d1-cd9a-43f5-bcd5-e78679105af2")
+	)
+	(junction
 		(at 265.43 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3703,6 +3721,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "69108e3c-4eef-4764-b360-8860f44c9120")
+	)
+	(junction
+		(at 407.67 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69e47d0b-2a7b-4b45-af84-dc5faa91a9e1")
 	)
 	(junction
 		(at 62.23 72.39)
@@ -3835,6 +3859,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9328e48-76e3-4526-bace-5f1dff749803")
+	)
+	(junction
+		(at 407.67 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d99fe586-dfd5-4367-be7f-30306eb2efaf")
 	)
 	(junction
 		(at 407.67 148.59)
@@ -4113,6 +4143,16 @@
 			(type default)
 		)
 		(uuid "fe9680f0-4c2b-45f2-a0e3-518579c38d3c")
+	)
+	(wire
+		(pts
+			(xy 254 27.94) (xy 255.27 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00614ea6-ef55-4201-abd4-4fb50331752b")
 	)
 	(wire
 		(pts
@@ -4466,22 +4506,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 27.94) (xy 255.27 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00614ea6-ef55-4201-abd4-4fb50331752b")
-	)
-	(junction
-		(at 255.27 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d2853d1-cd9a-43f5-bcd5-e78679105af2")
-	)
-	(wire
-		(pts
 			(xy 345.44 257.81) (xy 374.65 257.81)
 		)
 		(stroke
@@ -4649,6 +4673,16 @@
 			(type default)
 		)
 		(uuid "2c4f74a7-b014-483d-b114-1b4f1ad82485")
+	)
+	(wire
+		(pts
+			(xy 407.67 67.31) (xy 407.67 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d894866-40a1-47a0-a04b-c9299b957af8")
 	)
 	(wire
 		(pts
@@ -4972,19 +5006,13 @@
 	)
 	(wire
 		(pts
-			(xy 407.67 67.31) (xy 407.67 68.58)
+			(xy 407.67 148.59) (xy 407.67 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d894866-40a1-47a0-a04b-c9299b957af8")
-	)
-	(junction
-		(at 407.67 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d99fe586-dfd5-4367-be7f-30306eb2efaf")
+		(uuid "48f7d0fa-7461-41af-844b-98af959f4854")
 	)
 	(bus
 		(pts
@@ -5035,22 +5063,6 @@
 			(type default)
 		)
 		(uuid "4f9d5d72-19bc-4162-a5ae-861a4dc87b78")
-	)
-	(wire
-		(pts
-			(xy 407.67 148.59) (xy 407.67 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48f7d0fa-7461-41af-844b-98af959f4854")
-	)
-	(junction
-		(at 407.67 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c075662-7af4-4b4f-b23e-1f59aa153903")
 	)
 	(wire
 		(pts
@@ -5411,6 +5423,16 @@
 			(type default)
 		)
 		(uuid "65752ce0-c21b-48c5-8dfa-ea7f01da887e")
+	)
+	(wire
+		(pts
+			(xy 407.67 107.95) (xy 407.67 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65bb3728-a6b1-4abd-9424-6bf2f16af9e8")
 	)
 	(wire
 		(pts
@@ -5934,22 +5956,6 @@
 	)
 	(wire
 		(pts
-			(xy 407.67 107.95) (xy 407.67 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65bb3728-a6b1-4abd-9424-6bf2f16af9e8")
-	)
-	(junction
-		(at 407.67 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "21383398-708b-4d0b-a746-c7abd0a9af84")
-	)
-	(wire
-		(pts
 			(xy 182.88 55.88) (xy 207.01 55.88)
 		)
 		(stroke
@@ -6047,22 +6053,6 @@
 			(type default)
 		)
 		(uuid "8c5f0cea-9862-4d1c-820b-c140b007607f")
-	)
-	(wire
-		(pts
-			(xy 407.67 26.67) (xy 407.67 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b22ca3e0-93a2-4b98-b831-2ca245263f33")
-	)
-	(junction
-		(at 407.67 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "69e47d0b-2a7b-4b45-af84-dc5faa91a9e1")
 	)
 	(wire
 		(pts
@@ -6583,6 +6573,16 @@
 			(type default)
 		)
 		(uuid "b1628e8f-48c9-46f9-9691-39222d53c7a4")
+	)
+	(wire
+		(pts
+			(xy 407.67 26.67) (xy 407.67 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b22ca3e0-93a2-4b98-b831-2ca245263f33")
 	)
 	(bus
 		(pts
@@ -7708,7 +7708,7 @@
 		(at 481.33 158.75 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7718,7 +7718,7 @@
 		(at 200.66 86.36 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7728,7 +7728,7 @@
 		(at 22.86 118.11 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7738,7 +7738,7 @@
 		(at 231.14 283.21 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7748,7 +7748,7 @@
 		(at 256.54 170.18 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7758,7 +7758,7 @@
 		(at 88.9 237.49 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7768,7 +7768,7 @@
 		(at 224.79 175.26 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7778,7 +7778,7 @@
 		(at 130.81 50.8 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7788,7 +7788,7 @@
 		(at 171.45 208.28 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7798,7 +7798,7 @@
 		(at 22.86 133.35 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7808,7 +7808,7 @@
 		(at 48.26 208.28 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7818,7 +7818,7 @@
 		(at 35.56 294.64 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7828,7 +7828,7 @@
 		(at 22.86 87.63 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7838,7 +7838,7 @@
 		(at 224.79 152.4 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7848,7 +7848,7 @@
 		(at 482.6 189.23 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7858,7 +7858,7 @@
 		(at 262.89 67.31 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7868,7 +7868,7 @@
 		(at 132.08 227.33 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7878,7 +7878,7 @@
 		(at 26.67 281.94 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7888,7 +7888,7 @@
 		(at 256.54 147.32 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7898,7 +7898,7 @@
 		(at 132.08 158.75 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7908,7 +7908,7 @@
 		(at 193.04 204.47 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7918,7 +7918,7 @@
 		(at 121.92 300.99 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7928,7 +7928,7 @@
 		(at 231.14 242.57 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7938,7 +7938,7 @@
 		(at 121.92 186.69 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7948,7 +7948,7 @@
 		(at 466.09 237.49 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7958,7 +7958,7 @@
 		(at 227.33 252.73 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7968,7 +7968,7 @@
 		(at 276.86 262.89 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7978,7 +7978,7 @@
 		(at 378.46 26.67 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7988,7 +7988,7 @@
 		(at 130.81 55.88 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7998,7 +7998,7 @@
 		(at 130.81 76.2 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8008,7 +8008,7 @@
 		(at 201.93 45.72 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8018,7 +8018,7 @@
 		(at 88.9 284.48 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8028,7 +8028,7 @@
 		(at 27.94 193.04 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8038,7 +8038,7 @@
 		(at 83.82 260.35 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8048,7 +8048,7 @@
 		(at 229.87 124.46 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8058,7 +8058,7 @@
 		(at 130.81 45.72 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8068,7 +8068,7 @@
 		(at 100.33 57.15 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8078,7 +8078,7 @@
 		(at 88.9 281.94 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8088,7 +8088,7 @@
 		(at 281.94 67.31 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8098,7 +8098,7 @@
 		(at 181.61 30.48 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8108,7 +8108,7 @@
 		(at 55.88 274.32 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8118,7 +8118,7 @@
 		(at 228.6 147.32 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8128,7 +8128,7 @@
 		(at 229.87 193.04 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8138,7 +8138,7 @@
 		(at 254 259.08 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8148,7 +8148,7 @@
 		(at 193.04 273.05 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8158,7 +8158,7 @@
 		(at 100.33 41.91 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8168,7 +8168,7 @@
 		(at 374.65 252.73 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8178,7 +8178,7 @@
 		(at 130.81 60.96 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8188,7 +8188,7 @@
 		(at 100.33 133.35 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8198,7 +8198,7 @@
 		(at 171.45 162.56 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8208,7 +8208,7 @@
 		(at 450.85 64.77 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8218,7 +8218,7 @@
 		(at 26.67 227.33 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8228,7 +8228,7 @@
 		(at 26.67 284.48 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8238,7 +8238,7 @@
 		(at 264.16 152.4 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8248,7 +8248,7 @@
 		(at 374.65 257.81 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8258,7 +8258,7 @@
 		(at 22.86 72.39 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8268,7 +8268,7 @@
 		(at 325.12 120.65 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8278,7 +8278,7 @@
 		(at 427.99 247.65 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8288,7 +8288,7 @@
 		(at 193.04 250.19 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8298,7 +8298,7 @@
 		(at 450.85 146.05 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8308,7 +8308,7 @@
 		(at 274.32 27.94 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8318,7 +8318,7 @@
 		(at 259.08 82.55 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8328,7 +8328,7 @@
 		(at 171.45 276.86 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8338,7 +8338,7 @@
 		(at 132.08 250.19 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8348,7 +8348,7 @@
 		(at 171.45 299.72 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8358,7 +8358,7 @@
 		(at 193.04 227.33 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8368,7 +8368,7 @@
 		(at 88.9 232.41 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8378,7 +8378,7 @@
 		(at 88.9 287.02 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8388,7 +8388,7 @@
 		(at 100.33 87.63 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8398,7 +8398,7 @@
 		(at 224.79 198.12 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8408,7 +8408,7 @@
 		(at 233.68 67.31 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8418,7 +8418,7 @@
 		(at 466.09 256.54 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8428,7 +8428,7 @@
 		(at 378.46 67.31 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8438,7 +8438,7 @@
 		(at 378.46 107.95 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8448,7 +8448,7 @@
 		(at 121.92 140.97 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8458,7 +8458,7 @@
 		(at 132.08 295.91 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8468,7 +8468,7 @@
 		(at 200.66 66.04 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8478,7 +8478,7 @@
 		(at 171.45 231.14 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8488,7 +8488,7 @@
 		(at 231.14 246.38 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8498,7 +8498,7 @@
 		(at 193.04 158.75 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8508,7 +8508,7 @@
 		(at 325.12 161.29 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8518,7 +8518,7 @@
 		(at 374.65 247.65 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8528,7 +8528,7 @@
 		(at 226.06 233.68 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8538,7 +8538,7 @@
 		(at 121.92 255.27 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8548,7 +8548,7 @@
 		(at 378.46 148.59 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8558,7 +8558,7 @@
 		(at 146.05 30.48 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8568,7 +8568,7 @@
 		(at 171.45 139.7 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8578,7 +8578,7 @@
 		(at 450.85 105.41 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8588,7 +8588,7 @@
 		(at 289.56 248.92 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8598,7 +8598,7 @@
 		(at 252.73 67.31 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8608,7 +8608,7 @@
 		(at 374.65 242.57 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8618,7 +8618,7 @@
 		(at 233.68 82.55 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8628,7 +8628,7 @@
 		(at 466.09 231.14 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8638,7 +8638,7 @@
 		(at 193.04 181.61 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8648,7 +8648,7 @@
 		(at 132.08 273.05 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8658,7 +8658,7 @@
 		(at 22.86 57.15 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8668,7 +8668,7 @@
 		(at 226.06 274.32 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8678,7 +8678,7 @@
 		(at 171.45 185.42 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8688,7 +8688,7 @@
 		(at 304.8 124.46 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8698,7 +8698,7 @@
 		(at 297.18 274.32 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8708,7 +8708,7 @@
 		(at 193.04 295.91 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8718,7 +8718,7 @@
 		(at 481.33 36.83 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8728,7 +8728,7 @@
 		(at 88.9 224.79 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8738,7 +8738,7 @@
 		(at 427.99 252.73 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8748,7 +8748,7 @@
 		(at 100.33 26.67 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8758,7 +8758,7 @@
 		(at 256.54 124.46 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8768,7 +8768,7 @@
 		(at 171.45 254 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8778,7 +8778,7 @@
 		(at 26.67 224.79 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8788,7 +8788,7 @@
 		(at 231.14 287.02 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8798,7 +8798,7 @@
 		(at 457.2 186.69 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8808,7 +8808,7 @@
 		(at 264.16 175.26 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8818,7 +8818,7 @@
 		(at 130.81 71.12 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8828,7 +8828,7 @@
 		(at 83.82 194.31 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8838,7 +8838,7 @@
 		(at 88.9 234.95 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8848,7 +8848,7 @@
 		(at 200.66 91.44 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8858,7 +8858,7 @@
 		(at 276.86 303.53 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8868,7 +8868,7 @@
 		(at 132.08 181.61 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8878,7 +8878,7 @@
 		(at 264.16 199.39 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8888,7 +8888,7 @@
 		(at 450.85 24.13 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8898,7 +8898,7 @@
 		(at 201.93 55.88 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8908,7 +8908,7 @@
 		(at 289.56 290.83 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8918,7 +8918,7 @@
 		(at 254 299.72 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8928,7 +8928,7 @@
 		(at 229.87 170.18 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8938,7 +8938,7 @@
 		(at 121.92 232.41 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8948,7 +8948,7 @@
 		(at 121.92 278.13 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8958,7 +8958,7 @@
 		(at 325.12 80.01 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8968,7 +8968,7 @@
 		(at 227.33 294.64 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8978,7 +8978,7 @@
 		(at 466.09 243.84 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8988,7 +8988,7 @@
 		(at 226.06 238.76 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8998,7 +8998,7 @@
 		(at 226.06 279.4 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9008,7 +9008,7 @@
 		(at 88.9 227.33 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9018,7 +9018,7 @@
 		(at 193.04 135.89 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9028,7 +9028,7 @@
 		(at 200.66 60.96 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9038,7 +9038,7 @@
 		(at 132.08 135.89 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9048,7 +9048,7 @@
 		(at 304.8 147.32 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9058,7 +9058,7 @@
 		(at 297.18 233.68 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9068,7 +9068,7 @@
 		(at 27.94 208.28 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9078,7 +9078,7 @@
 		(at 121.92 209.55 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9088,7 +9088,7 @@
 		(at 121.92 163.83 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9098,7 +9098,7 @@
 		(at 88.9 240.03 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9108,7 +9108,7 @@
 		(at 132.08 204.47 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9118,7 +9118,7 @@
 		(at 201.93 50.8 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9128,7 +9128,7 @@
 		(at 48.26 193.04 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9138,7 +9138,7 @@
 		(at 256.54 193.04 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9148,7 +9148,7 @@
 		(at 22.86 26.67 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9158,7 +9158,7 @@
 		(at 427.99 242.57 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9168,7 +9168,7 @@
 		(at 325.12 39.37 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9178,7 +9178,7 @@
 		(at 466.09 250.19 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9188,7 +9188,7 @@
 		(at 130.81 81.28 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9198,7 +9198,7 @@
 		(at 22.86 102.87 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9208,7 +9208,7 @@
 		(at 224.79 129.54 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9218,7 +9218,7 @@
 		(at 304.8 170.18 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9228,7 +9228,7 @@
 		(at 481.33 77.47 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9238,7 +9238,7 @@
 		(at 88.9 289.56 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9248,7 +9248,7 @@
 		(at 88.9 229.87 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9258,7 +9258,7 @@
 		(at 304.8 193.04 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9268,7 +9268,7 @@
 		(at 264.16 129.54 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9278,7 +9278,7 @@
 		(at 481.33 118.11 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9288,7 +9288,7 @@
 		(at 88.9 242.57 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9298,7 +9298,7 @@
 		(at 22.86 41.91 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9308,7 +9308,7 @@
 		(at 100.33 118.11 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9318,7 +9318,7 @@
 		(at 100.33 102.87 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9328,7 +9328,7 @@
 		(at 55.88 218.44 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9338,7 +9338,7 @@
 		(at 100.33 72.39 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9348,7 +9348,7 @@
 		(at 130.81 66.04 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9358,7 +9358,7 @@
 		(at 427.99 257.81 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9369,7 +9369,7 @@
 		(at 445.77 231.14 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9380,7 +9380,7 @@
 		(at 231.14 49.53 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9391,7 +9391,7 @@
 		(at 445.77 256.54 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9402,7 +9402,7 @@
 		(at 445.77 243.84 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9413,7 +9413,7 @@
 		(at 236.22 27.94 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9424,7 +9424,7 @@
 		(at 445.77 237.49 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9435,7 +9435,7 @@
 		(at 27.94 146.05 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -9446,7 +9446,7 @@
 		(at 396.24 236.22 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9457,7 +9457,7 @@
 		(at 342.9 236.22 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9468,7 +9468,7 @@
 		(at 445.77 250.19 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9479,7 +9479,7 @@
 		(at 209.55 73.66 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left)
 		)

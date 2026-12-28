@@ -1288,88 +1288,88 @@
         "exclude_dnp": true,
         "fields_ordered": [
           {
-            "name": "Reference",
+            "group_by": false,
             "label": "Reference",
-            "show": true,
-            "group_by": false
+            "name": "Reference",
+            "show": true
           },
           {
-            "name": "Value",
+            "group_by": true,
             "label": "Value",
-            "show": true,
-            "group_by": true
+            "name": "Value",
+            "show": true
           },
           {
-            "name": "${QUANTITY}",
+            "group_by": false,
             "label": "Qty",
-            "show": true,
-            "group_by": false
+            "name": "${QUANTITY}",
+            "show": true
           },
           {
-            "name": "Footprint",
+            "group_by": true,
             "label": "Footprint",
-            "show": true,
-            "group_by": true
+            "name": "Footprint",
+            "show": true
           },
           {
-            "name": "Description",
+            "group_by": true,
             "label": "Description",
-            "show": true,
-            "group_by": true
+            "name": "Description",
+            "show": true
           },
           {
-            "name": "Datasheet",
+            "group_by": false,
             "label": "Datasheet",
-            "show": true,
-            "group_by": false
+            "name": "Datasheet",
+            "show": true
           },
           {
-            "name": "MFN",
+            "group_by": false,
             "label": "MFN",
-            "show": true,
-            "group_by": false
+            "name": "MFN",
+            "show": true
           },
           {
-            "name": "MFP",
+            "group_by": true,
             "label": "MFP",
-            "show": true,
-            "group_by": true
+            "name": "MFP",
+            "show": true
           },
           {
-            "name": "S1PC",
+            "group_by": false,
             "label": "S1PC",
-            "show": true,
-            "group_by": false
+            "name": "S1PC",
+            "show": true
           },
           {
-            "name": "S1PL",
+            "group_by": false,
             "label": "S1PL",
-            "show": true,
-            "group_by": false
+            "name": "S1PL",
+            "show": true
           },
           {
-            "name": "S1PN",
+            "group_by": false,
             "label": "S1PN",
-            "show": true,
-            "group_by": false
+            "name": "S1PN",
+            "show": true
           },
           {
-            "name": "S2PC",
+            "group_by": false,
             "label": "S2PC",
-            "show": true,
-            "group_by": false
+            "name": "S2PC",
+            "show": true
           },
           {
-            "name": "S2PL",
+            "group_by": false,
             "label": "S2PL",
-            "show": true,
-            "group_by": false
+            "name": "S2PL",
+            "show": true
           },
           {
-            "name": "S2PN",
+            "group_by": false,
             "label": "S2PN",
-            "show": true,
-            "group_by": false
+            "name": "S2PN",
+            "show": true
           }
         ],
         "filter_string": "",
@@ -1384,88 +1384,88 @@
       "exclude_dnp": true,
       "fields_ordered": [
         {
-          "name": "Reference",
+          "group_by": false,
           "label": "Reference",
-          "show": true,
-          "group_by": false
+          "name": "Reference",
+          "show": true
         },
         {
-          "name": "Value",
+          "group_by": true,
           "label": "Value",
-          "show": true,
-          "group_by": true
+          "name": "Value",
+          "show": true
         },
         {
-          "name": "${QUANTITY}",
+          "group_by": false,
           "label": "Qty",
-          "show": true,
-          "group_by": false
+          "name": "${QUANTITY}",
+          "show": true
         },
         {
-          "name": "Footprint",
+          "group_by": true,
           "label": "Footprint",
-          "show": true,
-          "group_by": true
+          "name": "Footprint",
+          "show": true
         },
         {
-          "name": "Description",
+          "group_by": true,
           "label": "Description",
-          "show": true,
-          "group_by": true
+          "name": "Description",
+          "show": true
         },
         {
-          "name": "Datasheet",
+          "group_by": false,
           "label": "Datasheet",
-          "show": true,
-          "group_by": false
+          "name": "Datasheet",
+          "show": true
         },
         {
-          "name": "MFN",
+          "group_by": false,
           "label": "MFN",
-          "show": true,
-          "group_by": false
+          "name": "MFN",
+          "show": true
         },
         {
-          "name": "MFP",
+          "group_by": true,
           "label": "MFP",
-          "show": true,
-          "group_by": true
+          "name": "MFP",
+          "show": true
         },
         {
-          "name": "S1PC",
+          "group_by": false,
           "label": "S1PC",
-          "show": true,
-          "group_by": false
+          "name": "S1PC",
+          "show": true
         },
         {
-          "name": "S1PL",
+          "group_by": false,
           "label": "S1PL",
-          "show": true,
-          "group_by": false
+          "name": "S1PL",
+          "show": true
         },
         {
-          "name": "S1PN",
+          "group_by": false,
           "label": "S1PN",
-          "show": true,
-          "group_by": false
+          "name": "S1PN",
+          "show": true
         },
         {
-          "name": "S2PC",
+          "group_by": false,
           "label": "S2PC",
-          "show": true,
-          "group_by": false
+          "name": "S2PC",
+          "show": true
         },
         {
-          "name": "S2PL",
+          "group_by": false,
           "label": "S2PL",
-          "show": true,
-          "group_by": false
+          "name": "S2PL",
+          "show": true
         },
         {
-          "name": "S2PN",
+          "group_by": false,
           "label": "S2PN",
-          "show": true,
-          "group_by": false
+          "name": "S2PN",
+          "show": true
         }
       ],
       "filter_string": "",

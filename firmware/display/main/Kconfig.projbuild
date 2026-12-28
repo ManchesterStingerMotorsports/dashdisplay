@@ -5,7 +5,7 @@ menu "dashdisplay"
         default -1
         help
             Enter the datalogger's standard CAN ID in decimal.
-            MSM_CAN v1.1.0 runs at 1 Mbit/s with 8-byte Classical CAN frames.
+            The display expects 1 Mbit/s with 8-byte Classical CAN frames.
             The controller acknowledges traffic when enabled.
             Dashboard values remain simulated.
 endmenu

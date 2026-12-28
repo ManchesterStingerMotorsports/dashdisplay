@@ -134,164 +134,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "dashdisplay:Samtec_TLW_102_06_T_S"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_02x01"
-				(at 1.27 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes., script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_2x??_* Samtec_TLW-102-06-T-S"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Samtec_TLW_102_06_T_S_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 3.81 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -5300,6 +5142,164 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "dashdisplay:Samtec_TLW_102_06_T_S"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x01"
+				(at 1.27 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes., script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_* Samtec_TLW-102-06-T-S"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Samtec_TLW_102_06_T_S_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 3.81 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -6195,6 +6195,106 @@
 			(type default)
 		)
 		(uuid "faa2d1bf-2f6f-48f7-b0eb-9ba2d2c6ca56")
+	)
+	(wire
+		(pts
+			(xy 140.97 85.09) (xy 144.78 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "363b7afe-488a-443f-bd07-e0078f26522f")
+	)
+	(wire
+		(pts
+			(xy 140.97 82.55) (xy 144.78 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c84e02a-22a3-4fe2-befd-544ac15eb79f")
+	)
+	(wire
+		(pts
+			(xy 140.97 72.39) (xy 144.78 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94b46989-2a8d-4422-a5ab-d5836ef6b10f")
+	)
+	(wire
+		(pts
+			(xy 140.97 57.15) (xy 144.78 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcd292fc-03ce-4f3f-b86a-c100b5709dc6")
+	)
+	(wire
+		(pts
+			(xy 140.97 54.61) (xy 144.78 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eceb4bd8-8b19-4742-8ad3-c41e8aeb17c1")
+	)
+	(wire
+		(pts
+			(xy 80.01 80.01) (xy 76.2 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4297028b-09a1-4e85-bdc2-b4ea647dabb4")
+	)
+	(wire
+		(pts
+			(xy 80.01 77.47) (xy 76.2 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ef3d023-3f32-48fe-82be-7f020fb5fc00")
+	)
+	(wire
+		(pts
+			(xy 80.01 72.39) (xy 76.2 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79e7c650-f75c-45ca-aaf7-84d2a7e08dbf")
+	)
+	(wire
+		(pts
+			(xy 80.01 69.85) (xy 76.2 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcd82803-9239-4904-a025-aa37f7e4646a")
+	)
+	(wire
+		(pts
+			(xy 80.01 54.61) (xy 76.2 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4149b8be-34d9-4e30-ac85-c5f01dac7550")
 	)
 	(wire
 		(pts
@@ -7797,10 +7897,10 @@
 		(uuid "fde5fed9-fa36-4cfb-832c-73136906219c")
 	)
 	(label "SPI1_NCS"
-		(at 140.97 85.09 0)
+		(at 144.78 85.09 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7810,7 +7910,7 @@
 		(at 237.49 72.39 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7820,7 +7920,7 @@
 		(at 154.94 110.49 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7830,7 +7930,7 @@
 		(at 250.19 41.91 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7840,7 +7940,7 @@
 		(at 55.88 180.34 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7850,7 +7950,7 @@
 		(at 53.34 114.3 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7860,7 +7960,7 @@
 		(at 55.88 133.35 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7870,7 +7970,7 @@
 		(at 154.94 107.95 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7880,7 +7980,7 @@
 		(at 53.34 109.22 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7890,7 +7990,7 @@
 		(at 151.13 140.97 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7900,7 +8000,7 @@
 		(at 220.98 115.57 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7910,7 +8010,7 @@
 		(at 154.94 102.87 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7920,7 +8020,7 @@
 		(at 144.78 87.63 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7930,7 +8030,7 @@
 		(at 271.78 156.21 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7940,7 +8040,7 @@
 		(at 144.78 62.23 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7950,7 +8050,7 @@
 		(at 144.78 69.85 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -7960,7 +8060,7 @@
 		(at 55.88 137.16 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7970,7 +8070,7 @@
 		(at 77.47 36.83 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7980,7 +8080,7 @@
 		(at 107.95 175.26 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -7990,7 +8090,7 @@
 		(at 156.21 118.11 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8000,17 +8100,17 @@
 		(at 53.34 104.14 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "31630ee5-08ce-40a9-8dec-15c145f8893c")
 	)
 	(label "SPI0_SCLK"
-		(at 80.01 69.85 180)
+		(at 76.2 69.85 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8020,7 +8120,7 @@
 		(at 261.62 148.59 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8030,7 +8130,7 @@
 		(at 143.51 34.29 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8040,7 +8140,7 @@
 		(at 250.19 34.29 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8050,7 +8150,7 @@
 		(at 152.4 21.59 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8060,7 +8160,7 @@
 		(at 76.2 82.55 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8070,7 +8170,7 @@
 		(at 154.94 100.33 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8080,7 +8180,7 @@
 		(at 66.04 120.65 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8090,17 +8190,17 @@
 		(at 210.82 118.11 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "46f17238-8a86-42fa-a9fd-be51f506f7e6")
 	)
 	(label "SPI0_NCS"
-		(at 140.97 72.39 0)
+		(at 144.78 72.39 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8110,7 +8210,7 @@
 		(at 220.98 130.81 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8120,17 +8220,17 @@
 		(at 250.19 26.67 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "537e61e3-065a-456f-8d29-4eb12afffcdf")
 	)
 	(label "SPI1_SCLK"
-		(at 140.97 54.61 0)
+		(at 144.78 54.61 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8140,7 +8240,7 @@
 		(at 143.51 26.67 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8150,7 +8250,7 @@
 		(at 77.47 29.21 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8160,7 +8260,7 @@
 		(at 77.47 34.29 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8170,7 +8270,7 @@
 		(at 144.78 92.71 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8180,7 +8280,7 @@
 		(at 76.2 90.17 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8190,7 +8290,7 @@
 		(at 66.04 133.35 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8200,7 +8300,7 @@
 		(at 55.88 144.78 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8210,7 +8310,7 @@
 		(at 274.32 68.58 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8220,7 +8320,7 @@
 		(at 220.98 118.11 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8230,7 +8330,7 @@
 		(at 154.94 95.25 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8240,7 +8340,7 @@
 		(at 237.49 80.01 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8250,7 +8350,7 @@
 		(at 67.31 128.27 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8260,7 +8360,7 @@
 		(at 220.98 120.65 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8270,7 +8370,7 @@
 		(at 143.51 36.83 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8280,7 +8380,7 @@
 		(at 274.32 76.2 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8290,7 +8390,7 @@
 		(at 273.05 90.17 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8300,7 +8400,7 @@
 		(at 237.49 76.2 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8310,7 +8410,7 @@
 		(at 274.32 72.39 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8320,7 +8420,7 @@
 		(at 222.25 151.13 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8330,17 +8430,17 @@
 		(at 220.98 133.35 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "8c875065-be0e-41c1-a837-74699c7ba035")
 	)
 	(label "SPI1_INT_N"
-		(at 140.97 82.55 0)
+		(at 144.78 82.55 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8350,7 +8450,7 @@
 		(at 76.2 59.69 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8360,7 +8460,7 @@
 		(at 250.19 39.37 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8370,7 +8470,7 @@
 		(at 237.49 83.82 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8380,17 +8480,17 @@
 		(at 76.2 64.77 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "9849ffcd-e3fd-4534-b203-562c5949aba6")
 	)
 	(label "SPI0_MOSI"
-		(at 80.01 77.47 180)
+		(at 76.2 77.47 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8400,7 +8500,7 @@
 		(at 273.05 93.98 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8410,7 +8510,7 @@
 		(at 143.51 29.21 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8420,7 +8520,7 @@
 		(at 165.1 74.93 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8430,7 +8530,7 @@
 		(at 137.16 180.34 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8440,27 +8540,27 @@
 		(at 165.1 80.01 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "b7940250-3e74-4988-808a-104da1979721")
 	)
 	(label "SPI0_DATA_READY"
-		(at 80.01 80.01 180)
+		(at 76.2 80.01 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "b9119642-6804-4924-bf95-0e55ea9fa7f6")
 	)
 	(label "SPI0_MISO"
-		(at 80.01 72.39 180)
+		(at 76.2 72.39 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8470,7 +8570,7 @@
 		(at 274.32 80.01 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8480,17 +8580,17 @@
 		(at 250.19 24.13 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "bd7b6e7b-c396-41d0-bb45-19f53649ce32")
 	)
 	(label "SPI1_MISO"
-		(at 80.01 54.61 180)
+		(at 76.2 54.61 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8500,7 +8600,7 @@
 		(at 66.04 118.11 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8510,7 +8610,7 @@
 		(at 55.88 140.97 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8520,7 +8620,7 @@
 		(at 147.32 120.65 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8530,7 +8630,7 @@
 		(at 64.77 100.33 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8540,7 +8640,7 @@
 		(at 250.19 36.83 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8550,7 +8650,7 @@
 		(at 274.32 83.82 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8560,7 +8660,7 @@
 		(at 156.21 180.34 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8570,7 +8670,7 @@
 		(at 53.34 99.06 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8580,17 +8680,17 @@
 		(at 250.19 31.75 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "ee79b7db-2e70-4b09-a019-75893b3332a8")
 	)
 	(label "SPI1_MOSI"
-		(at 140.97 57.15 0)
+		(at 144.78 57.15 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8600,7 +8700,7 @@
 		(at 77.47 26.67 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8610,7 +8710,7 @@
 		(at 220.98 125.73 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8620,7 +8720,7 @@
 		(at 237.49 68.58 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8630,7 +8730,7 @@
 		(at 250.19 29.21 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8641,7 +8741,7 @@
 		(at 252.73 93.98 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8652,7 +8752,7 @@
 		(at 66.04 128.27 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8663,7 +8763,7 @@
 		(at 76.2 92.71 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8674,7 +8774,7 @@
 		(at 252.73 62.23 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8685,7 +8785,7 @@
 		(at 215.9 62.23 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8696,7 +8796,7 @@
 		(at 76.2 95.25 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8707,7 +8807,7 @@
 		(at 252.73 90.17 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8718,7 +8818,7 @@
 		(at 237.49 19.05 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8729,7 +8829,7 @@
 		(at 154.94 120.65 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -8740,7 +8840,7 @@
 		(at 148.59 59.69 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -8751,7 +8851,7 @@
 		(at 27.94 129.54 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -8762,7 +8862,7 @@
 		(at 27.94 93.98 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9066,7 +9166,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005dc6d7d8")
 		(property "Reference" "Module1"
-			(at 110.49 18.415 0)
+			(at 110.49 17.145 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9076,7 +9176,7 @@
 			)
 		)
 		(property "Value" "ComputeModule5-CM5"
-			(at 110.49 20.7264 0)
+			(at 110.49 19.4564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11459,6 +11559,7 @@
 		)
 		(property "Description" ""
 			(at 168.91 180.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11771,7 +11872,7 @@
 		(dnp yes)
 		(uuid "a747e8fd-28f4-402b-969b-2c8e62ca6408")
 		(property "Reference" "TP3"
-			(at 165.1 40.64 90)
+			(at 162.56 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11782,7 +11883,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 162.56 38.735 90)
+			(at 162.56 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

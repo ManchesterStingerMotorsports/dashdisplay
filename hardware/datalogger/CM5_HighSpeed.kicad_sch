@@ -522,393 +522,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "dashdisplay:TPD2E2U06QDBZRQ1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -3.81 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TPD2E2U06QDBZRQ1"
-				(at 0.508 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at -20.32 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf"
-				(at -5.08 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Dual-channel high-speed USB ESD protection, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TVS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPD2E2U06QDBZRQ1_0_1"
-				(rectangle
-					(start -5.08 5.08)
-					(end 2.54 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -3.556 4.318)
-					(end 0 -4.318)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.556 3.81) (xy -4.064 3.048) (xy -3.048 3.048) (xy -3.556 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.556 2.54)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.556 2.54) (xy -5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.556 2.032) (xy -4.064 1.27) (xy -3.048 1.27) (xy -3.556 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.048 3.81) (xy -4.064 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.048 2.032) (xy -4.064 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.032 4.318)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -1.27) (xy -2.54 -2.032) (xy -1.524 -2.032) (xy -2.032 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.032 -2.54)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -2.54) (xy -5.08 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -3.048) (xy -2.54 -3.81) (xy -1.524 -3.81) (xy -2.032 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.032 -4.318)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -4.318) (xy -2.032 4.318)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -3.048) (xy -2.54 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.016) (xy 1.016 -1.016) (xy -1.016 -1.016) (xy 0 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -4.318) (xy 0 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -4.318)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 1.016) (xy -1.016 1.016) (xy -1.016 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TPD2E2U06QDBZRQ1_1_1"
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "dashdisplay:749020310"
 			(pin_names
 				(offset 1.016)
@@ -5238,6 +4851,393 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "dashdisplay:TPD2E2U06QDBZRQ1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -3.81 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPD2E2U06QDBZRQ1"
+				(at 0.508 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at -20.32 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf"
+				(at -5.08 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual-channel high-speed USB ESD protection, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TVS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPD2E2U06QDBZRQ1_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -3.556 4.318)
+					(end 0 -4.318)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 3.81) (xy -4.064 3.048) (xy -3.048 3.048) (xy -3.556 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.556 2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 2.54) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 2.032) (xy -4.064 1.27) (xy -3.048 1.27) (xy -3.556 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 3.81) (xy -4.064 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 2.032) (xy -4.064 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.54 -2.032) (xy -1.524 -2.032) (xy -2.032 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -2.54) (xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.048) (xy -2.54 -3.81) (xy -1.524 -3.81) (xy -2.032 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -4.318) (xy -2.032 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -3.048) (xy -2.54 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.016) (xy 1.016 -1.016) (xy -1.016 -1.016) (xy 0 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.318) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy -1.016 1.016) (xy -1.016 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPD2E2U06QDBZRQ1_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "dashdisplay:TPD4EUSB30"
 			(pin_names
 				(offset 0)
@@ -8507,7 +8507,7 @@
 		(at 259.08 39.37 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8517,7 +8517,7 @@
 		(at 326.39 160.02 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8527,7 +8527,7 @@
 		(at 191.77 162.56 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8537,7 +8537,7 @@
 		(at 326.39 170.18 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8547,7 +8547,7 @@
 		(at 191.77 170.18 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8557,7 +8557,7 @@
 		(at 326.39 154.94 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8567,7 +8567,7 @@
 		(at 248.92 167.64 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8577,7 +8577,7 @@
 		(at 283.21 157.48 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8587,7 +8587,7 @@
 		(at 259.08 73.66 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8597,7 +8597,7 @@
 		(at 248.92 170.18 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8607,7 +8607,7 @@
 		(at 248.92 177.8 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8617,7 +8617,7 @@
 		(at 326.39 162.56 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8627,7 +8627,7 @@
 		(at 248.92 154.94 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8637,7 +8637,7 @@
 		(at 248.92 157.48 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8647,7 +8647,7 @@
 		(at 283.21 152.4 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8657,7 +8657,7 @@
 		(at 191.77 157.48 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8667,7 +8667,7 @@
 		(at 246.38 73.66 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8677,7 +8677,7 @@
 		(at 283.21 160.02 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8687,7 +8687,7 @@
 		(at 201.93 149.86 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8697,7 +8697,7 @@
 		(at 271.78 73.66 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8707,7 +8707,7 @@
 		(at 38.1 78.74 0)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8717,7 +8717,7 @@
 		(at 283.21 177.8 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8727,7 +8727,7 @@
 		(at 274.32 39.37 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8737,7 +8737,7 @@
 		(at 289.56 39.37 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8747,7 +8747,7 @@
 		(at 248.92 162.56 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8757,7 +8757,7 @@
 		(at 326.39 165.1 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8767,7 +8767,7 @@
 		(at 191.77 160.02 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8777,7 +8777,7 @@
 		(at 234.95 176.53 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8787,7 +8787,7 @@
 		(at 284.48 73.66 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8797,7 +8797,7 @@
 		(at 66.04 237.49 0)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8807,7 +8807,7 @@
 		(at 283.21 165.1 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8817,7 +8817,7 @@
 		(at 191.77 165.1 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8827,7 +8827,7 @@
 		(at 248.92 160.02 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8837,7 +8837,7 @@
 		(at 191.77 154.94 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8847,7 +8847,7 @@
 		(at 234.95 181.61 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8857,7 +8857,7 @@
 		(at 283.21 175.26 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8867,7 +8867,7 @@
 		(at 201.93 144.78 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8877,7 +8877,7 @@
 		(at 248.92 149.86 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8887,7 +8887,7 @@
 		(at 248.92 172.72 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8897,7 +8897,7 @@
 		(at 283.21 167.64 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8907,7 +8907,7 @@
 		(at 201.93 176.53 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8917,7 +8917,7 @@
 		(at 234.95 144.78 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8927,7 +8927,7 @@
 		(at 201.93 181.61 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8937,7 +8937,7 @@
 		(at 66.04 232.41 0)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8947,7 +8947,7 @@
 		(at 283.21 170.18 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8957,7 +8957,7 @@
 		(at 38.1 81.28 0)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8967,7 +8967,7 @@
 		(at 234.95 149.86 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -8977,7 +8977,7 @@
 		(at 248.92 165.1 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8987,7 +8987,7 @@
 		(at 191.77 172.72 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -8997,7 +8997,7 @@
 		(at 283.21 154.94 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9007,7 +9007,7 @@
 		(at 243.84 39.37 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9017,7 +9017,7 @@
 		(at 283.21 172.72 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9027,7 +9027,7 @@
 		(at 326.39 172.72 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9037,7 +9037,7 @@
 		(at 326.39 167.64 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9047,7 +9047,7 @@
 		(at 326.39 157.48 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9057,7 +9057,7 @@
 		(at 191.77 167.64 180)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -9067,7 +9067,7 @@
 		(at 283.21 162.56 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9077,7 +9077,7 @@
 		(at 248.92 175.26 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9087,7 +9087,7 @@
 		(at 283.21 149.86 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9097,7 +9097,7 @@
 		(at 248.92 152.4 0)
 		(effects
 			(font
-				(size 1.016 1.016)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -9108,7 +9108,7 @@
 		(at 179.07 149.86 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9119,7 +9119,7 @@
 		(at 46.99 43.18 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9130,7 +9130,7 @@
 		(at 46.99 48.26 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9141,7 +9141,7 @@
 		(at 46.99 58.42 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9152,7 +9152,7 @@
 		(at 66.04 237.49 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9163,7 +9163,7 @@
 		(at 46.99 38.1 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9174,7 +9174,7 @@
 		(at 46.99 55.88 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9185,7 +9185,7 @@
 		(at 309.88 149.86 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9196,7 +9196,7 @@
 		(at 120.65 43.18 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -9207,7 +9207,7 @@
 		(at 120.65 40.64 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -9218,7 +9218,7 @@
 		(at 66.04 232.41 180)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9229,7 +9229,7 @@
 		(at 46.99 63.5 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9240,7 +9240,7 @@
 		(at 46.99 40.64 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9251,7 +9251,7 @@
 		(at 46.99 50.8 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -9262,7 +9262,7 @@
 		(at 120.65 48.26 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -9273,7 +9273,7 @@
 		(at 304.8 102.87 0)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -9284,7 +9284,7 @@
 		(at 46.99 66.04 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -10359,6 +10359,7 @@
 		)
 		(property "Footprint" ""
 			(at 243.84 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10369,6 +10370,7 @@
 		)
 		(property "Datasheet" ""
 			(at 243.84 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10379,6 +10381,7 @@
 		)
 		(property "Description" ""
 			(at 243.84 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10669,6 +10672,7 @@
 		)
 		(property "Datasheet" "https://www.kyocera-avx.com/docs/catalogs/highvolt.pdf"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10679,6 +10683,7 @@
 		)
 		(property "Description" "Capacitor, X7R 3 kV"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10689,6 +10694,7 @@
 		)
 		(property "MFN" "KYOCERA AVX"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10699,6 +10705,7 @@
 		)
 		(property "MFP" "1812HC102KAT1A"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10709,6 +10716,7 @@
 		)
 		(property "S1PC" "0.68"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10719,6 +10727,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/KYOCERA-AVX/1812HC102KAT1A?qs=gU9jC5nNQTkdUPdbiDrXUg%3D%3D"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10729,6 +10738,7 @@
 		)
 		(property "S1PN" "581-1812HC102K"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10739,6 +10749,7 @@
 		)
 		(property "S2PC" "0.46"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10749,6 +10760,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/kyocera-avx/1812HC102KAT1A/608980"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10759,6 +10771,7 @@
 		)
 		(property "S2PN" "478-3006-1-ND"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10769,6 +10782,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10779,6 +10793,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10789,6 +10804,7 @@
 		)
 		(property "Sourced" ""
 			(at 284.48 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10935,6 +10951,7 @@
 		)
 		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10945,6 +10962,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10955,6 +10973,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10965,6 +10984,7 @@
 		)
 		(property "MFP" "RC0603FR-0775RL"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10975,6 +10995,7 @@
 		)
 		(property "S1PC" "0.075"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10985,6 +11006,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-0775RL?qs=NEN%2FsE%2FLsvOyCMLfQoUEYg%3D%3D"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10995,6 +11017,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-0775RL"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11005,6 +11028,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11015,6 +11039,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0775RL/727377"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11025,6 +11050,7 @@
 		)
 		(property "S2PN" "311-75.0HRCT-ND"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11035,6 +11061,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11045,6 +11072,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11055,6 +11083,7 @@
 		)
 		(property "Sourced" ""
 			(at 246.38 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11124,6 +11153,7 @@
 		)
 		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11134,6 +11164,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11144,6 +11175,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11154,6 +11186,7 @@
 		)
 		(property "MFP" "RC0603FR-0775RL"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11164,6 +11197,7 @@
 		)
 		(property "S1PC" "0.075"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11174,6 +11208,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-0775RL?qs=NEN%2FsE%2FLsvOyCMLfQoUEYg%3D%3D"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11184,6 +11219,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-0775RL"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11194,6 +11230,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11204,6 +11241,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0775RL/727377"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11214,6 +11252,7 @@
 		)
 		(property "S2PN" "311-75.0HRCT-ND"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11224,6 +11263,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11234,6 +11274,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11244,6 +11285,7 @@
 		)
 		(property "Sourced" ""
 			(at 271.78 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11301,6 +11343,7 @@
 		)
 		(property "Footprint" ""
 			(at 289.56 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11311,6 +11354,7 @@
 		)
 		(property "Datasheet" ""
 			(at 289.56 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11321,6 +11365,7 @@
 		)
 		(property "Description" ""
 			(at 289.56 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11688,6 +11733,7 @@
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206095.pdf"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11698,6 +11744,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11708,6 +11755,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11718,6 +11766,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11728,6 +11777,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11738,6 +11788,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11748,6 +11799,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11758,6 +11810,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11768,6 +11821,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11778,6 +11832,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11788,6 +11843,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11798,6 +11854,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11808,6 +11865,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 259.08 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11877,6 +11935,7 @@
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206095.pdf"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11887,6 +11946,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11897,6 +11957,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11907,6 +11968,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11917,6 +11979,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11927,6 +11990,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11937,6 +12001,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11947,6 +12012,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11957,6 +12023,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11967,6 +12034,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11977,6 +12045,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11987,6 +12056,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11997,6 +12067,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 274.32 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12066,6 +12137,7 @@
 		)
 		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12076,6 +12148,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12086,6 +12159,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12096,6 +12170,7 @@
 		)
 		(property "MFP" "RC0603FR-0775RL"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12106,6 +12181,7 @@
 		)
 		(property "S1PC" "0.075"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12116,6 +12192,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-0775RL?qs=NEN%2FsE%2FLsvOyCMLfQoUEYg%3D%3D"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12126,6 +12203,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-0775RL"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12136,6 +12214,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12146,6 +12225,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0775RL/727377"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12156,6 +12236,7 @@
 		)
 		(property "S2PN" "311-75.0HRCT-ND"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12166,6 +12247,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12176,6 +12258,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12186,6 +12269,7 @@
 		)
 		(property "Sourced" ""
 			(at 259.08 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12255,6 +12339,7 @@
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206095.pdf"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12265,6 +12350,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12275,6 +12361,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12285,6 +12372,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12295,6 +12383,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12305,6 +12394,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12315,6 +12405,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12325,6 +12416,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12335,6 +12427,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12345,6 +12438,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12355,6 +12449,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12365,6 +12460,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12375,6 +12471,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 289.56 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12691,6 +12788,7 @@
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012206095.pdf"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12701,6 +12799,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12711,6 +12810,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12721,6 +12821,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12731,6 +12832,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12741,6 +12843,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12751,6 +12854,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12761,6 +12865,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12771,6 +12876,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12781,6 +12887,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12791,6 +12898,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12801,6 +12909,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12811,6 +12920,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 243.84 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12880,6 +12990,7 @@
 		)
 		(property "Datasheet" "https://www.yageo.com/en/Product/Index/thick_film_chip_resistors"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12890,6 +13001,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12900,6 +13012,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12910,6 +13023,7 @@
 		)
 		(property "MFP" "RC0603FR-0775RL"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12920,6 +13034,7 @@
 		)
 		(property "S1PC" "0.075"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12930,6 +13045,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-0775RL?qs=NEN%2FsE%2FLsvOyCMLfQoUEYg%3D%3D"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12940,6 +13056,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-0775RL"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12950,6 +13067,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12960,6 +13078,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-0775RL/727377"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12970,6 +13089,7 @@
 		)
 		(property "S2PN" "311-75.0HRCT-ND"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12980,6 +13100,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12990,6 +13111,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13000,6 +13122,7 @@
 		)
 		(property "Sourced" ""
 			(at 284.48 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13057,6 +13180,7 @@
 		)
 		(property "Footprint" ""
 			(at 259.08 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13067,6 +13191,7 @@
 		)
 		(property "Datasheet" ""
 			(at 259.08 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13077,6 +13202,7 @@
 		)
 		(property "Description" ""
 			(at 259.08 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13460,6 +13586,7 @@
 		)
 		(property "Footprint" ""
 			(at 274.32 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13470,6 +13597,7 @@
 		)
 		(property "Datasheet" ""
 			(at 274.32 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13480,6 +13608,7 @@
 		)
 		(property "Description" ""
 			(at 274.32 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

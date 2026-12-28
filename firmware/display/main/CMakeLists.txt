@@ -16,15 +16,18 @@ idf_component_register(
                   esp_lcd esp_timer
 )
 
-# MSM_CAN v1.1.0. Compile the library without its example app_main.
-include(FetchContent)
-FetchContent_Declare(msm_can
-    GIT_REPOSITORY https://github.com/ManchesterStingerMotorsports/MSM_CAN.git
-    GIT_TAG 2257cd79c3e300bd5148132bfa4802234d5f76b7
+# Check on every build, including incremental builds that skip CMake configuration.
+idf_build_get_property(python PYTHON)
+set(msm_can_dir "${CMAKE_CURRENT_BINARY_DIR}/msm_can")
+add_custom_target(msm_can_release
+    COMMAND "${python}" "${CMAKE_CURRENT_LIST_DIR}/update_msm_can.py" "${msm_can_dir}"
+    BYPRODUCTS "${msm_can_dir}/MSM_CAN.cpp" "${msm_can_dir}/MSM_CAN.hpp"
+               "${msm_can_dir}/release.txt"
+    VERBATIM
 )
-FetchContent_MakeAvailable(msm_can)
-target_sources(${COMPONENT_LIB} PRIVATE "${msm_can_SOURCE_DIR}/main/MSM_CAN.cpp")
-target_include_directories(${COMPONENT_LIB} PRIVATE "${msm_can_SOURCE_DIR}/main")
+add_dependencies(${COMPONENT_LIB} msm_can_release)
+target_sources(${COMPONENT_LIB} PRIVATE "${msm_can_dir}/MSM_CAN.cpp")
+target_include_directories(${COMPONENT_LIB} PRIVATE "${msm_can_dir}")
 
 idf_component_get_property(lvgl_target lvgl__lvgl COMPONENT_LIB)
 target_compile_definitions(${lvgl_target} PUBLIC LV_KCONFIG_IGNORE LV_CONF_PATH=${CMAKE_CURRENT_LIST_DIR}/lv_conf.h)

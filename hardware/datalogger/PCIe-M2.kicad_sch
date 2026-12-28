@@ -2695,8 +2695,28 @@
 				)
 			)
 			(symbol "M.2_Washer_0_1"
-				(circle (center 0 0) (radius 3.81) (stroke (width 0.254) (type default)) (fill (type none)))
-				(circle (center 0 0) (radius 1.6764) (stroke (width 0.254) (type default)) (fill (type none)))
+				(circle
+					(center 0 0)
+					(radius 1.6764)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -3025,7 +3045,7 @@
 	)
 	(text "Activity LED"
 		(exclude_from_sim no)
-		(at 205.105 66.675 0)
+		(at 205.105 65.405 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4250,7 +4270,7 @@
 		(at 154.94 167.64 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -4260,7 +4280,7 @@
 		(at 34.29 167.64 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -4270,7 +4290,7 @@
 		(at 59.69 162.56 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -4280,7 +4300,7 @@
 		(at 224.79 125.73 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -4290,7 +4310,7 @@
 		(at 197.485 125.73 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -4300,7 +4320,7 @@
 		(at 144.78 27.94 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -4310,7 +4330,7 @@
 		(at 102.87 175.26 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -4321,7 +4341,7 @@
 		(at 123.19 52.07 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4332,7 +4352,7 @@
 		(at 124.46 118.11 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4343,7 +4363,7 @@
 		(at 123.19 49.53 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4354,7 +4374,7 @@
 		(at 123.19 39.37 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4365,7 +4385,7 @@
 		(at 123.19 54.61 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4376,7 +4396,7 @@
 		(at 80.01 149.86 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4387,7 +4407,7 @@
 		(at 123.19 41.91 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4398,7 +4418,7 @@
 		(at 123.19 46.99 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4409,7 +4429,7 @@
 		(at 123.19 36.83 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4420,7 +4440,7 @@
 		(at 34.29 167.64 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -4431,175 +4451,11 @@
 		(at 124.46 115.57 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify right)
 		)
 		(uuid "f6662114-e94f-4466-8b01-5f4d76363a86")
-	)
-	(symbol
-		(lib_id "dashdisplay:M.2_Washer")
-		(at 260.35 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0e8ce173-2ab1-4e58-aecb-55af0ea0d93b")
-		(property "Reference" "M3"
-			(at 267.97 157.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M.2 Washer"
-			(at 267.97 160.0199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vital-parts.co.uk/stainless-steel-2xd-form-a-flat-washers-din-125a/28929-wa125-m2-a2"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "M2 Form A flat washer, 2.2 mm ID, 5 mm OD, 0.30 mm thick, A2 stainless steel"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "UnitsPerRef" "1"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "OrderStatus" "Assembly hardware"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sourced" "Install between the M1 screw head and the SSD mounting tab."
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP" "WA125-M2-A2"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "Vital Parts"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "AltSupplier" "Vital Parts"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "AltPN" "WA125-M2-A2"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "AltLink" "https://www.vital-parts.co.uk/stainless-steel-2xd-form-a-flat-washers-din-125a/28929-wa125-m2-a2"
-			(at 260.35 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "datalogger"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
-					(reference "M3")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "dashdisplay:LED_Datalogger")
@@ -5296,7 +5152,7 @@
 		(dnp yes)
 		(uuid "0d6db532-f0dd-4c0d-bf0a-0aec728b6d4b")
 		(property "Reference" "TP1"
-			(at 209.55 78.74 90)
+			(at 208.28 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5307,7 +5163,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 207.01 76.835 90)
+			(at 207.01 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5379,6 +5235,170 @@
 			(project "datalogger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dashdisplay:M.2_Washer")
+		(at 260.35 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e8ce173-2ab1-4e58-aecb-55af0ea0d93b")
+		(property "Reference" "M3"
+			(at 267.97 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M.2 Washer"
+			(at 267.97 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vital-parts.co.uk/stainless-steel-2xd-form-a-flat-washers-din-125a/28929-wa125-m2-a2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M2 Form A flat washer, 2.2 mm ID, 5 mm OD, 0.30 mm thick, A2 stainless steel"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Assembly hardware"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Install between the M1 screw head and the SSD mounting tab."
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "WA125-M2-A2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Vital Parts"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltSupplier" "Vital Parts"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltPN" "WA125-M2-A2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AltLink" "https://www.vital-parts.co.uk/stainless-steel-2xd-form-a-flat-washers-din-125a/28929-wa125-m2-a2"
+			(at 260.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005ed4bb5b"
+					(reference "M3")
 					(unit 1)
 				)
 			)
@@ -10169,6 +10189,7 @@
 		)
 		(property "Description" ""
 			(at 195.58 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

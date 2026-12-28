@@ -1742,7 +1742,7 @@
 		(at 101.6 105.41 0)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1772,7 +1772,7 @@
 		(at 101.6 100.33 0)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1802,7 +1802,7 @@
 		(at 38.1 102.87 0)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1812,7 +1812,7 @@
 		(at 25.4 90.17 0)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1822,7 +1822,7 @@
 		(at 114.3 81.28 180)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -1882,7 +1882,7 @@
 		(at 60.96 40.64 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1912,7 +1912,7 @@
 		(at 58.42 100.33 180)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -1922,7 +1922,7 @@
 		(at 342.9 81.28 180)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -1942,7 +1942,7 @@
 		(at 60.96 30.48 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1952,7 +1952,7 @@
 		(at 60.96 35.56 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1962,7 +1962,7 @@
 		(at 58.42 105.41 180)
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -1973,7 +1973,7 @@
 		(at 43.18 40.64 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -1984,7 +1984,7 @@
 		(at 43.18 35.56 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -1995,7 +1995,7 @@
 		(at 43.18 30.48 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -2013,7 +2013,7 @@
 		(dnp no)
 		(uuid "0741d453-3bb4-42fc-ad1d-732e64dcdb8f")
 		(property "Reference" "C101"
-			(at 130.81 106.68 0)
+			(at 131.445 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2023,7 +2023,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 130.81 109.22 0)
+			(at 131.445 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2056,6 +2056,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2066,6 +2067,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2076,6 +2078,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2086,6 +2089,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2096,6 +2100,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2106,6 +2111,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2116,6 +2122,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2126,6 +2133,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2136,6 +2144,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2146,6 +2155,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2156,6 +2166,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2166,6 +2177,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 127 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2223,6 +2235,7 @@
 		)
 		(property "Footprint" ""
 			(at 38.1 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2233,6 +2246,7 @@
 		)
 		(property "Datasheet" ""
 			(at 38.1 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2243,6 +2257,7 @@
 		)
 		(property "Description" ""
 			(at 38.1 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2275,23 +2290,25 @@
 		(dnp no)
 		(uuid "10ea2591-1c72-4fe5-b02f-393df0a7a2e2")
 		(property "Reference" "D34"
-			(at 297.18 76.2 0)
+			(at 293.37 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "IN-PI15TAT5R5G5B"
-			(at 297.18 78.74 0)
+			(at 293.37 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "dashdisplay:LED_SK6805_EC15_1.5x1.5mm"
@@ -2318,6 +2335,7 @@
 		)
 		(property "Description" "Addressable GRB LED, 1.5 × 1.5 mm, 5 mA per channel"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2328,6 +2346,7 @@
 		)
 		(property "MFN" "Inolux"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2338,6 +2357,7 @@
 		)
 		(property "MFP" "IN-PI15TAT5R5G5B"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2348,6 +2368,7 @@
 		)
 		(property "S1PC" "0.396"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2358,6 +2379,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Inolux/IN-PI15TAT5R5G5B?qs=stqOd1AaK79AxVQMebgHsw%3D%3D"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2368,6 +2390,7 @@
 		)
 		(property "S1PN" "743-IN-PI15TAT5R5G5B"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2378,6 +2401,7 @@
 		)
 		(property "S2PC" "0.41"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2388,6 +2412,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2398,6 +2423,7 @@
 		)
 		(property "S2PN" "1830-IN-PI15TAT5R5G5BCT-ND"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2408,6 +2434,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2418,6 +2445,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2428,6 +2456,7 @@
 		)
 		(property "Sourced" "GRB, 800 kHz. Use reset low >200 µs. T0H 0.2–0.4 µs, T1H 0.58–1.0 µs."
 			(at 287.02 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2469,7 +2498,7 @@
 		(dnp no)
 		(uuid "1a1b700f-7475-4c6a-807b-e04af707a53c")
 		(property "Reference" "C106"
-			(at 107.95 114.3 0)
+			(at 108.585 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2479,7 +2508,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 107.95 116.84 0)
+			(at 108.585 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2512,6 +2541,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2522,6 +2552,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2532,6 +2563,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2542,6 +2574,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2552,6 +2585,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2562,6 +2596,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2572,6 +2607,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2582,6 +2618,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2592,6 +2629,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2602,6 +2640,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2612,6 +2651,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2622,6 +2662,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 104.14 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2700,6 +2741,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2710,6 +2752,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2720,6 +2763,7 @@
 		)
 		(property "MFP" "RC0603FR-07330RL"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2730,6 +2774,7 @@
 		)
 		(property "S1PC" "0.09"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2740,6 +2785,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07330RL?qs=diQw95jMAeN1335dAOzMfg%3D%3D"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2750,6 +2796,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07330RL"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2760,6 +2807,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2770,6 +2818,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07330RL/727162"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2780,6 +2829,7 @@
 		)
 		(property "S2PN" "311-330HRCT-ND"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2790,6 +2840,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2800,6 +2851,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2810,6 +2862,7 @@
 		)
 		(property "Sourced" ""
 			(at 93.98 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2845,23 +2898,25 @@
 		(dnp no)
 		(uuid "28ed32e5-24fb-4b69-9d29-b5d8b30881ef")
 		(property "Reference" "D32"
-			(at 190.5 76.2 0)
+			(at 186.69 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "IN-PI15TAT5R5G5B"
-			(at 190.5 78.74 0)
+			(at 186.69 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "dashdisplay:LED_SK6805_EC15_1.5x1.5mm"
@@ -2888,6 +2943,7 @@
 		)
 		(property "Description" "Addressable GRB LED, 1.5 × 1.5 mm, 5 mA per channel"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2898,6 +2954,7 @@
 		)
 		(property "MFN" "Inolux"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2908,6 +2965,7 @@
 		)
 		(property "MFP" "IN-PI15TAT5R5G5B"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2918,6 +2976,7 @@
 		)
 		(property "S1PC" "0.396"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2928,6 +2987,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Inolux/IN-PI15TAT5R5G5B?qs=stqOd1AaK79AxVQMebgHsw%3D%3D"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2938,6 +2998,7 @@
 		)
 		(property "S1PN" "743-IN-PI15TAT5R5G5B"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2948,6 +3009,7 @@
 		)
 		(property "S2PC" "0.41"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2958,6 +3020,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2968,6 +3031,7 @@
 		)
 		(property "S2PN" "1830-IN-PI15TAT5R5G5BCT-ND"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2978,6 +3042,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2988,6 +3053,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2998,6 +3064,7 @@
 		)
 		(property "Sourced" "GRB, 800 kHz. Use reset low >200 µs. T0H 0.2–0.4 µs, T1H 0.58–1.0 µs."
 			(at 180.34 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3039,7 +3106,7 @@
 		(dnp no)
 		(uuid "2986ae49-50f6-4611-9adb-5a0669e50224")
 		(property "Reference" "D29"
-			(at 35.56 66.04 0)
+			(at 35.56 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3049,7 +3116,7 @@
 			)
 		)
 		(property "Value" "APG1608ZGCK"
-			(at 35.56 68.58 0)
+			(at 35.56 67.945 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3082,6 +3149,7 @@
 		)
 		(property "Description" "Green indicator LED, 0603"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3092,6 +3160,7 @@
 		)
 		(property "MFN" "Kingbright"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3102,6 +3171,7 @@
 		)
 		(property "MFP" "APG1608ZGCK"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3112,6 +3182,7 @@
 		)
 		(property "S1PC" "0.336"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3122,6 +3193,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Kingbright/APG1608ZGCK?qs=Oo40KB9lBTmmOma0ledTcg%3D%3D"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3132,6 +3204,7 @@
 		)
 		(property "S1PN" "604-APG1608ZGCK"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3142,6 +3215,7 @@
 		)
 		(property "S2PC" "0.35"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3152,6 +3226,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/kingbright/APG1608ZGCK/7318966"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3162,6 +3237,7 @@
 		)
 		(property "S2PN" "754-2113-1-ND"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3172,6 +3248,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3182,6 +3259,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3192,6 +3270,7 @@
 		)
 		(property "Sourced" ""
 			(at 35.56 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3249,6 +3328,7 @@
 		)
 		(property "Footprint" ""
 			(at 355.6 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3259,6 +3339,7 @@
 		)
 		(property "Datasheet" ""
 			(at 355.6 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3269,6 +3350,7 @@
 		)
 		(property "Description" ""
 			(at 355.6 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3301,7 +3383,7 @@
 		(dnp no)
 		(uuid "35175f0d-49e6-40cf-a688-3162c552b4f5")
 		(property "Reference" "C104"
-			(at 290.83 106.68 0)
+			(at 291.465 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,7 +3393,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 290.83 109.22 0)
+			(at 291.465 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3344,6 +3426,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3354,6 +3437,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3364,6 +3448,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3374,6 +3459,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3384,6 +3470,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3394,6 +3481,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3404,6 +3492,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3414,6 +3503,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3424,6 +3514,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3434,6 +3525,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3444,6 +3536,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3454,6 +3547,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 287.02 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3511,6 +3605,7 @@
 		)
 		(property "Footprint" ""
 			(at 127 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3521,6 +3616,7 @@
 		)
 		(property "Datasheet" ""
 			(at 127 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3531,6 +3627,7 @@
 		)
 		(property "Description" ""
 			(at 127 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3563,7 +3660,7 @@
 		(dnp no)
 		(uuid "48a211c2-c569-4d74-802d-9a382b4afa63")
 		(property "Reference" "C102"
-			(at 184.15 106.68 0)
+			(at 184.785 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3573,7 +3670,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 184.15 109.22 0)
+			(at 184.785 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3606,6 +3703,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3616,6 +3714,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3626,6 +3725,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3636,6 +3736,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3646,6 +3747,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3656,6 +3758,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3666,6 +3769,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3676,6 +3780,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3686,6 +3791,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3696,6 +3802,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3706,6 +3813,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3716,6 +3824,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 180.34 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3794,6 +3903,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3804,6 +3914,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3814,6 +3925,7 @@
 		)
 		(property "MFP" "RC0603FR-07330RL"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3824,6 +3936,7 @@
 		)
 		(property "S1PC" "0.09"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3834,6 +3947,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07330RL?qs=diQw95jMAeN1335dAOzMfg%3D%3D"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3844,6 +3958,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07330RL"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3854,6 +3969,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3864,6 +3980,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07330RL/727162"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3874,6 +3991,7 @@
 		)
 		(property "S2PN" "311-330HRCT-ND"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3884,6 +4002,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3894,6 +4013,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3904,6 +4024,7 @@
 		)
 		(property "Sourced" ""
 			(at 207.01 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3939,7 +4060,7 @@
 		(dnp no)
 		(uuid "4a0e1ea5-cf15-4b0d-98b8-9e67427b86e9")
 		(property "Reference" "C103"
-			(at 237.49 106.68 0)
+			(at 238.125 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3949,7 +4070,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 237.49 109.22 0)
+			(at 238.125 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3982,6 +4103,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3992,6 +4114,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4002,6 +4125,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4012,6 +4136,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4022,6 +4147,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4032,6 +4158,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4042,6 +4169,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4052,6 +4180,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4062,6 +4191,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4072,6 +4202,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4082,6 +4213,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4092,6 +4224,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 233.68 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4149,6 +4282,7 @@
 		)
 		(property "Footprint" ""
 			(at 58.42 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4159,6 +4293,7 @@
 		)
 		(property "Datasheet" ""
 			(at 58.42 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4169,6 +4304,7 @@
 		)
 		(property "Description" ""
 			(at 58.42 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4223,6 +4359,7 @@
 		)
 		(property "Footprint" ""
 			(at 58.42 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4233,6 +4370,7 @@
 		)
 		(property "Datasheet" ""
 			(at 58.42 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4243,6 +4381,7 @@
 		)
 		(property "Description" ""
 			(at 58.42 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4297,6 +4436,7 @@
 		)
 		(property "Footprint" ""
 			(at 233.68 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4307,6 +4447,7 @@
 		)
 		(property "Datasheet" ""
 			(at 233.68 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4317,6 +4458,7 @@
 		)
 		(property "Description" ""
 			(at 233.68 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4371,6 +4513,7 @@
 		)
 		(property "Footprint" ""
 			(at 25.4 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4381,6 +4524,7 @@
 		)
 		(property "Datasheet" ""
 			(at 25.4 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4391,6 +4535,7 @@
 		)
 		(property "Description" ""
 			(at 25.4 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4466,6 +4611,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4476,6 +4622,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4486,6 +4633,7 @@
 		)
 		(property "MFP" "RC0603FR-07330RL"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4496,6 +4644,7 @@
 		)
 		(property "S1PC" "0.09"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4506,6 +4655,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07330RL?qs=diQw95jMAeN1335dAOzMfg%3D%3D"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4516,6 +4666,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07330RL"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4526,6 +4677,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4536,6 +4688,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07330RL/727162"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4546,6 +4699,7 @@
 		)
 		(property "S2PN" "311-330HRCT-ND"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4556,6 +4710,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4566,6 +4721,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4576,6 +4732,7 @@
 		)
 		(property "Sourced" ""
 			(at 260.35 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4633,6 +4790,7 @@
 		)
 		(property "Footprint" ""
 			(at 233.68 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4643,6 +4801,7 @@
 		)
 		(property "Datasheet" ""
 			(at 233.68 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4653,6 +4812,7 @@
 		)
 		(property "Description" ""
 			(at 233.68 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4707,6 +4867,7 @@
 		)
 		(property "Footprint" ""
 			(at 26.67 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4717,6 +4878,7 @@
 		)
 		(property "Datasheet" ""
 			(at 26.67 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4727,6 +4889,7 @@
 		)
 		(property "Description" ""
 			(at 26.67 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4759,7 +4922,7 @@
 		(dnp no)
 		(uuid "9f2c4d84-8ef9-4a44-b55c-c964b0bf9b69")
 		(property "Reference" "C105"
-			(at 359.41 106.68 0)
+			(at 360.045 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4769,7 +4932,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 359.41 109.22 0)
+			(at 360.045 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4802,6 +4965,7 @@
 		)
 		(property "Description" "Capacitor, X7R 50 V"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4812,6 +4976,7 @@
 		)
 		(property "MFN" "Würth Elektronik"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4822,6 +4987,7 @@
 		)
 		(property "MFP" "885012206095"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4832,6 +4998,7 @@
 		)
 		(property "S1PC" "0.024"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4842,6 +5009,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/885012206095?qs=0KOYDY2FL2%2FIErXVpcsrTQ%3D%3D"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4852,6 +5020,7 @@
 		)
 		(property "S1PN" "710-885012206095"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4862,6 +5031,7 @@
 		)
 		(property "S2PC" "0.024"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4872,6 +5042,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/885012206095/5453868"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4882,6 +5053,7 @@
 		)
 		(property "S2PN" "732-8013-1-ND"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4892,6 +5064,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4902,6 +5075,7 @@
 		)
 		(property "OrderStatus" "Request from Würth"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4912,6 +5086,7 @@
 		)
 		(property "Sourced" "Würth team allocation pending"
 			(at 355.6 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4969,6 +5144,7 @@
 		)
 		(property "Footprint" ""
 			(at 180.34 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4979,6 +5155,7 @@
 		)
 		(property "Datasheet" ""
 			(at 180.34 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4989,6 +5166,7 @@
 		)
 		(property "Description" ""
 			(at 180.34 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5043,6 +5221,7 @@
 		)
 		(property "Footprint" ""
 			(at 180.34 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5053,6 +5232,7 @@
 		)
 		(property "Datasheet" ""
 			(at 180.34 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5063,6 +5243,7 @@
 		)
 		(property "Description" ""
 			(at 180.34 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5138,6 +5319,7 @@
 		)
 		(property "Description" "74AHCT2G125DP,125"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5148,6 +5330,7 @@
 		)
 		(property "MFN" "Nexperia"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5158,6 +5341,7 @@
 		)
 		(property "MFP" "74AHCT2G125DP,125"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5168,6 +5352,7 @@
 		)
 		(property "S1PC" "0.269"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5178,6 +5363,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Nexperia/74AHCT2G125DP125?qs=P62ublwmbi%2FS7fXZumeLoQ%3D%3D"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5188,6 +5374,7 @@
 		)
 		(property "S1PN" "771-AHCT2G125DP125"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5198,6 +5385,7 @@
 		)
 		(property "S2PC" "0.28"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5208,6 +5396,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/nexperia-usa-inc/74AHCT2G125DP-125/1229696"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5218,6 +5407,7 @@
 		)
 		(property "S2PN" "1727-6544-1-ND"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5228,6 +5418,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5238,6 +5429,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5248,6 +5440,7 @@
 		)
 		(property "Sourced" ""
 			(at 73.66 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5323,6 +5516,7 @@
 		)
 		(property "Footprint" ""
 			(at 355.6 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5333,6 +5527,7 @@
 		)
 		(property "Datasheet" ""
 			(at 355.6 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5343,6 +5538,7 @@
 		)
 		(property "Description" ""
 			(at 355.6 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5418,6 +5614,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5428,6 +5625,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5438,6 +5636,7 @@
 		)
 		(property "MFP" "RC0603FR-07100KL"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5448,6 +5647,7 @@
 		)
 		(property "S1PC" "0.09"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5458,6 +5658,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07100KL?qs=e1ok2LiJcmaihem8Va5%2Fsw%3D%3D"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5468,6 +5669,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07100KL"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5478,6 +5680,7 @@
 		)
 		(property "S2PC" "0.0105"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5488,6 +5691,7 @@
 		)
 		(property "S2PL" "https://uk.farnell.com/yageo/rc0603fr-07100kl/res-100k-1-0-1w-0603-thick-film/dp/9238727"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5498,6 +5702,7 @@
 		)
 		(property "S2PN" "9238727"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5508,6 +5713,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5518,6 +5724,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5528,6 +5735,7 @@
 		)
 		(property "Sourced" "Farnell UK minimum order 10."
 			(at 25.4 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5585,6 +5793,7 @@
 		)
 		(property "Footprint" ""
 			(at 287.02 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5595,6 +5804,7 @@
 		)
 		(property "Datasheet" ""
 			(at 287.02 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5605,6 +5815,7 @@
 		)
 		(property "Description" ""
 			(at 287.02 114.3 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5680,6 +5891,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5690,6 +5902,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5700,6 +5913,7 @@
 		)
 		(property "MFP" "RC0603FR-07100KL"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5710,6 +5924,7 @@
 		)
 		(property "S1PC" "0.09"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5720,6 +5935,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07100KL?qs=e1ok2LiJcmaihem8Va5%2Fsw%3D%3D"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5730,6 +5946,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07100KL"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5740,6 +5957,7 @@
 		)
 		(property "S2PC" "0.0105"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5750,6 +5968,7 @@
 		)
 		(property "S2PL" "https://uk.farnell.com/yageo/rc0603fr-07100kl/res-100k-1-0-1w-0603-thick-film/dp/9238727"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5760,6 +5979,7 @@
 		)
 		(property "S2PN" "9238727"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5770,6 +5990,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5780,6 +6001,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5790,6 +6012,7 @@
 		)
 		(property "Sourced" "Farnell UK minimum order 10."
 			(at 38.1 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5847,6 +6070,7 @@
 		)
 		(property "Footprint" ""
 			(at 104.14 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5857,6 +6081,7 @@
 		)
 		(property "Datasheet" ""
 			(at 104.14 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5867,6 +6092,7 @@
 		)
 		(property "Description" ""
 			(at 104.14 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5942,6 +6168,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5952,6 +6179,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5962,6 +6190,7 @@
 		)
 		(property "MFP" "RC0603FR-07330RL"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5972,6 +6201,7 @@
 		)
 		(property "S1PC" "0.09"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5982,6 +6212,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07330RL?qs=diQw95jMAeN1335dAOzMfg%3D%3D"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5992,6 +6223,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07330RL"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6002,6 +6234,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6012,6 +6245,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07330RL/727162"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6022,6 +6256,7 @@
 		)
 		(property "S2PN" "311-330HRCT-ND"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6032,6 +6267,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6042,6 +6278,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6052,6 +6289,7 @@
 		)
 		(property "Sourced" ""
 			(at 153.67 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6087,23 +6325,25 @@
 		(dnp no)
 		(uuid "d3d2f81c-6dba-498f-8df7-99460a2d45bf")
 		(property "Reference" "D33"
-			(at 243.84 76.2 0)
+			(at 240.03 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "IN-PI15TAT5R5G5B"
-			(at 243.84 78.74 0)
+			(at 240.03 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "dashdisplay:LED_SK6805_EC15_1.5x1.5mm"
@@ -6130,6 +6370,7 @@
 		)
 		(property "Description" "Addressable GRB LED, 1.5 × 1.5 mm, 5 mA per channel"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6140,6 +6381,7 @@
 		)
 		(property "MFN" "Inolux"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6150,6 +6392,7 @@
 		)
 		(property "MFP" "IN-PI15TAT5R5G5B"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6160,6 +6403,7 @@
 		)
 		(property "S1PC" "0.396"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6170,6 +6414,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Inolux/IN-PI15TAT5R5G5B?qs=stqOd1AaK79AxVQMebgHsw%3D%3D"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6180,6 +6425,7 @@
 		)
 		(property "S1PN" "743-IN-PI15TAT5R5G5B"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6190,6 +6436,7 @@
 		)
 		(property "S2PC" "0.41"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6200,6 +6447,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6210,6 +6458,7 @@
 		)
 		(property "S2PN" "1830-IN-PI15TAT5R5G5BCT-ND"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6220,6 +6469,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6230,6 +6480,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6240,6 +6491,7 @@
 		)
 		(property "Sourced" "GRB, 800 kHz. Use reset low >200 µs. T0H 0.2–0.4 µs, T1H 0.58–1.0 µs."
 			(at 233.68 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6303,6 +6555,7 @@
 		)
 		(property "Footprint" ""
 			(at 127 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6313,6 +6566,7 @@
 		)
 		(property "Datasheet" ""
 			(at 127 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6323,6 +6577,7 @@
 		)
 		(property "Description" ""
 			(at 127 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6398,6 +6653,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6408,6 +6664,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6418,6 +6675,7 @@
 		)
 		(property "MFP" "RC0603FR-07680RL"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6428,6 +6686,7 @@
 		)
 		(property "S1PC" "0.075"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6438,6 +6697,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07680RL?qs=2cAdsCoAWRH4RP9ApRPkoA%3D%3D"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6448,6 +6708,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07680RL"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6458,6 +6719,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6468,6 +6730,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07680RL/727355"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6478,6 +6741,7 @@
 		)
 		(property "S2PN" "311-680HRCT-ND"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6488,6 +6752,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6498,6 +6763,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6508,6 +6774,7 @@
 		)
 		(property "Sourced" ""
 			(at 55.88 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6543,23 +6810,25 @@
 		(dnp no)
 		(uuid "f5e387ac-9198-4a41-b9a7-f39fd172ce7f")
 		(property "Reference" "D31"
-			(at 365.76 76.2 0)
+			(at 361.95 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "IN-PI15TAT5R5G5B"
-			(at 365.76 78.74 0)
+			(at 361.95 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "dashdisplay:LED_SK6805_EC15_1.5x1.5mm"
@@ -6586,6 +6855,7 @@
 		)
 		(property "Description" "Addressable GRB LED, 1.5 × 1.5 mm, 5 mA per channel"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6596,6 +6866,7 @@
 		)
 		(property "MFN" "Inolux"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6606,6 +6877,7 @@
 		)
 		(property "MFP" "IN-PI15TAT5R5G5B"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6616,6 +6888,7 @@
 		)
 		(property "S1PC" "0.396"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6626,6 +6899,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Inolux/IN-PI15TAT5R5G5B?qs=stqOd1AaK79AxVQMebgHsw%3D%3D"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6636,6 +6910,7 @@
 		)
 		(property "S1PN" "743-IN-PI15TAT5R5G5B"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6646,6 +6921,7 @@
 		)
 		(property "S2PC" "0.41"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6656,6 +6932,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6666,6 +6943,7 @@
 		)
 		(property "S2PN" "1830-IN-PI15TAT5R5G5BCT-ND"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6676,6 +6954,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6686,6 +6965,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6696,6 +6976,7 @@
 		)
 		(property "Sourced" "GRB, 800 kHz. Use reset low >200 µs. T0H 0.2–0.4 µs, T1H 0.58–1.0 µs."
 			(at 355.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6780,6 +7061,7 @@
 		)
 		(property "Description" "Chip resistor 1%"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6790,6 +7072,7 @@
 		)
 		(property "MFN" "YAGEO"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6800,6 +7083,7 @@
 		)
 		(property "MFP" "RC0603FR-07330RL"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6810,6 +7094,7 @@
 		)
 		(property "S1PC" "0.09"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6820,6 +7105,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07330RL?qs=diQw95jMAeN1335dAOzMfg%3D%3D"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6830,6 +7116,7 @@
 		)
 		(property "S1PN" "603-RC0603FR-07330RL"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6840,6 +7127,7 @@
 		)
 		(property "S2PC" "0.08"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6850,6 +7138,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07330RL/727162"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6860,6 +7149,7 @@
 		)
 		(property "S2PN" "311-330HRCT-ND"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6870,6 +7160,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6880,6 +7171,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6890,6 +7182,7 @@
 		)
 		(property "Sourced" ""
 			(at 93.98 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6947,6 +7240,7 @@
 		)
 		(property "Footprint" ""
 			(at 287.02 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6957,6 +7251,7 @@
 		)
 		(property "Datasheet" ""
 			(at 287.02 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6967,6 +7262,7 @@
 		)
 		(property "Description" ""
 			(at 287.02 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6999,23 +7295,25 @@
 		(dnp no)
 		(uuid "ff5b3195-f80b-4eac-aed7-361aa97b5042")
 		(property "Reference" "D30"
-			(at 137.16 76.2 0)
+			(at 133.35 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "IN-PI15TAT5R5G5B"
-			(at 137.16 78.74 0)
+			(at 133.35 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "dashdisplay:LED_SK6805_EC15_1.5x1.5mm"
@@ -7042,6 +7340,7 @@
 		)
 		(property "Description" "Addressable GRB LED, 1.5 × 1.5 mm, 5 mA per channel"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7052,6 +7351,7 @@
 		)
 		(property "MFN" "Inolux"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7062,6 +7362,7 @@
 		)
 		(property "MFP" "IN-PI15TAT5R5G5B"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7072,6 +7373,7 @@
 		)
 		(property "S1PC" "0.396"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7082,6 +7384,7 @@
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Inolux/IN-PI15TAT5R5G5B?qs=stqOd1AaK79AxVQMebgHsw%3D%3D"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7092,6 +7395,7 @@
 		)
 		(property "S1PN" "743-IN-PI15TAT5R5G5B"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7102,6 +7406,7 @@
 		)
 		(property "S2PC" "0.41"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7112,6 +7417,7 @@
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7122,6 +7428,7 @@
 		)
 		(property "S2PN" "1830-IN-PI15TAT5R5G5BCT-ND"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7132,6 +7439,7 @@
 		)
 		(property "UnitsPerRef" "1"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7142,6 +7450,7 @@
 		)
 		(property "OrderStatus" "Mouser UK"
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7152,6 +7461,7 @@
 		)
 		(property "Sourced" "GRB, 800 kHz. Use reset low >200 µs. T0H 0.2–0.4 µs, T1H 0.58–1.0 µs."
 			(at 127 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7215,6 +7525,7 @@
 		)
 		(property "Footprint" ""
 			(at 73.66 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7225,6 +7536,7 @@
 		)
 		(property "Datasheet" ""
 			(at 73.66 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7235,6 +7547,7 @@
 		)
 		(property "Description" ""
 			(at 73.66 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

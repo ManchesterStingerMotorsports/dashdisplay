@@ -8,30 +8,6 @@
 		(title "VCU flex interface")
 	)
 	(lib_symbols
-(symbol "dashdisplay:686612050001"
- (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no)
- (duplicate_pin_numbers_are_jumpers no)
- (property "Reference" "W" (at 0 3.81 0) (effects (font (size 1.27 1.27))))
-(property "Value" "686612050001" (at 0 -3.81 0) (effects (font (size 1.27 1.27))))
-(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "Description" "VCU J13 to J5, WR-FFC Type 1, 12-way, 1 mm pitch, 50 mm, same-side contacts" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "Datasheet" "https://www.we-online.com/components/products/datasheet/686612050001.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "MFN" "Würth Elektronik" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "MFP" "686612050001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S1PC" "2.45" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/686612050001?qs=E2PpAYvlWVvC%252Bt0p7z%252BnFA%3D%3D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S1PN" "710-686612050001" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S2PC" "2.4" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/686612050001/2811331" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S2PN" "732-3609-ND" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "OrderStatus" "Request from Würth" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "Sourced" "Würth team allocation pending" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "UnitsPerRef" "1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
- (symbol "686612050001_0_1"
-  (rectangle (start -6.35 1.27) (end 6.35 -1.27) (stroke (width 0.254) (type default)) (fill (type none)))
-  (polyline (pts (xy -4.445 1.27) (xy -4.445 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
-  (polyline (pts (xy 4.445 1.27) (xy 4.445 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))))
- (embedded_fonts no))
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -854,6 +830,225 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "dashdisplay:686612050001"
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "W"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "686612050001"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/686612050001.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "VCU J13 to J5, WR-FFC Type 1, 12-way, 1 mm pitch, 50 mm, same-side contacts"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MFN" "Würth Elektronik"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MFP" "686612050001"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "S1PC" "2.45"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/686612050001?qs=E2PpAYvlWVvC%252Bt0p7z%252BnFA%3D%3D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "S1PN" "710-686612050001"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "S2PC" "2.4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/686612050001/2811331"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "S2PN" "732-3609-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "OrderStatus" "Request from Würth"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sourced" "Würth team allocation pending"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "UnitsPerRef" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "686612050001_0_1"
+				(rectangle
+					(start -6.35 1.27)
+					(end 6.35 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.445 1.27) (xy -4.445 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 1.27) (xy 4.445 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -1792,7 +1987,7 @@
 		(at 86.36 73.66 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1802,7 +1997,7 @@
 		(at 205.74 95.25 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1812,7 +2007,7 @@
 		(at 60.96 90.17 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1822,7 +2017,7 @@
 		(at 60.96 86.36 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1832,7 +2027,7 @@
 		(at 270.51 69.85 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right bottom)
 		)
@@ -1842,7 +2037,7 @@
 		(at 86.36 93.98 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1852,7 +2047,7 @@
 		(at 60.96 78.74 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1862,7 +2057,7 @@
 		(at 60.96 93.98 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1872,7 +2067,7 @@
 		(at 86.36 96.52 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1892,7 +2087,7 @@
 		(at 86.36 71.12 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1902,7 +2097,7 @@
 		(at 86.36 81.28 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1912,7 +2107,7 @@
 		(at 86.36 88.9 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1922,7 +2117,7 @@
 		(at 60.96 82.55 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1932,7 +2127,7 @@
 		(at 86.36 86.36 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify left bottom)
 		)
@@ -1943,7 +2138,7 @@
 		(at 43.18 86.36 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -1954,7 +2149,7 @@
 		(at 43.18 90.17 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -1965,7 +2160,7 @@
 		(at 43.18 93.98 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -1976,7 +2171,7 @@
 		(at 43.18 78.74 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -1987,7 +2182,7 @@
 		(at 43.18 97.79 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -1998,7 +2193,7 @@
 		(at 177.8 69.85 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -2009,7 +2204,7 @@
 		(at 43.18 82.55 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1 1)
 			)
 			(justify right)
 		)
@@ -2364,6 +2559,7 @@
 		)
 		(property "Footprint" ""
 			(at 101.6 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2374,6 +2570,7 @@
 		)
 		(property "Datasheet" ""
 			(at 101.6 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2384,6 +2581,7 @@
 		)
 		(property "Description" ""
 			(at 101.6 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3291,6 +3489,7 @@
 		)
 		(property "Footprint" ""
 			(at 101.6 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3301,6 +3500,7 @@
 		)
 		(property "Datasheet" ""
 			(at 101.6 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,6 +3511,7 @@
 		)
 		(property "Description" ""
 			(at 101.6 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3923,6 +4124,7 @@
 		)
 		(property "Footprint" ""
 			(at 101.6 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3933,6 +4135,7 @@
 		)
 		(property "Datasheet" ""
 			(at 101.6 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3943,6 +4146,7 @@
 		)
 		(property "Description" ""
 			(at 101.6 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3997,6 +4201,7 @@
 		)
 		(property "Footprint" ""
 			(at 101.6 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4007,6 +4212,7 @@
 		)
 		(property "Datasheet" ""
 			(at 101.6 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4017,6 +4223,7 @@
 		)
 		(property "Description" ""
 			(at 101.6 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4037,25 +4244,198 @@
 			)
 		)
 	)
-(symbol
- (lib_id "dashdisplay:686612050001") (at 40.64 66.04 0)
- (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
- (uuid "eeeadb2e-d29f-463c-9949-d6e781032d18")
- (property "Reference" "W1" (at 40.64 62.23 0) (effects (font (size 1.27 1.27))))
-(property "Value" "686612050001" (at 40.64 69.85 0) (effects (font (size 1.27 1.27))))
-(property "Footprint" "" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "Description" "VCU J13 to J5, WR-FFC Type 1, 12-way, 1 mm pitch, 50 mm, same-side contacts" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "Datasheet" "https://www.we-online.com/components/products/datasheet/686612050001.pdf" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "MFN" "Würth Elektronik" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "MFP" "686612050001" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S1PC" "2.45" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/686612050001?qs=E2PpAYvlWVvC%252Bt0p7z%252BnFA%3D%3D" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S1PN" "710-686612050001" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S2PC" "2.4" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/686612050001/2811331" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "S2PN" "732-3609-ND" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "OrderStatus" "Request from Würth" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "Sourced" "Würth team allocation pending" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-(property "UnitsPerRef" "1" (at 40.64 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
- (instances (project "datalogger" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/ec19e99b-e40b-42ca-865b-5a6b760a363d" (reference "W1") (unit 1)))))
+	(symbol
+		(lib_id "dashdisplay:686612050001")
+		(at 40.64 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "eeeadb2e-d29f-463c-9949-d6e781032d18")
+		(property "Reference" "W1"
+			(at 40.64 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "686612050001"
+			(at 40.64 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/686612050001.pdf"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "VCU J13 to J5, WR-FFC Type 1, 12-way, 1 mm pitch, 50 mm, same-side contacts"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Würth Elektronik"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "686612050001"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "2.45"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/686612050001?qs=E2PpAYvlWVvC%252Bt0p7z%252BnFA%3D%3D"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "710-686612050001"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "2.4"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/würth-elektronik/686612050001/2811331"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "732-3609-ND"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OrderStatus" "Request from Würth"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" "Würth team allocation pending"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UnitsPerRef" "1"
+			(at 40.64 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/ec19e99b-e40b-42ca-865b-5a6b760a363d"
+					(reference "W1")
+					(unit 1)
+				)
+			)
+		)
+	)
 )
