@@ -134,7 +134,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:Samtec_TLW_102_06_T_S"
+		(symbol "dashdisplay:Samtec_TLW_102_06_T_S"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -587,7 +587,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:Battery_Cell_Datalogger"
+		(symbol "dashdisplay:Battery_Cell_Datalogger"
 			(pin_numbers
 				(hide yes)
 			)
@@ -778,7 +778,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:ComputeModule5-CM5"
+		(symbol "dashdisplay:ComputeModule5-CM5"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4545,7 +4545,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:LED_Datalogger"
+		(symbol "dashdisplay:LED_Datalogger"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4735,7 +4735,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:Micro_SD_Card_Det2_Datalogger"
+		(symbol "dashdisplay:Micro_SD_Card_Det2_Datalogger"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5134,7 +5134,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:RT9742GGJ5"
+		(symbol "dashdisplay:RT9742GGJ5"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -8769,7 +8769,7 @@
 		(uuid "d4b3b2cf-d25d-46c7-bf84-c7a9de5cadf8")
 	)
 	(symbol
-		(lib_id "datalogger:RT9742GGJ5")
+		(lib_id "dashdisplay:RT9742GGJ5")
 		(at 240.03 161.29 0)
 		(unit 1)
 		(body_style 1)
@@ -9055,7 +9055,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:ComputeModule5-CM5")
+		(lib_id "dashdisplay:ComputeModule5-CM5")
 		(at 113.03 80.01 0)
 		(unit 1)
 		(body_style 1)
@@ -10215,7 +10215,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:LED_Datalogger")
+		(lib_id "dashdisplay:LED_Datalogger")
 		(at 157.48 30.48 90)
 		(unit 1)
 		(body_style 1)
@@ -10821,7 +10821,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:Micro_SD_Card_Det2_Datalogger")
+		(lib_id "dashdisplay:Micro_SD_Card_Det2_Datalogger")
 		(at 255.27 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -11202,7 +11202,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:Battery_Cell_Datalogger")
+		(lib_id "dashdisplay:Battery_Cell_Datalogger")
 		(at 99.06 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -12048,7 +12048,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:Samtec_TLW_102_06_T_S")
+		(lib_id "dashdisplay:Samtec_TLW_102_06_T_S")
 		(at 45.72 180.34 0)
 		(unit 1)
 		(body_style 1)

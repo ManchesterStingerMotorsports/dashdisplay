@@ -1,4 +1,4 @@
 (sym_lib_table
   (version 7)
-  (lib (name "display")(type "KiCad")(uri "${KIPRJMOD}/display.kicad_sym")(options "")(descr "DART display symbols"))
+  (lib (name "dashdisplay")(type "KiCad")(uri "${KIPRJMOD}/../dashdisplay.kicad_sym")(options "")(descr "Shared DashDisplay symbols"))
 )

@@ -723,7 +723,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:IN-PI15TAT5R5G5B"
+		(symbol "dashdisplay:IN-PI15TAT5R5G5B"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2264,7 +2264,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:IN-PI15TAT5R5G5B")
+		(lib_id "dashdisplay:IN-PI15TAT5R5G5B")
 		(at 287.02 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -2834,7 +2834,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:IN-PI15TAT5R5G5B")
+		(lib_id "dashdisplay:IN-PI15TAT5R5G5B")
 		(at 180.34 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6076,7 +6076,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:IN-PI15TAT5R5G5B")
+		(lib_id "dashdisplay:IN-PI15TAT5R5G5B")
 		(at 233.68 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6532,7 +6532,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:IN-PI15TAT5R5G5B")
+		(lib_id "dashdisplay:IN-PI15TAT5R5G5B")
 		(at 355.6 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6988,7 +6988,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:IN-PI15TAT5R5G5B")
+		(lib_id "dashdisplay:IN-PI15TAT5R5G5B")
 		(at 127 81.28 0)
 		(unit 1)
 		(body_style 1)

@@ -2653,7 +2653,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:DART-DSI-15"
+		(symbol "dashdisplay:DART-DSI-15"
 			(pin_names
 				(offset 0.762)
 			)
@@ -3002,7 +3002,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:DTM15-12PA"
+		(symbol "dashdisplay:DTM15-12PA"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -3298,7 +3298,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:ESP32-P4-Core-32MB"
+		(symbol "dashdisplay:ESP32-P4-Core-32MB"
 			(pin_names
 				(offset 0.762)
 			)
@@ -4745,7 +4745,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:G3VM-61VY4"
+		(symbol "dashdisplay:G3VM-61VY4"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4774,57 +4774,38 @@
 				)
 			)
 			(property "Footprint" "dashdisplay:Omron_G3VM-61VY_SOP-4_4.55x3.7mm_P2.54mm"
-				(at 0 0 0)
+				(at -5.08 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1 1)
+						(size 1.27 1.27)
+						(italic yes)
 					)
+					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.aratas.com/system/files/datasheet_pdf/K347-E1.pdf"
+			(property "Datasheet" "https://www.aratas.com/us-en/system/files/datasheet_pdf/K347-E1.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Description" "Normally open MOSFET photorelay for software-selectable CAN ground"
+			(property "Description" "Omron normally open 60 V photorelay, 1 mA maximum trigger, special SOP-4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "MPN" "G3VM-61VY4(TR05)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Manufacturer" "Omron / Aratas"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
 				)
 			)
@@ -4839,7 +4820,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SO*4.4x3.9mm*P2.54mm*"
+			(property "ki_fp_filters" "SO*4.4x3.9mm*P2.54mm* Omron_G3VM-61VY_SOP-4_4.55x3.7mm_P2.54mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5317,7 +5298,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:ADM3057EBRWZ-RL"
+		(symbol "dashdisplay:ADM3057EBRWZ-RL_Display"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5398,7 +5379,7 @@
 					)
 				)
 			)
-			(symbol "ADM3057EBRWZ-RL_0_1"
+			(symbol "ADM3057EBRWZ-RL_Display_0_1"
 				(rectangle
 					(start -12.7 0)
 					(end 12.7 -45.72)
@@ -5435,7 +5416,7 @@
 					)
 				)
 			)
-			(symbol "ADM3057EBRWZ-RL_1_1"
+			(symbol "ADM3057EBRWZ-RL_Display_1_1"
 				(text "Isolation"
 					(at 0 -22.86 900)
 					(effects
@@ -5815,7 +5796,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:MP1605GTF-Z"
+		(symbol "dashdisplay:MP1605GTF-Z"
 			(pin_names
 				(offset 0.762)
 			)
@@ -6002,7 +5983,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "display:PESD5V0V1BA-Q"
+		(symbol "dashdisplay:PESD5V0V1BA-Q"
 			(pin_names
 				(offset 0.762)
 				(hide yes)
@@ -14356,7 +14337,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:PESD5V0V1BA-Q")
+		(lib_id "dashdisplay:PESD5V0V1BA-Q")
 		(at 372.11 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -16157,7 +16138,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:PESD5V0V1BA-Q")
+		(lib_id "dashdisplay:PESD5V0V1BA-Q")
 		(at 372.11 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -16451,7 +16432,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:ESP32-P4-Core-32MB")
+		(lib_id "dashdisplay:ESP32-P4-Core-32MB")
 		(at 82.55 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -16972,7 +16953,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:G3VM-61VY4")
+		(lib_id "dashdisplay:G3VM-61VY4")
 		(at 259.08 213.36 0)
 		(unit 1)
 		(body_style 1)
@@ -17580,7 +17561,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:DART-DSI-15")
+		(lib_id "dashdisplay:DART-DSI-15")
 		(at 198.12 130.81 0)
 		(unit 1)
 		(body_style 1)
@@ -17928,7 +17909,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:DTM15-12PA")
+		(lib_id "dashdisplay:DTM15-12PA")
 		(at 367.03 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -18037,7 +18018,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:ADM3057EBRWZ-RL")
+		(lib_id "dashdisplay:ADM3057EBRWZ-RL_Display")
 		(at 88.9 193.04 0)
 		(unit 1)
 		(body_style 1)
@@ -18832,7 +18813,7 @@
 		)
 	)
 	(symbol
-		(lib_id "display:MP1605GTF-Z")
+		(lib_id "dashdisplay:MP1605GTF-Z")
 		(at 224.79 39.37 0)
 		(unit 1)
 		(body_style 1)

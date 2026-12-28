@@ -2179,7 +2179,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:G3VM-61VY4"
+		(symbol "dashdisplay:G3VM-61VY4"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2732,7 +2732,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:ADM3057EBRWZ-RL"
+		(symbol "dashdisplay:ADM3057EBRWZ-RL"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3229,7 +3229,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:MCP2515-xSO"
+		(symbol "dashdisplay:MCP2515-xSO"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7052,7 +7052,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:G3VM-61VY4")
+		(lib_id "dashdisplay:G3VM-61VY4")
 		(at 322.58 163.83 0)
 		(unit 1)
 		(body_style 1)
@@ -7517,7 +7517,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:MCP2515-xSO")
+		(lib_id "dashdisplay:MCP2515-xSO")
 		(at 238.76 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -9581,7 +9581,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:ADM3057EBRWZ-RL")
+		(lib_id "dashdisplay:ADM3057EBRWZ-RL")
 		(at 99.06 146.05 0)
 		(unit 1)
 		(body_style 1)

@@ -8,7 +8,7 @@
 		(title "VCU flex interface")
 	)
 	(lib_symbols
-(symbol "datalogger:686612050001"
+(symbol "dashdisplay:686612050001"
  (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no)
  (duplicate_pin_numbers_are_jumpers no)
  (property "Reference" "W" (at 0 3.81 0) (effects (font (size 1.27 1.27))))
@@ -859,7 +859,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:TPS26624DRCR"
+		(symbol "dashdisplay:TPS26624DRCR"
 			(pin_names
 				(offset 0.762)
 			)
@@ -2093,7 +2093,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS26624DRCR")
+		(lib_id "dashdisplay:TPS26624DRCR")
 		(at 220.98 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -4038,7 +4038,7 @@
 		)
 	)
 (symbol
- (lib_id "datalogger:686612050001") (at 40.64 66.04 0)
+ (lib_id "dashdisplay:686612050001") (at 40.64 66.04 0)
  (unit 1) (body_style 1) (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
  (uuid "eeeadb2e-d29f-463c-9949-d6e781032d18")
  (property "Reference" "W1" (at 40.64 62.23 0) (effects (font (size 1.27 1.27))))

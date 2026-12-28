@@ -607,7 +607,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:AP3441SHE-7B"
+		(symbol "dashdisplay:AP3441SHE-7B"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -845,7 +845,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:ASEK-32.768KHZ-L-R-T"
+		(symbol "dashdisplay:ASEK-32.768KHZ-L-R-T"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -993,7 +993,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:LED_Datalogger"
+		(symbol "dashdisplay:LED_Datalogger"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1183,7 +1183,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:M.2_M_Key_Socket_2230"
+		(symbol "dashdisplay:M.2_M_Key_Socket_2230"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2542,7 +2542,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:M.2_Screw"
+		(symbol "dashdisplay:M.2_Screw"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2628,7 +2628,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:M.2_Washer"
+		(symbol "dashdisplay:M.2_Washer"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2700,7 +2700,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:SolderNut"
+		(symbol "dashdisplay:SolderNut"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4438,7 +4438,7 @@
 		(uuid "f6662114-e94f-4466-8b01-5f4d76363a86")
 	)
 	(symbol
-		(lib_id "datalogger:M.2_Washer")
+		(lib_id "dashdisplay:M.2_Washer")
 		(at 260.35 158.75 0)
 		(unit 1)
 		(body_style 1)
@@ -4602,7 +4602,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:LED_Datalogger")
+		(lib_id "dashdisplay:LED_Datalogger")
 		(at 201.93 68.58 90)
 		(unit 1)
 		(body_style 1)
@@ -6903,7 +6903,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:ASEK-32.768KHZ-L-R-T")
+		(lib_id "dashdisplay:ASEK-32.768KHZ-L-R-T")
 		(at 215.9 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -7345,7 +7345,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:AP3441SHE-7B")
+		(lib_id "dashdisplay:AP3441SHE-7B")
 		(at 73.66 167.64 0)
 		(unit 1)
 		(body_style 1)
@@ -8202,7 +8202,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:M.2_Screw")
+		(lib_id "dashdisplay:M.2_Screw")
 		(at 260.35 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -9078,7 +9078,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:M.2_M_Key_Socket_2230")
+		(lib_id "dashdisplay:M.2_M_Key_Socket_2230")
 		(at 161.29 80.01 0)
 		(unit 1)
 		(body_style 1)
@@ -9594,7 +9594,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:SolderNut")
+		(lib_id "dashdisplay:SolderNut")
 		(at 259.08 125.73 0)
 		(unit 1)
 		(body_style 1)

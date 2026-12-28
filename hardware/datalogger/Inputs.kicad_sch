@@ -1368,7 +1368,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:ADS8688AIDBT"
+		(symbol "dashdisplay:ADS8688AIDBT"
 			(pin_names
 				(offset 0.762)
 			)
@@ -2145,7 +2145,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:LM2901BQPWRQ1"
+		(symbol "dashdisplay:LM2901BQPWRQ1"
 			(pin_names
 				(offset 0.127)
 			)
@@ -2605,7 +2605,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:TPS22960DCNR"
+		(symbol "dashdisplay:TPS22960DCNR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2858,7 +2858,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:TPS26624DRCR"
+		(symbol "dashdisplay:TPS26624DRCR"
 			(pin_names
 				(offset 0.762)
 			)
@@ -11565,7 +11565,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:ADS8688AIDBT")
+		(lib_id "dashdisplay:ADS8688AIDBT")
 		(at 163.83 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -12162,7 +12162,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:LM2901BQPWRQ1")
+		(lib_id "dashdisplay:LM2901BQPWRQ1")
 		(at 421.64 118.11 0)
 		(unit 3)
 		(body_style 1)
@@ -13709,7 +13709,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS26624DRCR")
+		(lib_id "dashdisplay:TPS26624DRCR")
 		(at 257.81 281.94 0)
 		(unit 1)
 		(body_style 1)
@@ -14147,7 +14147,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 298.45 0)
 		(unit 2)
 		(body_style 1)
@@ -15366,7 +15366,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 207.01 0)
 		(unit 2)
 		(body_style 1)
@@ -16240,7 +16240,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:LM2901BQPWRQ1")
+		(lib_id "dashdisplay:LM2901BQPWRQ1")
 		(at 421.64 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -21283,7 +21283,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:LM2901BQPWRQ1")
+		(lib_id "dashdisplay:LM2901BQPWRQ1")
 		(at 459.74 194.31 0)
 		(unit 5)
 		(body_style 1)
@@ -26032,7 +26032,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 252.73 0)
 		(unit 2)
 		(body_style 1)
@@ -27584,7 +27584,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 275.59 0)
 		(unit 1)
 		(body_style 1)
@@ -30247,7 +30247,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 138.43 0)
 		(unit 1)
 		(body_style 1)
@@ -31454,7 +31454,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 246.38 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -31683,7 +31683,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:LM2901BQPWRQ1")
+		(lib_id "dashdisplay:LM2901BQPWRQ1")
 		(at 421.64 77.47 0)
 		(unit 2)
 		(body_style 1)
@@ -33490,7 +33490,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 229.87 0)
 		(unit 1)
 		(body_style 1)
@@ -34642,7 +34642,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 246.38 127 0)
 		(unit 1)
 		(body_style 1)
@@ -35905,7 +35905,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS26624DRCR")
+		(lib_id "dashdisplay:TPS26624DRCR")
 		(at 257.81 241.3 0)
 		(unit 1)
 		(body_style 1)
@@ -38945,7 +38945,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 184.15 0)
 		(unit 1)
 		(body_style 1)
@@ -40019,7 +40019,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 151.13 161.29 0)
 		(unit 2)
 		(body_style 1)
@@ -43705,7 +43705,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 246.38 195.58 0)
 		(unit 2)
 		(body_style 1)
@@ -46102,7 +46102,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS22960DCNR")
+		(lib_id "dashdisplay:TPS22960DCNR")
 		(at 246.38 149.86 0)
 		(unit 2)
 		(body_style 1)
@@ -46687,7 +46687,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:LM2901BQPWRQ1")
+		(lib_id "dashdisplay:LM2901BQPWRQ1")
 		(at 421.64 158.75 0)
 		(unit 4)
 		(body_style 1)

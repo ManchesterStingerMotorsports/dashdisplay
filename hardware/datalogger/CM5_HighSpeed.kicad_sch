@@ -522,7 +522,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:TPD2E2U06QDBZRQ1"
+		(symbol "dashdisplay:TPD2E2U06QDBZRQ1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -909,7 +909,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:749020310"
+		(symbol "dashdisplay:749020310"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1471,7 +1471,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:ComputeModule5-CM5"
+		(symbol "dashdisplay:ComputeModule5-CM5"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5238,7 +5238,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:TPD4EUSB30"
+		(symbol "dashdisplay:TPD4EUSB30"
 			(pin_names
 				(offset 0)
 			)
@@ -5983,7 +5983,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:TPS22960DCNR"
+		(symbol "dashdisplay:TPS22960DCNR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -9445,7 +9445,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:ComputeModule5-CM5")
+		(lib_id "dashdisplay:ComputeModule5-CM5")
 		(at -55.88 99.06 0)
 		(unit 2)
 		(body_style 1)
@@ -10400,7 +10400,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPD4EUSB30")
+		(lib_id "dashdisplay:TPD4EUSB30")
 		(at 220.98 179.07 0)
 		(unit 1)
 		(body_style 1)
@@ -11342,7 +11342,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPD4EUSB30")
+		(lib_id "dashdisplay:TPD4EUSB30")
 		(at 220.98 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -12399,7 +12399,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPD2E2U06QDBZRQ1")
+		(lib_id "dashdisplay:TPD2E2U06QDBZRQ1")
 		(at 86.36 234.95 0)
 		(unit 1)
 		(body_style 1)
@@ -13098,7 +13098,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:749020310")
+		(lib_id "dashdisplay:749020310")
 		(at 267.97 162.56 0)
 		(unit 1)
 		(body_style 1)

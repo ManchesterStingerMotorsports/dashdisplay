@@ -1858,7 +1858,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:TPS7A4901DRBR"
+		(symbol "dashdisplay:TPS7A4901DRBR"
 			(pin_names
 				(offset 0.254)
 			)
@@ -5462,7 +5462,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:TPS7A4901DRBR")
+		(lib_id "dashdisplay:TPS7A4901DRBR")
 		(at 105.41 110.49 0)
 		(unit 1)
 		(body_style 1)

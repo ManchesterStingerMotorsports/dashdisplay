@@ -11,7 +11,7 @@
 		(comment 1 "www.raspberrypi.com")
 	)
 	(lib_symbols
-		(symbol "datalogger:TPD2E2U06QDBZRQ1"
+		(symbol "dashdisplay:TPD2E2U06QDBZRQ1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3961,7 +3961,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "datalogger:USB_C_Receptacle_USB2.0_16P_Datalogger"
+		(symbol "dashdisplay:USB_C_Receptacle_USB2.0_16P_Datalogger"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4955,7 +4955,7 @@
 			)
 			(embedded_fonts no)
 		)
-	(symbol "datalogger:DMPH6050SFGQ"
+	(symbol "dashdisplay:DMPH6050SFGQ"
 			(pin_numbers
 				(hide yes)
 			)
@@ -9741,7 +9741,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:USB_C_Receptacle_USB2.0_16P_Datalogger")
+		(lib_id "dashdisplay:USB_C_Receptacle_USB2.0_16P_Datalogger")
 		(at 248.92 133.35 0)
 		(unit 1)
 		(body_style 1)
@@ -12069,7 +12069,7 @@
 		(uuid "01c024e5-82c2-4891-8f10-d9c1ad677e6d")
 	)
 	(symbol
-		(lib_id "datalogger:TPD2E2U06QDBZRQ1")
+		(lib_id "dashdisplay:TPD2E2U06QDBZRQ1")
 		(at 255.2700 172.7200 0)
 		(unit 1)
 		(body_style 1)
@@ -12393,7 +12393,7 @@
 		)
 	)
 	(symbol
-		(lib_id "datalogger:DMPH6050SFGQ")
+		(lib_id "dashdisplay:DMPH6050SFGQ")
 		(at 86.36 27.94 90)
 		(unit 1)
 		(body_style 1)
